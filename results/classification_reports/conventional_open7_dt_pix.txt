@@ -1,0 +1,16 @@
+conventional_open7_dt_pix  best config {'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9540    0.7855    0.8616     28326
+      Center     0.4224    0.7561    0.5420       857
+    Edge-Loc     0.1350    0.3913    0.2007      1030
+   Edge-Ring     0.7205    0.8941    0.7980      1935
+         Loc     0.0583    0.2070    0.0910       715
+   Near-full     0.6957    0.5714    0.6275        28
+      Random     0.2667    0.3977    0.3192       171
+
+    accuracy                         0.7641     33062
+   macro avg     0.4646    0.5719    0.4914     33062
+weighted avg     0.8779    0.7641    0.8093     33062

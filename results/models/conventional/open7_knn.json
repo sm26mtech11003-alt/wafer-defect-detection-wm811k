@@ -1,0 +1,8 @@
+{
+  "rep": "hc",
+  "val_macro_f1": 0.8465725430664895,
+  "config": {
+    "n_neighbors": 5,
+    "weights": "distance"
+  }
+}

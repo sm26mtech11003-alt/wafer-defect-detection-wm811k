@@ -1,0 +1,90 @@
+2026-11-23 18:53:10 | INFO | [closed9] sizes: train=35247, val=33468, test=33410
+2026-11-23 18:53:15 | INFO | PCA(64) explained variance = 0.495
+2026-11-23 18:53:22 | INFO | conventional_closed9_lr_hc {'C': 0.1, 'class_weight': 'balanced'} -> val macroF1=0.7514 acc=0.9128 fit=7.2s
+2026-11-23 18:53:27 | INFO | conventional_closed9_lr_hc {'C': 1.0, 'class_weight': 'balanced'} -> val macroF1=0.7525 acc=0.9144 fit=4.7s
+2026-11-23 18:53:34 | INFO | conventional_closed9_lr_hc {'C': 10.0, 'class_weight': 'balanced'} -> val macroF1=0.7460 acc=0.9146 fit=7.8s
+2026-11-23 18:53:35 | INFO | conventional_closed9_lr_hc BEST {'C': 1.0, 'class_weight': 'balanced'}: test macroF1=0.7173 acc=0.8977 inf=0.000 ms/wafer size=0.0MB
+2026-11-23 18:53:37 | INFO | conventional_closed9_lr_pca {'C': 0.1, 'class_weight': 'balanced'} -> val macroF1=0.5621 acc=0.5573 fit=2.5s
+2026-11-23 18:53:41 | INFO | conventional_closed9_lr_pca {'C': 1.0, 'class_weight': 'balanced'} -> val macroF1=0.5578 acc=0.5569 fit=3.9s
+2026-11-23 18:53:44 | INFO | conventional_closed9_lr_pca {'C': 10.0, 'class_weight': 'balanced'} -> val macroF1=0.5587 acc=0.5569 fit=3.2s
+2026-11-23 18:53:44 | INFO | conventional_closed9_lr_pca BEST {'C': 0.1, 'class_weight': 'balanced'}: test macroF1=0.4902 acc=0.4437 inf=0.000 ms/wafer size=0.0MB
+2026-11-23 18:54:37 | INFO | conventional_closed9_lr_pix {'C': 0.1, 'class_weight': 'balanced'} -> val macroF1=0.5467 acc=0.5808 fit=52.4s
+2026-11-23 18:58:13 | INFO | conventional_closed9_lr_pix {'C': 1.0, 'class_weight': 'balanced'} -> val macroF1=0.4858 acc=0.5709 fit=215.8s
+2026-11-23 18:59:19 | INFO | conventional_closed9_lr_pix {'C': 10.0, 'class_weight': 'balanced'} -> val macroF1=0.4654 acc=0.5667 fit=65.7s
+2026-11-23 18:59:19 | INFO | conventional_closed9_lr_pix BEST {'C': 0.1, 'class_weight': 'balanced'}: test macroF1=0.4965 acc=0.5001 inf=0.003 ms/wafer size=0.1MB
+2026-11-23 18:59:21 | INFO | conventional_closed9_dt_hc {'max_depth': 10, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.6628 acc=0.8245 fit=2.0s
+2026-11-23 18:59:23 | INFO | conventional_closed9_dt_hc {'max_depth': 10, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.6543 acc=0.8202 fit=2.1s
+2026-11-23 18:59:26 | INFO | conventional_closed9_dt_hc {'max_depth': 20, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.7450 acc=0.9128 fit=2.9s
+2026-11-23 18:59:29 | INFO | conventional_closed9_dt_hc {'max_depth': 20, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.7001 acc=0.8891 fit=3.1s
+2026-11-23 18:59:33 | INFO | conventional_closed9_dt_hc {'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.7615 acc=0.9316 fit=3.4s
+2026-11-23 18:59:36 | INFO | conventional_closed9_dt_hc {'max_depth': None, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.7067 acc=0.8960 fit=3.2s
+2026-11-23 18:59:36 | INFO | conventional_closed9_dt_hc BEST {'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'}: test macroF1=0.7317 acc=0.9229 inf=0.000 ms/wafer size=0.5MB
+2026-11-23 18:59:39 | INFO | conventional_closed9_dt_pca {'max_depth': 10, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.5701 acc=0.6699 fit=2.4s
+2026-11-23 18:59:41 | INFO | conventional_closed9_dt_pca {'max_depth': 10, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.5658 acc=0.6696 fit=2.4s
+2026-11-23 18:59:45 | INFO | conventional_closed9_dt_pca {'max_depth': 20, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.5937 acc=0.7641 fit=3.7s
+2026-11-23 18:59:48 | INFO | conventional_closed9_dt_pca {'max_depth': 20, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.5677 acc=0.7304 fit=3.5s
+2026-11-23 18:59:53 | INFO | conventional_closed9_dt_pca {'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.5910 acc=0.8130 fit=4.4s
+2026-11-23 18:59:57 | INFO | conventional_closed9_dt_pca {'max_depth': None, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.5492 acc=0.7189 fit=4.1s
+2026-11-23 18:59:57 | INFO | conventional_closed9_dt_pca BEST {'max_depth': 20, 'min_samples_leaf': 1, 'class_weight': 'balanced'}: test macroF1=0.5681 acc=0.7252 inf=0.000 ms/wafer size=0.5MB
+2026-11-23 19:00:06 | INFO | conventional_closed9_dt_pix {'max_depth': 10, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.4248 acc=0.6222 fit=9.4s
+2026-11-23 19:00:15 | INFO | conventional_closed9_dt_pix {'max_depth': 10, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.4058 acc=0.6200 fit=9.1s
+2026-11-23 19:00:32 | INFO | conventional_closed9_dt_pix {'max_depth': 20, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.4536 acc=0.7473 fit=16.6s
+2026-11-23 19:00:49 | INFO | conventional_closed9_dt_pix {'max_depth': 20, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.4015 acc=0.6705 fit=16.5s
+2026-11-23 19:01:15 | INFO | conventional_closed9_dt_pix {'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.4576 acc=0.7610 fit=26.7s
+2026-11-23 19:01:36 | INFO | conventional_closed9_dt_pix {'max_depth': None, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.3927 acc=0.6124 fit=21.0s
+2026-11-23 19:01:36 | INFO | conventional_closed9_dt_pix BEST {'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'}: test macroF1=0.4202 acc=0.7257 inf=0.001 ms/wafer size=1.1MB
+2026-11-23 19:01:38 | INFO | conventional_closed9_knn_hc {'n_neighbors': 1, 'weights': 'distance'} -> val macroF1=0.7643 acc=0.9438 fit=0.0s
+2026-11-23 19:01:40 | INFO | conventional_closed9_knn_hc {'n_neighbors': 5, 'weights': 'distance'} -> val macroF1=0.7877 acc=0.9575 fit=0.0s
+2026-11-23 19:01:41 | INFO | conventional_closed9_knn_hc {'n_neighbors': 15, 'weights': 'distance'} -> val macroF1=0.7637 acc=0.9569 fit=0.0s
+2026-11-23 19:01:43 | INFO | conventional_closed9_knn_hc {'n_neighbors': 35, 'weights': 'distance'} -> val macroF1=0.7525 acc=0.9555 fit=0.0s
+2026-11-23 19:01:48 | INFO | conventional_closed9_knn_hc BEST {'n_neighbors': 5, 'weights': 'distance'}: test macroF1=0.7773 acc=0.9602 inf=0.046 ms/wafer size=12.4MB
+2026-11-23 19:01:49 | INFO | conventional_closed9_knn_pca {'n_neighbors': 1, 'weights': 'distance'} -> val macroF1=0.6786 acc=0.9051 fit=0.0s
+2026-11-23 19:01:50 | INFO | conventional_closed9_knn_pca {'n_neighbors': 5, 'weights': 'distance'} -> val macroF1=0.7235 acc=0.9427 fit=0.0s
+2026-11-23 19:01:52 | INFO | conventional_closed9_knn_pca {'n_neighbors': 15, 'weights': 'distance'} -> val macroF1=0.7252 acc=0.9471 fit=0.0s
+2026-11-23 19:01:53 | INFO | conventional_closed9_knn_pca {'n_neighbors': 35, 'weights': 'distance'} -> val macroF1=0.7052 acc=0.9458 fit=0.0s
+2026-11-23 19:01:57 | INFO | conventional_closed9_knn_pca BEST {'n_neighbors': 15, 'weights': 'distance'}: test macroF1=0.6949 acc=0.9361 inf=0.039 ms/wafer size=8.9MB
+2026-11-23 19:02:09 | INFO | conventional_closed9_knn_pix {'n_neighbors': 1, 'weights': 'distance'} -> val macroF1=0.4211 acc=0.2914 fit=0.0s
+2026-11-23 19:02:20 | INFO | conventional_closed9_knn_pix {'n_neighbors': 5, 'weights': 'distance'} -> val macroF1=0.4603 acc=0.2914 fit=0.0s
+2026-11-23 19:02:32 | INFO | conventional_closed9_knn_pix {'n_neighbors': 15, 'weights': 'distance'} -> val macroF1=0.4791 acc=0.2603 fit=0.0s
+2026-11-23 19:02:44 | INFO | conventional_closed9_knn_pix {'n_neighbors': 35, 'weights': 'distance'} -> val macroF1=0.4846 acc=0.2603 fit=0.0s
+2026-11-23 19:03:20 | INFO | conventional_closed9_knn_pix BEST {'n_neighbors': 35, 'weights': 'distance'}: test macroF1=0.4770 acc=0.2562 inf=0.360 ms/wafer size=138.0MB
+2026-11-23 19:03:32 | INFO | conventional_closed9_rf_hc {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'} -> val macroF1=0.8490 acc=0.9665 fit=12.2s
+2026-11-23 19:03:46 | INFO | conventional_closed9_rf_hc {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': None, 'max_features': 'sqrt'} -> val macroF1=0.8388 acc=0.9663 fit=13.6s
+2026-11-23 19:03:58 | INFO | conventional_closed9_rf_hc {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'} -> val macroF1=0.8330 acc=0.9543 fit=11.1s
+2026-11-23 19:04:09 | INFO | conventional_closed9_rf_hc {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': None, 'max_features': 'sqrt'} -> val macroF1=0.8342 acc=0.9653 fit=10.8s
+2026-11-23 19:04:10 | INFO | conventional_closed9_rf_hc BEST {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'}: test macroF1=0.8587 acc=0.9700 inf=0.008 ms/wafer size=149.9MB
+2026-11-23 19:04:29 | INFO | conventional_closed9_rf_pca {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'} -> val macroF1=0.7038 acc=0.9502 fit=18.3s
+2026-11-23 19:04:53 | INFO | conventional_closed9_rf_pca {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': None, 'max_features': 'sqrt'} -> val macroF1=0.6956 acc=0.9503 fit=23.3s
+2026-11-23 19:05:12 | INFO | conventional_closed9_rf_pca {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'} -> val macroF1=0.7188 acc=0.9499 fit=18.1s
+2026-11-23 19:05:34 | INFO | conventional_closed9_rf_pca {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': None, 'max_features': 'sqrt'} -> val macroF1=0.6878 acc=0.9508 fit=22.5s
+2026-11-23 19:05:36 | INFO | conventional_closed9_rf_pca BEST {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'}: test macroF1=0.7055 acc=0.9460 inf=0.009 ms/wafer size=202.7MB
+2026-11-23 19:05:59 | INFO | conventional_closed9_rf_pix {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'} -> val macroF1=0.6419 acc=0.9368 fit=22.8s
+2026-11-23 19:06:52 | INFO | conventional_closed9_rf_pix {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': None, 'max_features': 'sqrt'} -> val macroF1=0.6579 acc=0.9473 fit=52.2s
+2026-11-23 19:07:16 | INFO | conventional_closed9_rf_pix {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'} -> val macroF1=0.6701 acc=0.9427 fit=22.3s
+2026-11-23 19:08:03 | INFO | conventional_closed9_rf_pix {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': None, 'max_features': 'sqrt'} -> val macroF1=0.6350 acc=0.9451 fit=46.0s
+2026-11-23 19:08:06 | INFO | conventional_closed9_rf_pix BEST {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'}: test macroF1=0.6782 acc=0.9425 inf=0.029 ms/wafer size=225.6MB
+2026-11-23 19:08:12 | INFO | conventional_closed9_hgb_hc {'learning_rate': 0.05, 'max_leaf_nodes': 31, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.8355 acc=0.9521 fit=5.7s
+2026-11-23 19:08:37 | INFO | conventional_closed9_hgb_hc {'learning_rate': 0.05, 'max_leaf_nodes': 63, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.8484 acc=0.9600 fit=23.5s
+2026-11-23 19:08:50 | INFO | conventional_closed9_hgb_hc {'learning_rate': 0.1, 'max_leaf_nodes': 31, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.8400 acc=0.9558 fit=12.6s
+2026-11-23 19:09:13 | INFO | conventional_closed9_hgb_hc {'learning_rate': 0.1, 'max_leaf_nodes': 63, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.8535 acc=0.9621 fit=22.3s
+2026-11-23 19:09:16 | INFO | conventional_closed9_hgb_hc BEST {'learning_rate': 0.1, 'max_leaf_nodes': 63, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True}: test macroF1=0.8529 acc=0.9622 inf=0.024 ms/wafer size=3.4MB
+2026-11-23 19:09:35 | INFO | conventional_closed9_hgb_pca {'learning_rate': 0.05, 'max_leaf_nodes': 31, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.6603 acc=0.8622 fit=18.2s
+2026-11-23 19:10:08 | INFO | conventional_closed9_hgb_pca {'learning_rate': 0.05, 'max_leaf_nodes': 63, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.6843 acc=0.9010 fit=31.4s
+2026-11-23 19:10:26 | INFO | conventional_closed9_hgb_pca {'learning_rate': 0.1, 'max_leaf_nodes': 31, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.6736 acc=0.8740 fit=17.7s
+2026-11-23 19:10:47 | INFO | conventional_closed9_hgb_pca {'learning_rate': 0.1, 'max_leaf_nodes': 63, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.6955 acc=0.9091 fit=19.9s
+2026-11-23 19:10:50 | INFO | conventional_closed9_hgb_pca BEST {'learning_rate': 0.1, 'max_leaf_nodes': 63, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True}: test macroF1=0.6651 acc=0.8813 inf=0.021 ms/wafer size=3.0MB
+2026-11-23 19:12:16 | INFO | conventional_closed9_mlp_hc {'hidden_layer_sizes': (256, 128), 'alpha': 0.0001, 'early_stopping': True, 'sample_weight': 'balanced'} -> val macroF1=0.7853 acc=0.9299 fit=85.9s
+2026-11-23 19:14:34 | INFO | conventional_closed9_mlp_hc {'hidden_layer_sizes': (256, 128), 'alpha': 0.001, 'early_stopping': True, 'sample_weight': 'balanced'} -> val macroF1=0.7634 acc=0.9140 fit=138.3s
+2026-11-23 19:14:34 | INFO | conventional_closed9_mlp_hc BEST {'hidden_layer_sizes': (256, 128), 'alpha': 0.0001, 'early_stopping': True, 'sample_weight': 'balanced'}: test macroF1=0.7793 acc=0.9233 inf=0.002 ms/wafer size=0.7MB
+2026-11-23 19:14:50 | INFO | conventional_closed9_mlp_pca {'hidden_layer_sizes': (256, 128), 'alpha': 0.0001, 'early_stopping': True, 'sample_weight': 'balanced'} -> val macroF1=0.6662 acc=0.8730 fit=15.6s
+2026-11-23 19:15:12 | INFO | conventional_closed9_mlp_pca {'hidden_layer_sizes': (256, 128), 'alpha': 0.001, 'early_stopping': True, 'sample_weight': 'balanced'} -> val macroF1=0.6686 acc=0.8614 fit=22.1s
+2026-11-23 19:15:13 | INFO | conventional_closed9_mlp_pca BEST {'hidden_layer_sizes': (256, 128), 'alpha': 0.001, 'early_stopping': True, 'sample_weight': 'balanced'}: test macroF1=0.6307 acc=0.7805 inf=0.002 ms/wafer size=0.6MB
+2026-11-23 19:17:16 | INFO | conventional_closed9_svm_hc {'C': 1.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'} -> val macroF1=0.7729 acc=0.9185 fit=43.7s
+2026-11-23 19:18:31 | INFO | conventional_closed9_svm_hc {'C': 10.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'} -> val macroF1=0.8043 acc=0.9379 fit=25.6s
+2026-11-23 19:19:28 | INFO | conventional_closed9_svm_hc {'C': 100.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'} -> val macroF1=0.8363 acc=0.9537 fit=18.0s
+2026-11-23 19:22:55 | INFO | conventional_closed9_svm_hc BEST {'C': 100.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'}: test macroF1=0.8422 acc=0.9606 inf=1.246 ms/wafer size=4.6MB
+2026-11-23 19:26:25 | INFO | conventional_closed9_svm_pca {'C': 1.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'} -> val macroF1=0.7012 acc=0.8439 fit=79.1s
+2026-11-23 19:28:55 | INFO | conventional_closed9_svm_pca {'C': 10.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'} -> val macroF1=0.7307 acc=0.9043 fit=49.8s
+2026-11-23 19:30:45 | INFO | conventional_closed9_svm_pca {'C': 100.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'} -> val macroF1=0.7338 acc=0.9254 fit=38.1s
+2026-11-23 19:36:39 | INFO | conventional_closed9_svm_pca BEST {'C': 100.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'}: test macroF1=0.6992 acc=0.8959 inf=2.158 ms/wafer size=6.9MB
+2026-11-23 19:36:39 | INFO | done

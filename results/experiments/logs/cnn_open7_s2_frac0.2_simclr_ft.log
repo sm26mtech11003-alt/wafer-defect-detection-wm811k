@@ -1,0 +1,33 @@
+2026-11-23 23:57:15 | INFO | cnn_open7_s2_frac0.2_simclr_ft: device=cuda sizes train=20353, val=33121, test=33062, val_unk=347, test_unk=348, train_ref=20353
+2026-11-23 23:57:15 | INFO | encoder initialised from models\checkpoints\simclr_encoder.pt
+2026-11-23 23:57:37 | INFO | ep   1 | train loss 0.8800 acc 0.7790 | val loss 1.5682 acc 0.8585 macroF1 0.2032 | 12.6s
+2026-11-23 23:57:44 | INFO | ep   2 | train loss 0.2173 acc 0.9327 | val loss 1.1630 acc 0.9126 macroF1 0.5398 | 5.5s
+2026-11-23 23:57:52 | INFO | ep   3 | train loss 0.1659 acc 0.9451 | val loss 0.8187 acc 0.9307 macroF1 0.5443 | 5.4s
+2026-11-23 23:57:59 | INFO | ep   4 | train loss 0.1386 acc 0.9533 | val loss 0.5764 acc 0.9406 macroF1 0.5892 | 5.4s
+2026-11-23 23:58:07 | INFO | ep   5 | train loss 0.1263 acc 0.9574 | val loss 0.4008 acc 0.9487 macroF1 0.7402 | 5.4s
+2026-11-23 23:58:14 | INFO | ep   6 | train loss 0.1217 acc 0.9566 | val loss 0.2740 acc 0.9550 macroF1 0.7870 | 5.4s
+2026-11-23 23:58:22 | INFO | ep   7 | train loss 0.1182 acc 0.9601 | val loss 0.1955 acc 0.9601 macroF1 0.8158 | 5.5s
+2026-11-23 23:58:29 | INFO | ep   8 | train loss 0.1059 acc 0.9627 | val loss 0.1516 acc 0.9644 macroF1 0.8337 | 5.5s
+2026-11-23 23:58:37 | INFO | ep   9 | train loss 0.1097 acc 0.9616 | val loss 0.1202 acc 0.9690 macroF1 0.8573 | 5.5s
+2026-11-23 23:58:45 | INFO | ep  10 | train loss 0.1004 acc 0.9644 | val loss 0.0999 acc 0.9723 macroF1 0.8718 | 5.5s
+2026-11-23 23:58:52 | INFO | ep  11 | train loss 0.0958 acc 0.9660 | val loss 0.0875 acc 0.9752 macroF1 0.8801 | 5.5s
+2026-11-23 23:59:00 | INFO | ep  12 | train loss 0.0959 acc 0.9664 | val loss 0.0778 acc 0.9765 macroF1 0.8856 | 5.5s
+2026-11-23 23:59:07 | INFO | ep  13 | train loss 0.0864 acc 0.9669 | val loss 0.0723 acc 0.9774 macroF1 0.8885 | 5.5s
+2026-11-23 23:59:15 | INFO | ep  14 | train loss 0.0807 acc 0.9706 | val loss 0.0682 acc 0.9779 macroF1 0.8918 | 5.5s
+2026-11-23 23:59:22 | INFO | ep  15 | train loss 0.0804 acc 0.9705 | val loss 0.0655 acc 0.9791 macroF1 0.8992 | 5.5s
+2026-11-23 23:59:30 | INFO | ep  16 | train loss 0.0738 acc 0.9734 | val loss 0.0642 acc 0.9787 macroF1 0.8909 | 5.5s
+2026-11-23 23:59:37 | INFO | ep  17 | train loss 0.0770 acc 0.9711 | val loss 0.0636 acc 0.9787 macroF1 0.8900 | 5.5s
+2026-11-23 23:59:45 | INFO | ep  18 | train loss 0.0702 acc 0.9753 | val loss 0.0622 acc 0.9789 macroF1 0.8970 | 5.5s
+2026-11-23 23:59:52 | INFO | ep  19 | train loss 0.0733 acc 0.9737 | val loss 0.0624 acc 0.9778 macroF1 0.8959 | 5.5s
+2026-11-24 00:00:00 | INFO | ep  20 | train loss 0.0672 acc 0.9760 | val loss 0.0620 acc 0.9781 macroF1 0.8948 | 5.5s
+2026-11-24 00:00:07 | INFO | ep  21 | train loss 0.0661 acc 0.9753 | val loss 0.0609 acc 0.9785 macroF1 0.8976 | 5.5s
+2026-11-24 00:00:15 | INFO | ep  22 | train loss 0.0638 acc 0.9758 | val loss 0.0616 acc 0.9781 macroF1 0.8985 | 5.5s
+2026-11-24 00:00:22 | INFO | ep  23 | train loss 0.0599 acc 0.9792 | val loss 0.0617 acc 0.9775 macroF1 0.8958 | 5.5s
+2026-11-24 00:00:30 | INFO | ep  24 | train loss 0.0556 acc 0.9795 | val loss 0.0617 acc 0.9777 macroF1 0.8966 | 5.5s
+2026-11-24 00:00:37 | INFO | ep  25 | train loss 0.0545 acc 0.9798 | val loss 0.0628 acc 0.9773 macroF1 0.8940 | 5.5s
+2026-11-24 00:00:45 | INFO | ep  26 | train loss 0.0530 acc 0.9818 | val loss 0.0640 acc 0.9766 macroF1 0.8945 | 5.5s
+2026-11-24 00:00:52 | INFO | ep  27 | train loss 0.0520 acc 0.9814 | val loss 0.0647 acc 0.9764 macroF1 0.8946 | 5.5s
+2026-11-24 00:01:00 | INFO | ep  28 | train loss 0.0521 acc 0.9806 | val loss 0.0647 acc 0.9765 macroF1 0.8949 | 5.5s
+2026-11-24 00:01:07 | INFO | ep  29 | train loss 0.0543 acc 0.9800 | val loss 0.0644 acc 0.9766 macroF1 0.8956 | 5.5s
+2026-11-24 00:01:15 | INFO | ep  30 | train loss 0.0566 acc 0.9786 | val loss 0.0650 acc 0.9763 macroF1 0.8944 | 5.5s
+2026-11-24 00:01:40 | INFO | cnn_open7_s2_frac0.2_simclr_ft TEST macroF1=0.8998 acc=0.9804 | best epoch 15 | train 239s | GPU 0.160 ms/wafer, CPU 2.10 ms/wafer

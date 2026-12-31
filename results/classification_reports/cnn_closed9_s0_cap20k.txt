@@ -1,0 +1,18 @@
+cnn_closed9_s0_cap20k
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9940    0.9841    0.9891     28326
+      Center     0.9107    0.9638    0.9365       857
+       Donut     0.8857    0.8378    0.8611       111
+    Edge-Loc     0.8082    0.8835    0.8442      1030
+   Edge-Ring     0.9514    0.9804    0.9656      1935
+         Loc     0.7838    0.8266    0.8046       715
+   Near-full     0.8621    0.8929    0.8772        28
+      Random     0.7162    0.9591    0.8200       171
+     Scratch     0.8117    0.7637    0.7870       237
+
+    accuracy                         0.9746     33410
+   macro avg     0.8582    0.8991    0.8761     33410
+weighted avg     0.9760    0.9746    0.9751     33410

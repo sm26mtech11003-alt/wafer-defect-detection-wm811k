@@ -1,0 +1,18 @@
+2026-11-23 18:59:31 | INFO | cnn_open7_s0_tune_a: device=cuda sizes train=101764, val=33121, test=33062, val_unk=347, test_unk=348, train_ref=34205
+2026-11-23 19:00:04 | INFO | ep   1 | train loss 0.7913 acc 0.8431 | val loss 0.3613 acc 0.9277 macroF1 0.6425 | 23.5s
+2026-11-23 19:00:16 | INFO | ep   2 | train loss 0.3395 acc 0.9314 | val loss 0.1101 acc 0.9633 macroF1 0.7734 | 9.5s
+2026-11-23 19:00:27 | INFO | ep   3 | train loss 0.2606 acc 0.9410 | val loss 0.0988 acc 0.9675 macroF1 0.7663 | 9.4s
+2026-11-23 19:00:39 | INFO | ep   4 | train loss 0.2392 acc 0.9435 | val loss 0.2742 acc 0.9129 macroF1 0.7662 | 9.4s
+2026-11-23 19:00:50 | INFO | ep   5 | train loss 0.2119 acc 0.9488 | val loss 0.1524 acc 0.9531 macroF1 0.8377 | 9.5s
+2026-11-23 19:01:02 | INFO | ep   6 | train loss 0.2166 acc 0.9462 | val loss 0.1581 acc 0.9508 macroF1 0.8092 | 9.5s
+2026-11-23 19:01:14 | INFO | ep   7 | train loss 0.1961 acc 0.9499 | val loss 0.0945 acc 0.9697 macroF1 0.8591 | 9.8s
+2026-11-23 19:01:25 | INFO | ep   8 | train loss 0.1888 acc 0.9510 | val loss 0.3578 acc 0.8900 macroF1 0.7746 | 9.5s
+2026-11-23 19:01:37 | INFO | ep   9 | train loss 0.1865 acc 0.9517 | val loss 0.1202 acc 0.9638 macroF1 0.8588 | 9.5s
+2026-11-23 19:01:49 | INFO | ep  10 | train loss 0.1749 acc 0.9543 | val loss 0.1911 acc 0.9387 macroF1 0.8007 | 10.0s
+2026-11-23 19:02:01 | INFO | ep  11 | train loss 0.1681 acc 0.9548 | val loss 0.1193 acc 0.9597 macroF1 0.8498 | 10.0s
+2026-11-23 19:02:14 | INFO | ep  12 | train loss 0.1654 acc 0.9564 | val loss 0.1646 acc 0.9461 macroF1 0.7723 | 10.2s
+2026-11-23 19:02:26 | INFO | ep  13 | train loss 0.1612 acc 0.9569 | val loss 0.1820 acc 0.9448 macroF1 0.8315 | 10.1s
+2026-11-23 19:02:38 | INFO | ep  14 | train loss 0.1643 acc 0.9566 | val loss 0.1532 acc 0.9492 macroF1 0.8313 | 10.2s
+2026-11-23 19:02:51 | INFO | ep  15 | train loss 0.1567 acc 0.9557 | val loss 0.1459 acc 0.9501 macroF1 0.8351 | 10.2s
+2026-11-23 19:02:51 | INFO | early stopping at epoch 15 (best epoch 7)
+2026-11-23 19:03:40 | INFO | cnn_open7_s0_tune_a TEST macroF1=0.8671 acc=0.9704 | best epoch 7 | train 199s | GPU 0.354 ms/wafer, CPU 3.16 ms/wafer

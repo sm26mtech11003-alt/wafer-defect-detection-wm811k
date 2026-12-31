@@ -1,0 +1,10 @@
+{
+  "rep": "hc",
+  "val_macro_f1": 0.8489564014578018,
+  "config": {
+    "n_estimators": 300,
+    "min_samples_leaf": 1,
+    "class_weight": "balanced_subsample",
+    "max_features": "sqrt"
+  }
+}

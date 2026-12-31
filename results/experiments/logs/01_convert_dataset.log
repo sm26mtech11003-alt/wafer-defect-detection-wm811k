@@ -1,0 +1,14 @@
+2026-11-23 18:34:48 | INFO | Loading data\raw\LSWMD.pkl with RestrictedUnpickler ...
+2026-11-23 18:34:54 | INFO | Loaded in 6.0s; columns: ['dieSize', 'waferIndex', 'waferMap', 'lotName', 'trianTestLabel', 'failureType']
+2026-11-23 18:34:54 | INFO | pandas classes referenced by the pickle (replaced by stubs): ['pandas.core.frame.DataFrame', 'pandas.core.internals.BlockManager', 'pandas.indexes.base.Index', 'pandas.indexes.range.RangeIndex']
+2026-11-23 18:34:54 | INFO | Column info: {'dieSize': {'array_dtype': 'float64', 'element_type': 'float64', 'example': 'np.float64(1683.0)'}, 'waferIndex': {'array_dtype': 'float64', 'element_type': 'float64', 'example': 'np.float64(1.0)'}, 'waferMap': {'array_dtype': 'object', 'element_type': 'ndarray', 'example': 'ndarray shape=(45, 48) dtype=uint8'}, 'lotName': {'array_dtype': 'object', 'element_type': 'str_', 'example': "np.str_('lot1')"}, 'trianTestLabel': {'array_dtype': 'object', 'element_type': 'ndarray', 'example': "array([['Training']], dtype='<U8')"}, 'failureType': {'array_dtype': 'object', 'element_type': 'ndarray', 'example': "array([['none']], dtype='<U4')"}}
+2026-11-23 18:35:07 | INFO | Pass 1 done (19.1s). dtypes={'uint8': 811457}; non-2D/empty=0, unexpected values=0
+2026-11-23 18:35:19 | INFO | Raw archive written: 1827.5 MiB (30.7s)
+2026-11-23 18:42:37 | INFO | Loading data\raw\LSWMD.pkl with RestrictedUnpickler ...
+2026-11-23 18:42:46 | INFO | Loaded in 9.2s; columns: ['dieSize', 'waferIndex', 'waferMap', 'lotName', 'trianTestLabel', 'failureType']
+2026-11-23 18:42:46 | INFO | pandas classes referenced by the pickle (replaced by stubs): ['pandas.core.frame.DataFrame', 'pandas.core.internals.BlockManager', 'pandas.indexes.base.Index', 'pandas.indexes.range.RangeIndex']
+2026-11-23 18:42:46 | INFO | Column info: {'dieSize': {'array_dtype': 'float64', 'element_type': 'float64', 'example': 'np.float64(1683.0)'}, 'waferIndex': {'array_dtype': 'float64', 'element_type': 'float64', 'example': 'np.float64(1.0)'}, 'waferMap': {'array_dtype': 'object', 'element_type': 'ndarray', 'example': 'ndarray shape=(45, 48) dtype=uint8'}, 'lotName': {'array_dtype': 'object', 'element_type': 'str_', 'example': "np.str_('lot1')"}, 'trianTestLabel': {'array_dtype': 'object', 'element_type': 'ndarray', 'example': "array([['Training']], dtype='<U8')"}, 'failureType': {'array_dtype': 'object', 'element_type': 'ndarray', 'example': "array([['none']], dtype='<U4')"}}
+2026-11-23 18:43:03 | INFO | Pass 1 done (25.7s). dtypes={'uint8': 811457}; non-2D/empty=0, unexpected values=0
+2026-11-23 18:43:14 | INFO | Raw archive written: 1827.5 MiB (37.1s)
+2026-11-23 18:43:19 | INFO | Metadata written: data\processed\metadata.csv.gz (811457 rows)
+2026-11-23 18:43:19 | INFO | Done in 42.2s

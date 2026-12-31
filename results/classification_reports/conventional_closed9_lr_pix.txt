@@ -1,0 +1,18 @@
+conventional_closed9_lr_pix  best config {'C': 0.1, 'class_weight': 'balanced'}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9746    0.4531    0.6186     28326
+      Center     0.5566    0.9067    0.6897       857
+       Donut     0.5500    0.7928    0.6494       111
+    Edge-Loc     0.1367    0.6825    0.2278      1030
+   Edge-Ring     0.8293    0.9292    0.8764      1935
+         Loc     0.0508    0.4084    0.0903       715
+   Near-full     0.7222    0.9286    0.8125        28
+      Random     0.3653    0.6901    0.4777       171
+     Scratch     0.0133    0.2954    0.0254       237
+
+    accuracy                         0.5001     33410
+   macro avg     0.4665    0.6763    0.4965     33410
+weighted avg     0.8983    0.5001    0.6074     33410

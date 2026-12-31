@@ -1,0 +1,52 @@
+{
+  "protocol": "open7",
+  "none_cap": 20000,
+  "reps": {
+    "knn": [
+      "hc",
+      "pca",
+      "pix"
+    ],
+    "svm": [
+      "hc",
+      "pca"
+    ],
+    "dt": [
+      "hc",
+      "pca",
+      "pix"
+    ],
+    "rf": [
+      "hc",
+      "pca",
+      "pix"
+    ],
+    "hgb": [
+      "hc",
+      "pca"
+    ],
+    "lr": [
+      "hc",
+      "pca",
+      "pix"
+    ],
+    "mlp": [
+      "hc",
+      "pca"
+    ]
+  },
+  "data_info": {
+    "pca_explained_variance": 0.49074673652648926,
+    "train_class_counts": {
+      "none": 20000,
+      "Center": 2572,
+      "Edge-Loc": 3091,
+      "Edge-Ring": 5803,
+      "Loc": 2143,
+      "Near-full": 85,
+      "Random": 511
+    }
+  },
+  "selection": "validation macro-F1",
+  "seed": 42
+}

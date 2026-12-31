@@ -1,0 +1,18 @@
+conventional_closed9_knn_pix  best config {'n_neighbors': 35, 'weights': 'distance'}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9466    0.1797    0.3021     28326
+      Center     0.4334    0.8693    0.5784       857
+       Donut     0.8659    0.6396    0.7358       111
+    Edge-Loc     0.8279    0.3922    0.5323      1030
+   Edge-Ring     0.0779    0.9959    0.1445      1935
+         Loc     0.8146    0.2028    0.3247       715
+   Near-full     0.7368    1.0000    0.8485        28
+      Random     0.7965    0.8012    0.7988       171
+     Scratch     0.0194    0.0506    0.0280       237
+
+    accuracy                         0.2562     33410
+   macro avg     0.6132    0.5701    0.4770     33410
+weighted avg     0.8689    0.2562    0.3101     33410

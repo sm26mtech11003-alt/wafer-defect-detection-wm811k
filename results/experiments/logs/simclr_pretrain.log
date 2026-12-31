@@ -1,0 +1,52 @@
+2026-11-23 20:31:56 | INFO | SimCLR pre-training on 150000 unlabelled wafers, batch 512, 50 epochs
+2026-11-23 20:33:43 | INFO | SimCLR ep   1 | NT-Xent 3.7612 | pos-cos 0.892 | 86.9s | kNN-monitor F1 0.6022
+2026-11-23 20:34:56 | INFO | SimCLR ep   2 | NT-Xent 2.7594 | pos-cos 0.941 | 72.9s
+2026-11-23 20:36:09 | INFO | SimCLR ep   3 | NT-Xent 2.5904 | pos-cos 0.952 | 73.4s
+2026-11-23 20:37:22 | INFO | SimCLR ep   4 | NT-Xent 2.5039 | pos-cos 0.958 | 73.2s
+2026-11-23 20:38:43 | INFO | SimCLR ep   5 | NT-Xent 2.4555 | pos-cos 0.962 | 80.3s
+2026-11-23 20:40:01 | INFO | SimCLR ep   6 | NT-Xent 2.4163 | pos-cos 0.966 | 78.5s
+2026-11-23 20:41:19 | INFO | SimCLR ep   7 | NT-Xent 2.3938 | pos-cos 0.968 | 77.7s
+2026-11-23 20:42:32 | INFO | SimCLR ep   8 | NT-Xent 2.3740 | pos-cos 0.970 | 73.3s
+2026-11-23 20:43:40 | INFO | SimCLR ep   9 | NT-Xent 2.3985 | pos-cos 0.965 | 67.2s
+2026-11-23 20:44:48 | INFO | SimCLR ep  10 | NT-Xent 2.3518 | pos-cos 0.972 | 66.9s | kNN-monitor F1 0.6246
+2026-11-23 20:45:54 | INFO | SimCLR ep  11 | NT-Xent 2.3414 | pos-cos 0.973 | 66.1s
+2026-11-23 20:47:02 | INFO | SimCLR ep  12 | NT-Xent 2.3386 | pos-cos 0.973 | 68.4s
+2026-11-23 20:48:08 | INFO | SimCLR ep  13 | NT-Xent 2.3274 | pos-cos 0.975 | 66.2s
+2026-11-23 20:49:15 | INFO | SimCLR ep  14 | NT-Xent 2.3206 | pos-cos 0.976 | 66.2s
+2026-11-23 20:50:24 | INFO | SimCLR ep  15 | NT-Xent 2.3308 | pos-cos 0.974 | 69.1s
+2026-11-23 20:51:36 | INFO | SimCLR ep  16 | NT-Xent 2.3091 | pos-cos 0.977 | 72.2s
+2026-11-23 20:52:40 | INFO | SimCLR ep  17 | NT-Xent 2.3087 | pos-cos 0.977 | 64.3s
+2026-11-23 20:53:45 | INFO | SimCLR ep  18 | NT-Xent 2.3000 | pos-cos 0.978 | 64.2s
+2026-11-23 20:54:49 | INFO | SimCLR ep  19 | NT-Xent 2.2962 | pos-cos 0.979 | 64.2s
+2026-11-23 20:55:54 | INFO | SimCLR ep  20 | NT-Xent 2.2958 | pos-cos 0.978 | 64.2s | kNN-monitor F1 0.6355
+2026-11-23 20:56:59 | INFO | SimCLR ep  21 | NT-Xent 2.2896 | pos-cos 0.979 | 64.4s
+2026-11-23 20:58:03 | INFO | SimCLR ep  22 | NT-Xent 2.2847 | pos-cos 0.980 | 64.3s
+2026-11-23 20:59:07 | INFO | SimCLR ep  23 | NT-Xent 2.2795 | pos-cos 0.981 | 64.2s
+2026-11-23 21:00:11 | INFO | SimCLR ep  24 | NT-Xent 2.2837 | pos-cos 0.980 | 64.2s
+2026-11-23 21:01:16 | INFO | SimCLR ep  25 | NT-Xent 2.2760 | pos-cos 0.981 | 64.2s
+2026-11-23 21:02:20 | INFO | SimCLR ep  26 | NT-Xent 2.2729 | pos-cos 0.982 | 64.3s
+2026-11-23 21:03:24 | INFO | SimCLR ep  27 | NT-Xent 2.2709 | pos-cos 0.982 | 64.2s
+2026-11-23 21:04:28 | INFO | SimCLR ep  28 | NT-Xent 2.2793 | pos-cos 0.980 | 64.2s
+2026-11-23 21:05:33 | INFO | SimCLR ep  29 | NT-Xent 2.2849 | pos-cos 0.979 | 64.2s
+2026-11-23 21:06:38 | INFO | SimCLR ep  30 | NT-Xent 2.2665 | pos-cos 0.982 | 64.2s | kNN-monitor F1 0.6665
+2026-11-23 21:07:42 | INFO | SimCLR ep  31 | NT-Xent 2.2614 | pos-cos 0.983 | 64.2s
+2026-11-23 21:08:46 | INFO | SimCLR ep  32 | NT-Xent 2.2600 | pos-cos 0.983 | 64.2s
+2026-11-23 21:09:51 | INFO | SimCLR ep  33 | NT-Xent 2.2572 | pos-cos 0.984 | 64.3s
+2026-11-23 21:10:55 | INFO | SimCLR ep  34 | NT-Xent 2.2563 | pos-cos 0.984 | 64.3s
+2026-11-23 21:11:59 | INFO | SimCLR ep  35 | NT-Xent 2.2542 | pos-cos 0.984 | 64.2s
+2026-11-23 21:13:03 | INFO | SimCLR ep  36 | NT-Xent 2.2521 | pos-cos 0.984 | 64.2s
+2026-11-23 21:14:08 | INFO | SimCLR ep  37 | NT-Xent 2.2550 | pos-cos 0.983 | 64.2s
+2026-11-23 21:15:12 | INFO | SimCLR ep  38 | NT-Xent 2.2500 | pos-cos 0.984 | 64.2s
+2026-11-23 21:16:16 | INFO | SimCLR ep  39 | NT-Xent 2.2494 | pos-cos 0.984 | 64.2s
+2026-11-23 21:17:22 | INFO | SimCLR ep  40 | NT-Xent 2.2474 | pos-cos 0.985 | 64.2s | kNN-monitor F1 0.6382
+2026-11-23 21:18:26 | INFO | SimCLR ep  41 | NT-Xent 2.2456 | pos-cos 0.985 | 64.3s
+2026-11-23 21:19:30 | INFO | SimCLR ep  42 | NT-Xent 2.2449 | pos-cos 0.985 | 64.3s
+2026-11-23 21:20:34 | INFO | SimCLR ep  43 | NT-Xent 2.2435 | pos-cos 0.985 | 64.3s
+2026-11-23 21:21:39 | INFO | SimCLR ep  44 | NT-Xent 2.2425 | pos-cos 0.985 | 64.2s
+2026-11-23 21:22:43 | INFO | SimCLR ep  45 | NT-Xent 2.2423 | pos-cos 0.985 | 64.2s
+2026-11-23 21:23:47 | INFO | SimCLR ep  46 | NT-Xent 2.2431 | pos-cos 0.985 | 64.2s
+2026-11-23 21:24:51 | INFO | SimCLR ep  47 | NT-Xent 2.2426 | pos-cos 0.985 | 64.2s
+2026-11-23 21:25:56 | INFO | SimCLR ep  48 | NT-Xent 2.2410 | pos-cos 0.985 | 64.3s
+2026-11-23 21:27:00 | INFO | SimCLR ep  49 | NT-Xent 2.2410 | pos-cos 0.985 | 64.2s
+2026-11-23 21:28:05 | INFO | SimCLR ep  50 | NT-Xent 2.2410 | pos-cos 0.985 | 64.2s | kNN-monitor F1 0.6212
+2026-11-23 21:28:54 | INFO | simclr_linear_open7_s0: linear probe val macroF1=0.7640 test macroF1=0.7886 acc=0.9403

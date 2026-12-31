@@ -1,0 +1,308 @@
+{
+  "tag": "conventional_open7_dt_hc",
+  "protocol": "open7",
+  "model": "dt",
+  "rep": "hc",
+  "best_config": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "class_weight": "balanced"
+  },
+  "val": {
+    "accuracy": 0.9423326590380725,
+    "balanced_accuracy": 0.8663020187172668,
+    "macro_precision": 0.761838057574274,
+    "macro_recall": 0.8663020187172668,
+    "macro_f1": 0.8067178774657978,
+    "weighted_precision": 0.9546932442520271,
+    "weighted_recall": 0.9423326590380725,
+    "weighted_f1": 0.9469545839285413,
+    "defect_macro_f1": 0.7792360515755022,
+    "per_class": {
+      "none": {
+        "precision": 0.9890526930375128,
+        "recall": 0.9547696209666056,
+        "f1": 0.9716088328075709,
+        "support": 28388
+      },
+      "Center": {
+        "precision": 0.7578740157480315,
+        "recall": 0.8984830805134189,
+        "f1": 0.8222103577148959,
+        "support": 857
+      },
+      "Edge-Loc": {
+        "precision": 0.5379581151832461,
+        "recall": 0.7980582524271844,
+        "f1": 0.6426896012509773,
+        "support": 1030
+      },
+      "Edge-Ring": {
+        "precision": 0.955079122001021,
+        "recall": 0.967425025853154,
+        "f1": 0.9612124325712817,
+        "support": 1934
+      },
+      "Loc": {
+        "precision": 0.48697394789579157,
+        "recall": 0.680672268907563,
+        "f1": 0.5677570093457944,
+        "support": 714
+      },
+      "Near-full": {
+        "precision": 0.9032258064516129,
+        "recall": 1.0,
+        "f1": 0.9491525423728814,
+        "support": 28
+      },
+      "Random": {
+        "precision": 0.7027027027027027,
+        "recall": 0.7647058823529411,
+        "f1": 0.7323943661971831,
+        "support": 170
+      }
+    },
+    "confusion_matrix": [
+      [
+        27104,
+        207,
+        560,
+        61,
+        423,
+        0,
+        33
+      ],
+      [
+        60,
+        770,
+        8,
+        0,
+        18,
+        0,
+        1
+      ],
+      [
+        108,
+        1,
+        822,
+        25,
+        64,
+        0,
+        10
+      ],
+      [
+        12,
+        1,
+        48,
+        1871,
+        0,
+        0,
+        2
+      ],
+      [
+        116,
+        24,
+        78,
+        1,
+        486,
+        0,
+        9
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        28,
+        0
+      ],
+      [
+        4,
+        13,
+        12,
+        1,
+        7,
+        3,
+        130
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.933821305426169,
+    "balanced_accuracy": 0.866270969170878,
+    "macro_precision": 0.7455203786756689,
+    "macro_recall": 0.866270969170878,
+    "macro_f1": 0.7953176095618658,
+    "weighted_precision": 0.9505089836096927,
+    "weighted_recall": 0.933821305426169,
+    "weighted_f1": 0.9400557731046971,
+    "defect_macro_f1": 0.7667320779556471,
+    "per_class": {
+      "none": {
+        "precision": 0.9883836707600399,
+        "recall": 0.9461978394407965,
+        "f1": 0.9668307991991776,
+        "support": 28326
+      },
+      "Center": {
+        "precision": 0.7129455909943715,
+        "recall": 0.8868144690781797,
+        "f1": 0.7904316172646906,
+        "support": 857
+      },
+      "Edge-Loc": {
+        "precision": 0.5407754010695187,
+        "recall": 0.7854368932038835,
+        "f1": 0.6405384006334125,
+        "support": 1030
+      },
+      "Edge-Ring": {
+        "precision": 0.942288049029622,
+        "recall": 0.9534883720930233,
+        "f1": 0.9478551245825841,
+        "support": 1935
+      },
+      "Loc": {
+        "precision": 0.409435551811289,
+        "recall": 0.6797202797202797,
+        "f1": 0.5110410094637224,
+        "support": 715
+      },
+      "Near-full": {
+        "precision": 0.9310344827586207,
+        "recall": 0.9642857142857143,
+        "f1": 0.9473684210526315,
+        "support": 28
+      },
+      "Random": {
+        "precision": 0.69377990430622,
+        "recall": 0.847953216374269,
+        "f1": 0.7631578947368421,
+        "support": 171
+      }
+    },
+    "confusion_matrix": [
+      [
+        26802,
+        274,
+        530,
+        81,
+        597,
+        0,
+        42
+      ],
+      [
+        52,
+        760,
+        9,
+        1,
+        32,
+        0,
+        3
+      ],
+      [
+        110,
+        6,
+        809,
+        30,
+        63,
+        0,
+        12
+      ],
+      [
+        32,
+        1,
+        53,
+        1845,
+        3,
+        0,
+        1
+      ],
+      [
+        120,
+        23,
+        81,
+        0,
+        486,
+        0,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        27,
+        1
+      ],
+      [
+        1,
+        2,
+        14,
+        1,
+        6,
+        2,
+        145
+      ]
+    ]
+  },
+  "fit_seconds": 3.1310566999891307,
+  "test_inference_seconds": 0.006836899992777035,
+  "inference_ms_per_wafer": 0.0002067902726022937,
+  "model_size_mb": 0.3216571807861328,
+  "n_train": 34205,
+  "osr_msp_test": {
+    "auroc": 0.5,
+    "aupr_out": 0.010416043100868003,
+    "aupr_in": 0.989583956899132,
+    "fpr95": 1.0,
+    "n_known": 33062,
+    "n_unknown": 348
+  },
+  "osr_msp_val_reference": {
+    "auroc": 0.5,
+    "aupr_out": 0.010368112824190272,
+    "aupr_in": 0.9896318871758097,
+    "fpr95": 1.0,
+    "n_known": 33121,
+    "n_unknown": 347
+  },
+  "osr_msp_threshold": {
+    "threshold": 0.0,
+    "unknown_precision": 0.0,
+    "unknown_recall": 0.0,
+    "unknown_f1": 0.0,
+    "known_false_rejection_rate": 0.0,
+    "unknown_false_acceptance_rate": 1.0,
+    "confusion_known_unknown": [
+      [
+        33062,
+        0
+      ],
+      [
+        348,
+        0
+      ]
+    ]
+  },
+  "unknown_assigned_to": {
+    "Donut": {
+      "Loc": 53,
+      "Center": 31,
+      "Random": 9,
+      "none": 8,
+      "Edge-Loc": 6,
+      "Edge-Ring": 4
+    },
+    "Scratch": {
+      "none": 140,
+      "Loc": 71,
+      "Edge-Ring": 15,
+      "Edge-Loc": 7,
+      "Center": 2,
+      "Random": 2
+    }
+  }
+}

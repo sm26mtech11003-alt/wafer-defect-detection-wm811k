@@ -1,0 +1,26 @@
+{
+  "tag": "cae_pool_open7_s0",
+  "mode": "pool",
+  "seed": 0,
+  "epochs": 40,
+  "batch_size": 256,
+  "steps_per_epoch": 300,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "augment": true,
+  "patience": 6,
+  "loss": "binary cross-entropy (both channels)",
+  "latent_dim": 128,
+  "n_params": 1381634,
+  "sampling": "uniform (unlabelled)",
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "numpy": "2.5.4",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "sklearn": "1.8.0"
+  }
+}

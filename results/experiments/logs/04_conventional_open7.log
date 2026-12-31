@@ -1,0 +1,114 @@
+2026-11-23 19:12:25 | INFO | [open7] sizes: train=34205, val=33121, val_unk=347, test=33062, test_unk=348
+2026-11-23 19:12:39 | INFO | PCA(64) explained variance = 0.491
+2026-11-23 19:14:34 | INFO | conventional_open7_lr_hc {'C': 0.1, 'class_weight': 'balanced'} -> val macroF1=0.7940 acc=0.9314 fit=114.8s
+2026-11-23 19:14:39 | INFO | conventional_open7_lr_hc {'C': 1.0, 'class_weight': 'balanced'} -> val macroF1=0.8065 acc=0.9342 fit=4.7s
+2026-11-23 19:14:45 | INFO | conventional_open7_lr_hc {'C': 10.0, 'class_weight': 'balanced'} -> val macroF1=0.8006 acc=0.9339 fit=6.3s
+2026-11-23 19:14:45 | INFO | conventional_open7_lr_hc OSR(MSP) test AUROC=0.7336 FPR95=0.8793
+2026-11-23 19:14:46 | INFO | conventional_open7_lr_hc BEST {'C': 1.0, 'class_weight': 'balanced'}: test macroF1=0.7779 acc=0.9258 inf=0.000 ms/wafer size=0.0MB
+2026-11-23 19:14:49 | INFO | conventional_open7_lr_pca {'C': 0.1, 'class_weight': 'balanced'} -> val macroF1=0.6291 acc=0.6784 fit=3.1s
+2026-11-23 19:14:52 | INFO | conventional_open7_lr_pca {'C': 1.0, 'class_weight': 'balanced'} -> val macroF1=0.6175 acc=0.6768 fit=3.8s
+2026-11-23 19:14:55 | INFO | conventional_open7_lr_pca {'C': 10.0, 'class_weight': 'balanced'} -> val macroF1=0.6115 acc=0.6779 fit=2.7s
+2026-11-23 19:14:55 | INFO | conventional_open7_lr_pca OSR(MSP) test AUROC=0.4124 FPR95=0.9799
+2026-11-23 19:14:55 | INFO | conventional_open7_lr_pca BEST {'C': 0.1, 'class_weight': 'balanced'}: test macroF1=0.5455 acc=0.5635 inf=0.000 ms/wafer size=0.0MB
+2026-11-23 19:31:51 | INFO | conventional_open7_lr_pix {'C': 0.1, 'class_weight': 'balanced'} -> val macroF1=0.5966 acc=0.6940 fit=1015.3s
+2026-11-23 19:41:36 | INFO | conventional_open7_lr_pix {'C': 1.0, 'class_weight': 'balanced'} -> val macroF1=0.5227 acc=0.6811 fit=584.3s
+2026-11-23 19:51:14 | INFO | conventional_open7_lr_pix {'C': 10.0, 'class_weight': 'balanced'} -> val macroF1=0.4948 acc=0.6775 fit=578.0s
+2026-11-23 19:51:14 | INFO | conventional_open7_lr_pix OSR(MSP) test AUROC=0.4477 FPR95=0.9483
+2026-11-23 19:51:14 | INFO | conventional_open7_lr_pix BEST {'C': 0.1, 'class_weight': 'balanced'}: test macroF1=0.5513 acc=0.5924 inf=0.007 ms/wafer size=0.1MB
+2026-11-23 19:51:17 | INFO | conventional_open7_dt_hc {'max_depth': 10, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.7232 acc=0.8720 fit=2.3s
+2026-11-23 19:51:19 | INFO | conventional_open7_dt_hc {'max_depth': 10, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.7166 acc=0.8685 fit=2.2s
+2026-11-23 19:51:22 | INFO | conventional_open7_dt_hc {'max_depth': 20, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.8042 acc=0.9355 fit=2.9s
+2026-11-23 19:51:25 | INFO | conventional_open7_dt_hc {'max_depth': 20, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.7619 acc=0.9140 fit=2.7s
+2026-11-23 19:51:28 | INFO | conventional_open7_dt_hc {'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.8067 acc=0.9423 fit=3.1s
+2026-11-23 19:51:31 | INFO | conventional_open7_dt_hc {'max_depth': None, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.7673 acc=0.9175 fit=2.8s
+2026-11-23 19:51:31 | INFO | conventional_open7_dt_hc OSR(MSP) test AUROC=0.5000 FPR95=1.0000
+2026-11-23 19:51:31 | INFO | conventional_open7_dt_hc BEST {'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'}: test macroF1=0.7953 acc=0.9338 inf=0.000 ms/wafer size=0.3MB
+2026-11-23 19:51:33 | INFO | conventional_open7_dt_pca {'max_depth': 10, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.6156 acc=0.7280 fit=2.3s
+2026-11-23 19:51:35 | INFO | conventional_open7_dt_pca {'max_depth': 10, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.6253 acc=0.7272 fit=2.3s
+2026-11-23 19:51:39 | INFO | conventional_open7_dt_pca {'max_depth': 20, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.6550 acc=0.8295 fit=3.6s
+2026-11-23 19:51:42 | INFO | conventional_open7_dt_pca {'max_depth': 20, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.6348 acc=0.7944 fit=3.5s
+2026-11-23 19:51:48 | INFO | conventional_open7_dt_pca {'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.6614 acc=0.8477 fit=6.1s
+2026-11-23 19:51:54 | INFO | conventional_open7_dt_pca {'max_depth': None, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.6237 acc=0.7676 fit=6.0s
+2026-11-23 19:51:55 | INFO | conventional_open7_dt_pca OSR(MSP) test AUROC=0.5000 FPR95=1.0000
+2026-11-23 19:51:55 | INFO | conventional_open7_dt_pca BEST {'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'}: test macroF1=0.6483 acc=0.8264 inf=0.000 ms/wafer size=0.7MB
+2026-11-23 19:52:03 | INFO | conventional_open7_dt_pix {'max_depth': 10, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.4834 acc=0.6265 fit=8.7s
+2026-11-23 19:52:12 | INFO | conventional_open7_dt_pix {'max_depth': 10, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.4677 acc=0.6218 fit=8.5s
+2026-11-23 19:52:26 | INFO | conventional_open7_dt_pix {'max_depth': 20, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.5361 acc=0.7986 fit=14.3s
+2026-11-23 19:52:40 | INFO | conventional_open7_dt_pix {'max_depth': 20, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.5108 acc=0.7378 fit=13.9s
+2026-11-23 19:53:01 | INFO | conventional_open7_dt_pix {'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'} -> val macroF1=0.5383 acc=0.7977 fit=21.3s
+2026-11-23 19:53:21 | INFO | conventional_open7_dt_pix {'max_depth': None, 'min_samples_leaf': 5, 'class_weight': 'balanced'} -> val macroF1=0.4868 acc=0.6890 fit=19.2s
+2026-11-23 19:53:21 | INFO | conventional_open7_dt_pix OSR(MSP) test AUROC=0.5000 FPR95=1.0000
+2026-11-23 19:53:21 | INFO | conventional_open7_dt_pix BEST {'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'}: test macroF1=0.4914 acc=0.7641 inf=0.001 ms/wafer size=0.7MB
+2026-11-23 19:53:22 | INFO | conventional_open7_knn_hc {'n_neighbors': 1, 'weights': 'distance'} -> val macroF1=0.8234 acc=0.9518 fit=0.0s
+2026-11-23 19:53:23 | INFO | conventional_open7_knn_hc {'n_neighbors': 5, 'weights': 'distance'} -> val macroF1=0.8466 acc=0.9640 fit=0.0s
+2026-11-23 19:53:25 | INFO | conventional_open7_knn_hc {'n_neighbors': 15, 'weights': 'distance'} -> val macroF1=0.8277 acc=0.9633 fit=0.0s
+2026-11-23 19:53:26 | INFO | conventional_open7_knn_hc {'n_neighbors': 35, 'weights': 'distance'} -> val macroF1=0.8263 acc=0.9620 fit=0.0s
+2026-11-23 19:53:31 | INFO | conventional_open7_knn_hc OSR(MSP) test AUROC=0.7338 FPR95=0.6552
+2026-11-23 19:53:31 | INFO | conventional_open7_knn_hc BEST {'n_neighbors': 5, 'weights': 'distance'}: test macroF1=0.8419 acc=0.9663 inf=0.042 ms/wafer size=12.0MB
+2026-11-23 19:53:32 | INFO | conventional_open7_knn_pca {'n_neighbors': 1, 'weights': 'distance'} -> val macroF1=0.7597 acc=0.9226 fit=0.0s
+2026-11-23 19:53:33 | INFO | conventional_open7_knn_pca {'n_neighbors': 5, 'weights': 'distance'} -> val macroF1=0.8108 acc=0.9515 fit=0.0s
+2026-11-23 19:53:35 | INFO | conventional_open7_knn_pca {'n_neighbors': 15, 'weights': 'distance'} -> val macroF1=0.8214 acc=0.9550 fit=0.0s
+2026-11-23 19:53:36 | INFO | conventional_open7_knn_pca {'n_neighbors': 35, 'weights': 'distance'} -> val macroF1=0.7958 acc=0.9539 fit=0.0s
+2026-11-23 19:53:40 | INFO | conventional_open7_knn_pca OSR(MSP) test AUROC=0.6648 FPR95=0.8420
+2026-11-23 19:53:40 | INFO | conventional_open7_knn_pca BEST {'n_neighbors': 15, 'weights': 'distance'}: test macroF1=0.7952 acc=0.9449 inf=0.037 ms/wafer size=8.6MB
+2026-11-23 19:53:51 | INFO | conventional_open7_knn_pix {'n_neighbors': 1, 'weights': 'distance'} -> val macroF1=0.4324 acc=0.3155 fit=0.0s
+2026-11-23 19:54:02 | INFO | conventional_open7_knn_pix {'n_neighbors': 5, 'weights': 'distance'} -> val macroF1=0.4877 acc=0.3042 fit=0.0s
+2026-11-23 19:54:13 | INFO | conventional_open7_knn_pix {'n_neighbors': 15, 'weights': 'distance'} -> val macroF1=0.5147 acc=0.2822 fit=0.0s
+2026-11-23 19:54:24 | INFO | conventional_open7_knn_pix {'n_neighbors': 35, 'weights': 'distance'} -> val macroF1=0.5162 acc=0.2794 fit=0.0s
+2026-11-23 19:54:59 | INFO | conventional_open7_knn_pix OSR(MSP) test AUROC=0.5966 FPR95=0.9109
+2026-11-23 19:54:59 | INFO | conventional_open7_knn_pix BEST {'n_neighbors': 35, 'weights': 'distance'}: test macroF1=0.5184 acc=0.2745 inf=0.343 ms/wafer size=133.9MB
+2026-11-23 19:55:11 | INFO | conventional_open7_rf_hc {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'} -> val macroF1=0.8756 acc=0.9693 fit=11.3s
+2026-11-23 19:55:22 | INFO | conventional_open7_rf_hc {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': None, 'max_features': 'sqrt'} -> val macroF1=0.8787 acc=0.9702 fit=11.1s
+2026-11-23 19:55:33 | INFO | conventional_open7_rf_hc {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'} -> val macroF1=0.8571 acc=0.9585 fit=10.9s
+2026-11-23 19:55:44 | INFO | conventional_open7_rf_hc {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': None, 'max_features': 'sqrt'} -> val macroF1=0.8716 acc=0.9694 fit=10.6s
+2026-11-23 19:55:45 | INFO | conventional_open7_rf_hc OSR(MSP) test AUROC=0.9441 FPR95=0.3851
+2026-11-23 19:55:45 | INFO | conventional_open7_rf_hc BEST {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': None, 'max_features': 'sqrt'}: test macroF1=0.8850 acc=0.9732 inf=0.007 ms/wafer size=91.8MB
+2026-11-23 19:56:04 | INFO | conventional_open7_rf_pca {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'} -> val macroF1=0.8026 acc=0.9587 fit=18.1s
+2026-11-23 19:56:28 | INFO | conventional_open7_rf_pca {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': None, 'max_features': 'sqrt'} -> val macroF1=0.7968 acc=0.9591 fit=23.8s
+2026-11-23 19:56:46 | INFO | conventional_open7_rf_pca {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'} -> val macroF1=0.8168 acc=0.9576 fit=17.9s
+2026-11-23 19:57:08 | INFO | conventional_open7_rf_pca {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': None, 'max_features': 'sqrt'} -> val macroF1=0.7843 acc=0.9591 fit=21.7s
+2026-11-23 19:57:09 | INFO | conventional_open7_rf_pca OSR(MSP) test AUROC=0.6993 FPR95=0.7787
+2026-11-23 19:57:10 | INFO | conventional_open7_rf_pca BEST {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'}: test macroF1=0.8159 acc=0.9560 inf=0.008 ms/wafer size=146.6MB
+2026-11-23 19:57:33 | INFO | conventional_open7_rf_pix {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'} -> val macroF1=0.7167 acc=0.9449 fit=22.6s
+2026-11-23 19:58:29 | INFO | conventional_open7_rf_pix {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': None, 'max_features': 'sqrt'} -> val macroF1=0.7416 acc=0.9552 fit=54.6s
+2026-11-23 19:58:51 | INFO | conventional_open7_rf_pix {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'} -> val macroF1=0.7469 acc=0.9511 fit=21.9s
+2026-11-23 19:59:42 | INFO | conventional_open7_rf_pix {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': None, 'max_features': 'sqrt'} -> val macroF1=0.7211 acc=0.9530 fit=49.4s
+2026-11-23 19:59:46 | INFO | conventional_open7_rf_pix OSR(MSP) test AUROC=0.6603 FPR95=0.7989
+2026-11-23 19:59:46 | INFO | conventional_open7_rf_pix BEST {'n_estimators': 300, 'min_samples_leaf': 3, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'}: test macroF1=0.7564 acc=0.9503 inf=0.037 ms/wafer size=164.4MB
+2026-11-23 19:59:53 | INFO | conventional_open7_hgb_hc {'learning_rate': 0.05, 'max_leaf_nodes': 31, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.8723 acc=0.9614 fit=6.1s
+2026-11-23 20:00:00 | INFO | conventional_open7_hgb_hc {'learning_rate': 0.05, 'max_leaf_nodes': 63, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.8764 acc=0.9635 fit=6.9s
+2026-11-23 20:00:09 | INFO | conventional_open7_hgb_hc {'learning_rate': 0.1, 'max_leaf_nodes': 31, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.8705 acc=0.9606 fit=7.9s
+2026-11-23 20:00:13 | INFO | conventional_open7_hgb_hc {'learning_rate': 0.1, 'max_leaf_nodes': 63, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.8760 acc=0.9648 fit=4.2s
+2026-11-23 20:00:14 | INFO | conventional_open7_hgb_hc OSR(MSP) test AUROC=0.8716 FPR95=0.6408
+2026-11-23 20:00:14 | INFO | conventional_open7_hgb_hc BEST {'learning_rate': 0.05, 'max_leaf_nodes': 63, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True}: test macroF1=0.8673 acc=0.9638 inf=0.014 ms/wafer size=3.8MB
+2026-11-23 20:00:21 | INFO | conventional_open7_hgb_pca {'learning_rate': 0.05, 'max_leaf_nodes': 31, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.7671 acc=0.9201 fit=6.0s
+2026-11-23 20:00:29 | INFO | conventional_open7_hgb_pca {'learning_rate': 0.05, 'max_leaf_nodes': 63, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.7743 acc=0.9300 fit=6.9s
+2026-11-23 20:00:32 | INFO | conventional_open7_hgb_pca {'learning_rate': 0.1, 'max_leaf_nodes': 31, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.7691 acc=0.9195 fit=3.1s
+2026-11-23 20:00:36 | INFO | conventional_open7_hgb_pca {'learning_rate': 0.1, 'max_leaf_nodes': 63, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True} -> val macroF1=0.7929 acc=0.9389 fit=3.8s
+2026-11-23 20:00:37 | INFO | conventional_open7_hgb_pca OSR(MSP) test AUROC=0.6606 FPR95=0.9080
+2026-11-23 20:00:37 | INFO | conventional_open7_hgb_pca BEST {'learning_rate': 0.1, 'max_leaf_nodes': 63, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True}: test macroF1=0.7595 acc=0.9153 inf=0.008 ms/wafer size=2.8MB
+2026-11-23 20:00:59 | INFO | conventional_open7_mlp_hc {'hidden_layer_sizes': (256, 128), 'alpha': 0.0001, 'early_stopping': True, 'sample_weight': 'balanced'} -> val macroF1=0.8130 acc=0.9413 fit=21.9s
+2026-11-23 20:01:14 | INFO | conventional_open7_mlp_hc {'hidden_layer_sizes': (256, 128), 'alpha': 0.001, 'early_stopping': True, 'sample_weight': 'balanced'} -> val macroF1=0.8210 acc=0.9506 fit=15.0s
+2026-11-23 20:01:14 | INFO | conventional_open7_mlp_hc OSR(MSP) test AUROC=0.7628 FPR95=0.8362
+2026-11-23 20:01:14 | INFO | conventional_open7_mlp_hc BEST {'hidden_layer_sizes': (256, 128), 'alpha': 0.001, 'early_stopping': True, 'sample_weight': 'balanced'}: test macroF1=0.8353 acc=0.9519 inf=0.001 ms/wafer size=0.7MB
+2026-11-23 20:01:23 | INFO | conventional_open7_mlp_pca {'hidden_layer_sizes': (256, 128), 'alpha': 0.0001, 'early_stopping': True, 'sample_weight': 'balanced'} -> val macroF1=0.7235 acc=0.9018 fit=8.9s
+2026-11-23 20:01:32 | INFO | conventional_open7_mlp_pca {'hidden_layer_sizes': (256, 128), 'alpha': 0.001, 'early_stopping': True, 'sample_weight': 'balanced'} -> val macroF1=0.7260 acc=0.9017 fit=8.7s
+2026-11-23 20:01:32 | INFO | conventional_open7_mlp_pca OSR(MSP) test AUROC=0.5621 FPR95=0.9310
+2026-11-23 20:01:32 | INFO | conventional_open7_mlp_pca BEST {'hidden_layer_sizes': (256, 128), 'alpha': 0.001, 'early_stopping': True, 'sample_weight': 'balanced'}: test macroF1=0.6752 acc=0.8227 inf=0.001 ms/wafer size=0.6MB
+2026-11-23 20:02:15 | INFO | conventional_open7_svm_hc {'C': 1.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'} -> val macroF1=0.8174 acc=0.9316 fit=18.8s
+2026-11-23 20:02:52 | INFO | conventional_open7_svm_hc {'C': 10.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'} -> val macroF1=0.8477 acc=0.9481 fit=12.0s
+2026-11-23 20:03:56 | INFO | conventional_open7_svm_hc {'C': 100.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'} -> val macroF1=0.8700 acc=0.9602 fit=24.6s
+2026-11-23 20:06:56 | INFO | conventional_open7_svm_hc OSR(MSP) test AUROC=0.8622 FPR95=0.5374
+2026-11-23 20:06:56 | INFO | conventional_open7_svm_hc BEST {'C': 100.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'}: test macroF1=0.8773 acc=0.9663 inf=1.058 ms/wafer size=3.5MB
+2026-11-23 20:08:04 | INFO | conventional_open7_svm_pca {'C': 1.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'} -> val macroF1=0.7890 acc=0.9278 fit=29.1s
+2026-11-23 20:09:25 | INFO | conventional_open7_svm_pca {'C': 10.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'} -> val macroF1=0.8140 acc=0.9450 fit=14.5s
+2026-11-23 20:10:52 | INFO | conventional_open7_svm_pca {'C': 100.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'} -> val macroF1=0.8096 acc=0.9426 fit=31.1s
+2026-11-23 20:16:31 | INFO | conventional_open7_svm_pca OSR(MSP) test AUROC=0.7295 FPR95=0.8046
+2026-11-23 20:16:31 | INFO | conventional_open7_svm_pca BEST {'C': 10.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'}: test macroF1=0.7745 acc=0.9157 inf=1.386 ms/wafer size=6.3MB
+2026-11-23 20:16:50 | INFO | feature-space OSR hc kNN distance (k=10): AUROC=0.7134 FPR95=0.5862
+2026-11-23 20:16:50 | INFO | feature-space OSR hc Mahalanobis (class-conditional): AUROC=0.6724 FPR95=0.6351
+2026-11-23 20:16:50 | INFO | feature-space OSR hc Isolation Forest: AUROC=0.6928 FPR95=0.6667
+2026-11-23 20:17:06 | INFO | feature-space OSR pca kNN distance (k=10): AUROC=0.6031 FPR95=0.6810
+2026-11-23 20:17:06 | INFO | feature-space OSR pca Mahalanobis (class-conditional): AUROC=0.5961 FPR95=0.6753
+2026-11-23 20:17:06 | INFO | feature-space OSR pca Isolation Forest: AUROC=0.5954 FPR95=0.6782
+2026-11-23 20:17:06 | INFO | done

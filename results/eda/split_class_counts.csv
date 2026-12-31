@@ -1,0 +1,10 @@
+failureType,train,val,test
+none,87559,28388,28326
+Center,2572,857,857
+Donut,333,111,111
+Edge-Loc,3091,1030,1030
+Edge-Ring,5803,1934,1935
+Loc,2143,714,715
+Near-full,85,28,28
+Random,511,170,171
+Scratch,709,236,237

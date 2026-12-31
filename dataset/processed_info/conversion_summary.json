@@ -1,0 +1,76 @@
+{
+  "source_file": "data\\raw\\LSWMD.pkl",
+  "n_wafers": 811457,
+  "columns": [
+    "dieSize",
+    "waferIndex",
+    "waferMap",
+    "lotName",
+    "trianTestLabel",
+    "failureType"
+  ],
+  "column_info": {
+    "dieSize": {
+      "array_dtype": "float64",
+      "element_type": "float64",
+      "example": "np.float64(1683.0)"
+    },
+    "waferIndex": {
+      "array_dtype": "float64",
+      "element_type": "float64",
+      "example": "np.float64(1.0)"
+    },
+    "waferMap": {
+      "array_dtype": "object",
+      "element_type": "ndarray",
+      "example": "ndarray shape=(45, 48) dtype=uint8"
+    },
+    "lotName": {
+      "array_dtype": "object",
+      "element_type": "str_",
+      "example": "np.str_('lot1')"
+    },
+    "trianTestLabel": {
+      "array_dtype": "object",
+      "element_type": "ndarray",
+      "example": "array([['Training']], dtype='<U8')"
+    },
+    "failureType": {
+      "array_dtype": "object",
+      "element_type": "ndarray",
+      "example": "array([['none']], dtype='<U4')"
+    }
+  },
+  "pickle_pandas_classes_stubbed": [
+    "pandas.core.frame.DataFrame",
+    "pandas.core.internals.BlockManager",
+    "pandas.indexes.base.Index",
+    "pandas.indexes.range.RangeIndex"
+  ],
+  "wafer_dtypes": {
+    "uint8": 811457
+  },
+  "n_non2d_or_empty": 0,
+  "n_unexpected_values": 0,
+  "raw_archive_MiB": 1827.5216073989868,
+  "load_seconds": 9.197189807891846,
+  "total_seconds": 42.18751931190491,
+  "n_labelled": 172950,
+  "failureType_counts": {
+    "<NA>": 638507,
+    "none": 147431,
+    "Edge-Ring": 9680,
+    "Edge-Loc": 5189,
+    "Center": 4294,
+    "Loc": 3593,
+    "Scratch": 1193,
+    "Random": 866,
+    "Donut": 555,
+    "Near-full": 149
+  },
+  "trianTestLabel_counts": {
+    "<NA>": 638507,
+    "Test": 118595,
+    "Training": 54355
+  }
+}

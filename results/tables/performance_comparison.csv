@@ -1,0 +1,11 @@
+model,family,val_macro_f1,test_macro_f1,test_macro_f1_std,test_accuracy,test_weighted_f1,test_balanced_accuracy,test_defect_macro_f1,fit_seconds,cpu_ms_per_wafer,model_size_mb,n_seeds,best_config,val_macro_f1_std,test_accuracy_std,test_weighted_f1_std,test_balanced_accuracy_std,test_defect_macro_f1_std,gpu_ms_per_wafer,n_params,tags
+CNN (proposed),deep,0.89949,0.88951,0.0018,0.97988,0.97968,0.88657,0.87672,418.88454,2.43491,4.50942,3,,0.0015,2e-05,8e-05,0.00442,0.00203,0.1742,1175241.0,"cnn_closed9_s0,cnn_closed9_s1,cnn_closed9_s2"
+CNN (same 20k-none subset),deep,0.8768,0.87614,0.0,0.97465,0.97512,0.89909,0.86202,224.87327,2.42133,4.50985,1,,0.0,0.0,0.0,0.0,0.0,0.17235,1175241.0,cnn_closed9_s0_cap20k
+Random Forest [hc],conventional,0.84896,0.85875,0.0,0.97004,0.97007,0.8566,0.84278,12.22935,0.00791,149.94133,1,"{'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'}",,,,,,,,
+Gradient Boosting (HGB) [hc],conventional,0.85347,0.85289,0.0,0.96223,0.96487,0.9047,0.83667,22.25323,0.02374,3.41371,1,"{'learning_rate': 0.1, 'max_leaf_nodes': 63, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True}",,,,,,,,
+SVM (RBF) [hc],conventional,0.83626,0.84221,0.0,0.96058,0.96271,0.87872,0.82479,18.0032,1.24582,4.59584,1,"{'C': 100.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'}",,,,,,,,
+MLP (sklearn) [hc],conventional,0.78529,0.77928,0.0,0.92329,0.93508,0.89935,0.75677,85.93757,0.0016,0.66726,1,"{'hidden_layer_sizes': [256, 128], 'alpha': 0.0001, 'early_stopping': True, 'sample_weight': 'balanced'}",,,,,,,,
+K-Nearest Neighbours [hc],conventional,0.78766,0.77726,0.0,0.96016,0.957,0.75382,0.75164,0.00696,0.04563,12.37068,1,"{'n_neighbors': 5, 'weights': 'distance'}",,,,,,,,
+Decision Tree [hc],conventional,0.76149,0.73173,0.0,0.92293,0.93069,0.79261,0.70282,3.41004,0.00017,0.46713,1,"{'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'}",,,,,,,,
+Logistic Regression [hc],conventional,0.7525,0.71735,0.0,0.89773,0.91662,0.8934,0.689,4.71023,0.00031,0.007,1,"{'C': 1.0, 'class_weight': 'balanced'}",,,,,,,,
+"MLP (PyTorch, pixels)",deep,0.68511,0.69226,0.02323,0.93343,0.93401,0.73608,0.65794,25.36675,0.01568,4.53047,3,,0.01519,0.0112,0.0069,0.05454,0.02648,0.00272,1184265.0,"mlp_closed9_s0,mlp_closed9_s1,mlp_closed9_s2"

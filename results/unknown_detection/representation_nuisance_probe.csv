@@ -1,0 +1,5 @@
+representation,fail_ratio,log_n_dies
+CAE-pool encoder (frozen),0.8432966507353257,0.9259695732843202
+SimCLR encoder (frozen),0.9913759001065889,0.9825743722789392
+"SimCLR-init CNN, fine-tuned (seed 0)",0.9819580895020777,0.9675902280109442
+Supervised CNN (seed 0),0.9687623657907407,0.9498944621153179

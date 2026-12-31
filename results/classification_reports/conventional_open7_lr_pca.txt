@@ -1,0 +1,16 @@
+conventional_open7_lr_pca  best config {'C': 0.1, 'class_weight': 'balanced'}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9740    0.5250    0.6822     28326
+      Center     0.5035    0.9160    0.6498       857
+    Edge-Loc     0.1082    0.6932    0.1872      1030
+   Edge-Ring     0.7837    0.9044    0.8397      1935
+         Loc     0.0481    0.4629    0.0871       715
+   Near-full     0.8438    0.9643    0.9000        28
+      Random     0.3196    0.9064    0.4726       171
+
+    accuracy                         0.5635     33062
+   macro avg     0.5115    0.7675    0.5455     33062
+weighted avg     0.9002    0.5635    0.6614     33062

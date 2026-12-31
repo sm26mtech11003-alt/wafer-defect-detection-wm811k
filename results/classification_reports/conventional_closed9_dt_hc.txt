@@ -1,0 +1,18 @@
+conventional_closed9_dt_hc  best config {'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9866    0.9405    0.9630     28326
+      Center     0.7194    0.8973    0.7985       857
+       Donut     0.6729    0.6486    0.6606       111
+    Edge-Loc     0.5631    0.7408    0.6398      1030
+   Edge-Ring     0.9307    0.9514    0.9410      1935
+         Loc     0.3442    0.6322    0.4458       715
+   Near-full     0.9310    0.9643    0.9474        28
+      Random     0.6911    0.7719    0.7293       171
+     Scratch     0.3787    0.5865    0.4603       237
+
+    accuracy                         0.9229     33410
+   macro avg     0.6909    0.7926    0.7317     33410
+weighted avg     0.9428    0.9229    0.9307     33410

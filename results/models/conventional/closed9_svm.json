@@ -1,0 +1,10 @@
+{
+  "rep": "hc",
+  "val_macro_f1": 0.8362555433450396,
+  "config": {
+    "C": 100.0,
+    "gamma": "scale",
+    "kernel": "rbf",
+    "class_weight": "balanced"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "method": "SimCLR",
+  "epochs": 50,
+  "batch_size": 512,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "temperature": 0.2,
+  "warmup_epochs": 3,
+  "seed": 0,
+  "projector": "256-512-128 MLP",
+  "encoder": "WaferEncoder (same as supervised CNN)",
+  "augmentations": "rotation U(-180,180) + isotropic shrink 0.92-1.0, horizontal flip, die noise (salt <=2%, failing-die dropout <=30%); NO crop / translation / colour jitter",
+  "pretraining_data": "SSL pool: 150,000 unlabelled wafers (no labels used)",
+  "checkpoint_selection": "final epoch (fixed schedule, no label-based selection)",
+  "n_params_encoder": 1172928,
+  "n_params_total": 1371200,
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "numpy": "2.5.4",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "sklearn": "1.8.0"
+  }
+}

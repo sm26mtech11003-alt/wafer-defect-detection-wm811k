@@ -1,0 +1,87 @@
+{
+  "dedupe": {
+    "n_conflicting_wafers": 28,
+    "n_conflicting_groups": 14,
+    "n_redundant_copies_removed": 3238
+  },
+  "split": {
+    "chosen_seed": 2,
+    "balance_objective": 0.0007262484954061189,
+    "n_seeds_tried": 30
+  },
+  "leakage_checks": {
+    "components_in_multiple_splits": 0,
+    "lots_in_multiple_splits": 0,
+    "identical_maps_in_multiple_splits": 0
+  },
+  "ssl_pool": {
+    "n_unlabelled": 638507,
+    "after_excluding_eval_components": 605227,
+    "after_excluding_eval_hashes": 605226,
+    "after_dedup": 502313,
+    "pool_size": 150000
+  },
+  "n_labelled_after_dedupe": 169684,
+  "class_counts": {
+    "none": {
+      "train": 87559,
+      "val": 28388,
+      "test": 28326
+    },
+    "Center": {
+      "train": 2572,
+      "val": 857,
+      "test": 857
+    },
+    "Donut": {
+      "train": 333,
+      "val": 111,
+      "test": 111
+    },
+    "Edge-Loc": {
+      "train": 3091,
+      "val": 1030,
+      "test": 1030
+    },
+    "Edge-Ring": {
+      "train": 5803,
+      "val": 1934,
+      "test": 1935
+    },
+    "Loc": {
+      "train": 2143,
+      "val": 714,
+      "test": 715
+    },
+    "Near-full": {
+      "train": 85,
+      "val": 28,
+      "test": 28
+    },
+    "Random": {
+      "train": 511,
+      "val": 170,
+      "test": 171
+    },
+    "Scratch": {
+      "train": 709,
+      "val": 236,
+      "test": 237
+    }
+  },
+  "known_classes": [
+    "none",
+    "Center",
+    "Edge-Loc",
+    "Edge-Ring",
+    "Loc",
+    "Near-full",
+    "Random"
+  ],
+  "unknown_classes": [
+    "Donut",
+    "Scratch"
+  ],
+  "img_size": 64,
+  "seconds": 136.41011929512024
+}

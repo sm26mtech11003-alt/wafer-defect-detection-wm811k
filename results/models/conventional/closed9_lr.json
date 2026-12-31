@@ -1,0 +1,8 @@
+{
+  "rep": "hc",
+  "val_macro_f1": 0.7524967925682954,
+  "config": {
+    "C": 1.0,
+    "class_weight": "balanced"
+  }
+}

@@ -1,0 +1,18 @@
+conventional_closed9_rf_hc  best config {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': 'balanced_subsample', 'max_features': 'sqrt'}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9872    0.9859    0.9865     28326
+      Center     0.9467    0.9335    0.9401       857
+       Donut     0.9355    0.7838    0.8529       111
+    Edge-Loc     0.7318    0.8796    0.7989      1030
+   Edge-Ring     0.9858    0.9700    0.9779      1935
+         Loc     0.7709    0.6825    0.7240       715
+   Near-full     0.9000    0.9643    0.9310        28
+      Random     0.7311    0.9064    0.8094       171
+     Scratch     0.8563    0.6034    0.7079       237
+
+    accuracy                         0.9700     33410
+   macro avg     0.8717    0.8566    0.8587     33410
+weighted avg     0.9711    0.9700    0.9701     33410

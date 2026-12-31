@@ -1,0 +1,13 @@
+model,family,val_macro_f1,test_macro_f1,test_macro_f1_std,test_accuracy,test_weighted_f1,n_seeds
+"CNN (SimCLR init, fine-tuned)",deep,0.9168,0.91539,0.00449,0.9818,0.982,3
+CNN (scratch),deep,0.92302,0.91474,0.00191,0.98287,0.98289,3
+Random Forest [hc],conventional,0.8787,0.88497,0.0,0.9732,0.97383,1
+SVM (RBF) [hc],conventional,0.86999,0.87726,0.0,0.96631,0.96818,1
+Gradient Boosting (HGB) [hc],conventional,0.87637,0.86734,0.0,0.96383,0.96661,1
+K-Nearest Neighbours [hc],conventional,0.84657,0.84191,0.0,0.96634,0.96453,1
+MLP (sklearn) [hc],conventional,0.82103,0.83531,0.0,0.95194,0.95705,1
+Decision Tree [hc],conventional,0.80672,0.79532,0.0,0.93382,0.94006,1
+SimCLR frozen + linear probe,deep,0.76405,0.7886,0.0,0.94029,0.94265,1
+"MLP (PyTorch, pixels)",deep,0.78164,0.7886,0.00054,0.93173,0.93812,3
+Logistic Regression [hc],conventional,0.8065,0.7779,0.0,0.92584,0.93685,1
+CAE-pool frozen + linear probe,deep,0.60583,0.62686,0.0,0.92311,0.92065,1

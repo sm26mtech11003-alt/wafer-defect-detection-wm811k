@@ -1,0 +1,71 @@
+{
+  "n_wafers": 811457,
+  "n_labelled": 172950,
+  "n_unlabelled": 638507,
+  "pct_labelled": 21.313513839920045,
+  "n_lots": 46293,
+  "n_corrupt": 0,
+  "n_distinct_dims": 632,
+  "height_range": [
+    6,
+    300
+  ],
+  "width_range": [
+    3,
+    205
+  ],
+  "n_dies_stats": {
+    "count": 811457.0,
+    "mean": 1841.0,
+    "std": 2255.0,
+    "min": 3.0,
+    "25%": 710.0,
+    "50%": 953.0,
+    "75%": 1902.0,
+    "max": 48099.0
+  },
+  "missing_values_per_column": {
+    "lotName": 0,
+    "waferIndex": 0,
+    "dieSize": 0,
+    "failureType": 638507,
+    "trianTestLabel": 638507
+  },
+  "imbalance_ratio_none_to_nearfull": 989.4697986577181,
+  "imbalance_ratio_largest_to_smallest_defect": 64.96644295302013,
+  "top10_dims_share_pct": 44.432915114417646,
+  "dieSize_equals_n_dies_pct": 100.0,
+  "corr_dieSize_n_dies": 1.0,
+  "fail_ratio_median": {
+    "labelled_none": 0.09828674793243408,
+    "labelled_defect": 0.15879163146018982,
+    "unlabelled": 0.052546482533216476
+  },
+  "lots": {
+    "n_lots": 46293,
+    "fully_labelled": 4685,
+    "partially_labelled": 6077,
+    "unlabelled_only": 35531,
+    "wafers_per_lot_median": 24.0
+  },
+  "labelled_lots_with_multiple_failure_types": 4204,
+  "waferIndex_vs_defective_chi2": {
+    "chi2": 23.040217193426717,
+    "p": 0.5174249529585744,
+    "dof": 24
+  },
+  "duplicates": {
+    "n_dup_groups": 32630,
+    "n_wafers_in_dup_groups": 147488,
+    "pct_wafers_in_dup_groups": 18.175701238636183,
+    "groups_spanning_multiple_lots": 32392,
+    "groups_with_lt10_failing_dies": 5489,
+    "labelled_dup_groups": 3250
+  },
+  "original_split": {
+    "n_training": 54355,
+    "n_test": 118595,
+    "test_wafers_with_identical_map_in_training": 3158,
+    "lots_in_both": 0
+  }
+}

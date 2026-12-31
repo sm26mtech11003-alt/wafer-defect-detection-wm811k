@@ -1,0 +1,18 @@
+conventional_closed9_hgb_pca  best config {'learning_rate': 0.1, 'max_leaf_nodes': 63, 'max_iter': 400, 'class_weight': 'balanced', 'early_stopping': True}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9841    0.8915    0.9355     28326
+      Center     0.7397    0.9253    0.8222       857
+       Donut     0.8077    0.7568    0.7814       111
+    Edge-Loc     0.3670    0.8330    0.5095      1030
+   Edge-Ring     0.9363    0.9426    0.9395      1935
+         Loc     0.2455    0.6056    0.3493       715
+   Near-full     0.7222    0.9286    0.8125        28
+      Random     0.6303    0.8772    0.7335       171
+     Scratch     0.0996    0.1055    0.1025       237
+
+    accuracy                         0.8813     33410
+   macro avg     0.6147    0.7629    0.6651     33410
+weighted avg     0.9314    0.8813    0.8996     33410

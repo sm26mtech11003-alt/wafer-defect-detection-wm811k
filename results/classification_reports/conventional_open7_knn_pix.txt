@@ -1,0 +1,16 @@
+conventional_open7_knn_pix  best config {'n_neighbors': 35, 'weights': 'distance'}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9596    0.2005    0.3317     28326
+      Center     0.4470    0.8763    0.5920       857
+    Edge-Loc     0.8286    0.3942    0.5342      1030
+   Edge-Ring     0.0783    0.9959    0.1452      1935
+         Loc     0.8382    0.2028    0.3266       715
+   Near-full     0.7778    1.0000    0.8750        28
+      Random     0.8415    0.8070    0.8239       171
+
+    accuracy                         0.2745     33062
+   macro avg     0.6816    0.6395    0.5184     33062
+weighted avg     0.8873    0.2745    0.3367     33062

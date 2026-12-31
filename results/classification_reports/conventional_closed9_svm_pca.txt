@@ -1,0 +1,18 @@
+conventional_closed9_svm_pca  best config {'C': 100.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9850    0.9058    0.9437     28326
+      Center     0.7505    0.9335    0.8320       857
+       Donut     0.9487    0.6667    0.7831       111
+    Edge-Loc     0.4937    0.8427    0.6227      1030
+   Edge-Ring     0.9341    0.9602    0.9470      1935
+         Loc     0.2995    0.6434    0.4087       715
+   Near-full     0.8929    0.8929    0.8929        28
+      Random     0.6959    0.8830    0.7784       171
+     Scratch     0.0564    0.1646    0.0841       237
+
+    accuracy                         0.8959     33410
+   macro avg     0.6730    0.7659    0.6992     33410
+weighted avg     0.9380    0.8959    0.9122     33410

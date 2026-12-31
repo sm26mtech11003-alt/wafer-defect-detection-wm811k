@@ -1,0 +1,11 @@
+{
+  "rep": "hc",
+  "val_macro_f1": 0.8763744745279649,
+  "config": {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 63,
+    "max_iter": 400,
+    "class_weight": "balanced",
+    "early_stopping": true
+  }
+}

@@ -1,0 +1,22 @@
+2026-11-23 22:14:44 | INFO | mlp_closed9_s1: device=cuda sizes train=102806, val=33468, test=33410, train_ref=35247
+2026-11-23 22:14:46 | INFO | ep   1 | train loss 0.8222 acc 0.7801 | val loss 1.8649 acc 0.8574 macroF1 0.1581 | 1.4s
+2026-11-23 22:14:48 | INFO | ep   2 | train loss 0.3613 acc 0.8931 | val loss 0.9576 acc 0.8497 macroF1 0.1127 | 1.0s
+2026-11-23 22:14:49 | INFO | ep   3 | train loss 0.3194 acc 0.9037 | val loss 0.4637 acc 0.8845 macroF1 0.2470 | 1.0s
+2026-11-23 22:14:50 | INFO | ep   4 | train loss 0.2990 acc 0.9084 | val loss 0.3167 acc 0.9118 macroF1 0.4072 | 1.0s
+2026-11-23 22:14:51 | INFO | ep   5 | train loss 0.2791 acc 0.9140 | val loss 0.2376 acc 0.9334 macroF1 0.5051 | 1.0s
+2026-11-23 22:14:52 | INFO | ep   6 | train loss 0.2711 acc 0.9154 | val loss 0.1969 acc 0.9440 macroF1 0.5652 | 0.9s
+2026-11-23 22:14:53 | INFO | ep   7 | train loss 0.2664 acc 0.9174 | val loss 0.1813 acc 0.9489 macroF1 0.6223 | 1.0s
+2026-11-23 22:14:54 | INFO | ep   8 | train loss 0.2561 acc 0.9198 | val loss 0.1916 acc 0.9487 macroF1 0.6730 | 0.9s
+2026-11-23 22:14:55 | INFO | ep   9 | train loss 0.2500 acc 0.9214 | val loss 0.2153 acc 0.9437 macroF1 0.6820 | 1.0s
+2026-11-23 22:14:56 | INFO | ep  10 | train loss 0.2475 acc 0.9214 | val loss 0.2516 acc 0.9327 macroF1 0.6606 | 1.0s
+2026-11-23 22:14:57 | INFO | ep  11 | train loss 0.2419 acc 0.9219 | val loss 0.2540 acc 0.9302 macroF1 0.6565 | 1.0s
+2026-11-23 22:14:58 | INFO | ep  12 | train loss 0.2385 acc 0.9237 | val loss 0.2850 acc 0.9204 macroF1 0.6729 | 0.9s
+2026-11-23 22:14:59 | INFO | ep  13 | train loss 0.2318 acc 0.9257 | val loss 0.2984 acc 0.9148 macroF1 0.6630 | 1.0s
+2026-11-23 22:15:00 | INFO | ep  14 | train loss 0.2277 acc 0.9279 | val loss 0.2697 acc 0.9214 macroF1 0.6734 | 1.0s
+2026-11-23 22:15:01 | INFO | ep  15 | train loss 0.2255 acc 0.9277 | val loss 0.2867 acc 0.9181 macroF1 0.6647 | 1.0s
+2026-11-23 22:15:03 | INFO | ep  16 | train loss 0.2244 acc 0.9274 | val loss 0.2750 acc 0.9210 macroF1 0.6638 | 1.0s
+2026-11-23 22:15:04 | INFO | ep  17 | train loss 0.2201 acc 0.9288 | val loss 0.2610 acc 0.9258 macroF1 0.6691 | 1.0s
+2026-11-23 22:15:05 | INFO | ep  18 | train loss 0.2157 acc 0.9298 | val loss 0.2842 acc 0.9200 macroF1 0.6692 | 0.9s
+2026-11-23 22:15:06 | INFO | ep  19 | train loss 0.2164 acc 0.9301 | val loss 0.2985 acc 0.9137 macroF1 0.6688 | 0.9s
+2026-11-23 22:15:06 | INFO | early stopping at epoch 19 (best epoch 9)
+2026-11-23 22:15:08 | INFO | mlp_closed9_s1 TEST macroF1=0.7049 acc=0.9418 | best epoch 9 | train 21s | GPU 0.003 ms/wafer, CPU 0.02 ms/wafer

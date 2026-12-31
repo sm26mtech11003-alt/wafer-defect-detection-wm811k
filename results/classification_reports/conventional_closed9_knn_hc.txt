@@ -1,0 +1,18 @@
+conventional_closed9_knn_hc  best config {'n_neighbors': 5, 'weights': 'distance'}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9749    0.9897    0.9822     28326
+      Center     0.8656    0.9172    0.8907       857
+       Donut     0.8706    0.6667    0.7551       111
+    Edge-Loc     0.7569    0.7165    0.7362      1030
+   Edge-Ring     0.9618    0.9638    0.9628      1935
+         Loc     0.7940    0.4797    0.5981       715
+   Near-full     0.8621    0.8929    0.8772        28
+      Random     0.7230    0.9006    0.8021       171
+     Scratch     0.8133    0.2574    0.3910       237
+
+    accuracy                         0.9602     33410
+   macro avg     0.8469    0.7538    0.7773     33410
+weighted avg     0.9579    0.9602    0.9570     33410

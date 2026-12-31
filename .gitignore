@@ -1,0 +1,17 @@
+# generated when the pipeline is re-run inside code/
+code/data/
+code/experiments/
+code/models/
+code/results/
+code/figures/
+code/reports/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# rebuilt dataset archive (the parts are tracked)
+dataset/raw_parts/wm811k-wafer-map.zip
+# LaTeX build files
+report/latex/*.aux
+report/latex/*.log
+report/latex/*.out
+report/latex/main.pdf

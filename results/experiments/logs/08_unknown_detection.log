@@ -1,0 +1,823 @@
+2026-11-23 20:26:10 | INFO | cnn_open7_s0                     MSP                                    AUROC=0.8652 FPR95=0.6264 unkF1@thr=0.1231
+2026-11-23 20:26:14 | INFO | cnn_open7_s0                     Entropy                                AUROC=0.8659 FPR95=0.6351 unkF1@thr=0.1246
+2026-11-23 20:26:18 | INFO | cnn_open7_s0                     Energy                                 AUROC=0.8077 FPR95=0.6868 unkF1@thr=0.1021
+2026-11-23 20:26:21 | INFO | cnn_open7_s0                     Max-logit                              AUROC=0.8113 FPR95=0.6753 unkF1@thr=0.1092
+2026-11-23 20:26:25 | INFO | cnn_open7_s0                     Mahalanobis                            AUROC=0.8263 FPR95=0.5977 unkF1@thr=0.1244
+2026-11-23 20:26:29 | INFO | cnn_open7_s0                     kNN (k=10)                             AUROC=0.8821 FPR95=0.6293 unkF1@thr=0.1201
+2026-11-23 20:27:52 | INFO | cnn_open7_s1                     MSP                                    AUROC=0.8644 FPR95=0.6379 unkF1@thr=0.1218
+2026-11-23 20:27:53 | INFO | cnn_open7_s1                     Entropy                                AUROC=0.8647 FPR95=0.6379 unkF1@thr=0.1207
+2026-11-23 20:27:53 | INFO | cnn_open7_s1                     Energy                                 AUROC=0.7993 FPR95=0.6523 unkF1@thr=0.1144
+2026-11-23 20:27:53 | INFO | cnn_open7_s1                     Max-logit                              AUROC=0.8039 FPR95=0.6466 unkF1@thr=0.1175
+2026-11-23 20:27:53 | INFO | cnn_open7_s1                     Mahalanobis                            AUROC=0.8473 FPR95=0.5862 unkF1@thr=0.1315
+2026-11-23 20:27:53 | INFO | cnn_open7_s1                     kNN (k=10)                             AUROC=0.8871 FPR95=0.6149 unkF1@thr=0.1195
+2026-11-23 20:28:54 | INFO | cnn_open7_s2                     MSP                                    AUROC=0.8547 FPR95=0.6351 unkF1@thr=0.1211
+2026-11-23 20:28:54 | INFO | cnn_open7_s2                     Entropy                                AUROC=0.8553 FPR95=0.6322 unkF1@thr=0.1205
+2026-11-23 20:28:54 | INFO | cnn_open7_s2                     Energy                                 AUROC=0.7748 FPR95=0.6839 unkF1@thr=0.1061
+2026-11-23 20:28:54 | INFO | cnn_open7_s2                     Max-logit                              AUROC=0.7796 FPR95=0.6695 unkF1@thr=0.1086
+2026-11-23 20:28:54 | INFO | cnn_open7_s2                     Mahalanobis                            AUROC=0.8401 FPR95=0.6149 unkF1@thr=0.1226
+2026-11-23 20:28:54 | INFO | cnn_open7_s2                     kNN (k=10)                             AUROC=0.8845 FPR95=0.6466 unkF1@thr=0.1159
+2026-11-23 20:29:12 | INFO | cae_known_open7_s0               MSP                                    AUROC=0.6563 FPR95=0.8247 unkF1@thr=0.0595
+2026-11-23 20:29:14 | INFO | cae_known_open7_s0               Entropy                                AUROC=0.6427 FPR95=0.8448 unkF1@thr=0.0505
+2026-11-23 20:29:15 | INFO | cae_known_open7_s0               Energy                                 AUROC=0.5720 FPR95=0.9023 unkF1@thr=0.0342
+2026-11-23 20:29:17 | INFO | cae_known_open7_s0               Max-logit                              AUROC=0.5908 FPR95=0.8621 unkF1@thr=0.0480
+2026-11-23 20:29:19 | INFO | cae_known_open7_s0               Mahalanobis                            AUROC=0.4430 FPR95=0.8851 unkF1@thr=0.0247
+2026-11-23 20:29:21 | INFO | cae_known_open7_s0               kNN (k=10)                             AUROC=0.3946 FPR95=0.9282 unkF1@thr=0.0118
+2026-11-23 20:29:22 | INFO | cae_known_open7_s0               AE reconstruction (MSE)                AUROC=0.4562 FPR95=0.9397 unkF1@thr=0.0192
+2026-11-23 20:29:24 | INFO | cae_known_open7_s0               AE reconstruction (fail-channel MSE)   AUROC=0.4752 FPR95=0.9339 unkF1@thr=0.0192
+2026-11-23 20:31:58 | INFO | 
+             system                               method  auroc_mean  auroc_std  fpr95_mean  unknown_f1_mean  n_seeds
+   CNN (supervised)                           kNN (k=10)    0.884563   0.002538    0.630268         0.118482        3
+   CNN (supervised)                              Entropy    0.861965   0.005783    0.635057         0.121960        3
+   CNN (supervised)                                  MSP    0.861425   0.005806    0.633142         0.121991        3
+   CNN (supervised)                          Mahalanobis    0.837917   0.010698    0.599617         0.126183        3
+   CNN (supervised)                            Max-logit    0.798276   0.016622    0.663793         0.111783        3
+   CNN (supervised)                               Energy    0.793916   0.017109    0.674330         0.107536        3
+CAE (known classes)                                  MSP    0.656346        NaN    0.824713         0.059483        1
+CAE (known classes)                              Entropy    0.642686        NaN    0.844828         0.050450        1
+CAE (known classes)                            Max-logit    0.590823        NaN    0.862069         0.047993        1
+CAE (known classes)                               Energy    0.571978        NaN    0.902299         0.034181        1
+CAE (known classes) AE reconstruction (fail-channel MSE)    0.475193        NaN    0.933908         0.019231        1
+CAE (known classes)              AE reconstruction (MSE)    0.456234        NaN    0.939655         0.019172        1
+CAE (known classes)                          Mahalanobis    0.443000        NaN    0.885057         0.024696        1
+CAE (known classes)                           kNN (k=10)    0.394586        NaN    0.928161         0.011781        1
+2026-11-23 20:34:41 | INFO | cnn_open7_s0                     MSP                                    AUROC=0.8652 FPR95=0.6264 unkF1@thr=0.1231
+2026-11-23 20:34:45 | INFO | cnn_open7_s0                     Entropy                                AUROC=0.8659 FPR95=0.6351 unkF1@thr=0.1246
+2026-11-23 20:34:48 | INFO | cnn_open7_s0                     Energy                                 AUROC=0.8077 FPR95=0.6868 unkF1@thr=0.1021
+2026-11-23 20:34:51 | INFO | cnn_open7_s0                     Max-logit                              AUROC=0.8113 FPR95=0.6753 unkF1@thr=0.1092
+2026-11-23 20:34:54 | INFO | cnn_open7_s0                     Mahalanobis                            AUROC=0.8263 FPR95=0.5977 unkF1@thr=0.1244
+2026-11-23 20:34:58 | INFO | cnn_open7_s0                     kNN (k=10)                             AUROC=0.8821 FPR95=0.6293 unkF1@thr=0.1201
+2026-11-23 20:35:01 | INFO | cnn_open7_s0                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8736 FPR95=0.5862 unkF1@thr=0.1338
+2026-11-23 20:35:05 | INFO | cnn_open7_s0                     Fusion MSP+kNN (exploratory)           AUROC=0.8840 FPR95=0.6264 unkF1@thr=0.1219
+2026-11-23 20:36:16 | INFO | cnn_open7_s1                     MSP                                    AUROC=0.8644 FPR95=0.6379 unkF1@thr=0.1218
+2026-11-23 20:36:16 | INFO | cnn_open7_s1                     Entropy                                AUROC=0.8647 FPR95=0.6379 unkF1@thr=0.1207
+2026-11-23 20:36:16 | INFO | cnn_open7_s1                     Energy                                 AUROC=0.7993 FPR95=0.6523 unkF1@thr=0.1144
+2026-11-23 20:36:17 | INFO | cnn_open7_s1                     Max-logit                              AUROC=0.8039 FPR95=0.6466 unkF1@thr=0.1175
+2026-11-23 20:36:17 | INFO | cnn_open7_s1                     Mahalanobis                            AUROC=0.8473 FPR95=0.5862 unkF1@thr=0.1315
+2026-11-23 20:36:17 | INFO | cnn_open7_s1                     kNN (k=10)                             AUROC=0.8871 FPR95=0.6149 unkF1@thr=0.1195
+2026-11-23 20:36:17 | INFO | cnn_open7_s1                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8789 FPR95=0.5747 unkF1@thr=0.1395
+2026-11-23 20:36:17 | INFO | cnn_open7_s1                     Fusion MSP+kNN (exploratory)           AUROC=0.8855 FPR95=0.6092 unkF1@thr=0.1257
+2026-11-23 20:37:33 | INFO | cnn_open7_s2                     MSP                                    AUROC=0.8547 FPR95=0.6351 unkF1@thr=0.1211
+2026-11-23 20:37:33 | INFO | cnn_open7_s2                     Entropy                                AUROC=0.8553 FPR95=0.6322 unkF1@thr=0.1205
+2026-11-23 20:37:33 | INFO | cnn_open7_s2                     Energy                                 AUROC=0.7748 FPR95=0.6839 unkF1@thr=0.1061
+2026-11-23 20:37:33 | INFO | cnn_open7_s2                     Max-logit                              AUROC=0.7796 FPR95=0.6695 unkF1@thr=0.1086
+2026-11-23 20:37:33 | INFO | cnn_open7_s2                     Mahalanobis                            AUROC=0.8401 FPR95=0.6149 unkF1@thr=0.1226
+2026-11-23 20:37:34 | INFO | cnn_open7_s2                     kNN (k=10)                             AUROC=0.8845 FPR95=0.6466 unkF1@thr=0.1159
+2026-11-23 20:37:34 | INFO | cnn_open7_s2                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8716 FPR95=0.5948 unkF1@thr=0.1239
+2026-11-23 20:37:34 | INFO | cnn_open7_s2                     Fusion MSP+kNN (exploratory)           AUROC=0.8795 FPR95=0.6322 unkF1@thr=0.1199
+2026-11-23 20:37:58 | INFO | cae_pool_open7_s0                MSP                                    AUROC=0.6299 FPR95=0.8678 unkF1@thr=0.0467
+2026-11-23 20:38:02 | INFO | cae_pool_open7_s0                Entropy                                AUROC=0.6168 FPR95=0.8477 unkF1@thr=0.0477
+2026-11-23 20:38:05 | INFO | cae_pool_open7_s0                Energy                                 AUROC=0.5763 FPR95=0.8908 unkF1@thr=0.0368
+2026-11-23 20:38:09 | INFO | cae_pool_open7_s0                Max-logit                              AUROC=0.5872 FPR95=0.8707 unkF1@thr=0.0433
+2026-11-23 20:38:13 | INFO | cae_pool_open7_s0                Mahalanobis                            AUROC=0.4505 FPR95=0.8851 unkF1@thr=0.0251
+2026-11-23 20:38:16 | INFO | cae_pool_open7_s0                kNN (k=10)                             AUROC=0.4082 FPR95=0.9540 unkF1@thr=0.0128
+2026-11-23 20:38:20 | INFO | cae_pool_open7_s0                AE reconstruction (MSE)                AUROC=0.4514 FPR95=0.9339 unkF1@thr=0.0196
+2026-11-23 20:38:23 | INFO | cae_pool_open7_s0                AE reconstruction (fail-channel MSE)   AUROC=0.4743 FPR95=0.9310 unkF1@thr=0.0208
+2026-11-23 20:38:27 | INFO | cae_pool_open7_s0                Fusion MSP+Mahalanobis (exploratory)   AUROC=0.5177 FPR95=0.9109 unkF1@thr=0.0210
+2026-11-23 20:38:30 | INFO | cae_pool_open7_s0                Fusion MSP+kNN (exploratory)           AUROC=0.4964 FPR95=0.9224 unkF1@thr=0.0192
+2026-11-23 20:38:54 | INFO | cae_known_open7_s0               MSP                                    AUROC=0.6563 FPR95=0.8247 unkF1@thr=0.0595
+2026-11-23 20:38:57 | INFO | cae_known_open7_s0               Entropy                                AUROC=0.6427 FPR95=0.8448 unkF1@thr=0.0505
+2026-11-23 20:39:01 | INFO | cae_known_open7_s0               Energy                                 AUROC=0.5720 FPR95=0.9023 unkF1@thr=0.0342
+2026-11-23 20:39:05 | INFO | cae_known_open7_s0               Max-logit                              AUROC=0.5908 FPR95=0.8621 unkF1@thr=0.0480
+2026-11-23 20:39:08 | INFO | cae_known_open7_s0               Mahalanobis                            AUROC=0.4430 FPR95=0.8851 unkF1@thr=0.0247
+2026-11-23 20:39:12 | INFO | cae_known_open7_s0               kNN (k=10)                             AUROC=0.3946 FPR95=0.9282 unkF1@thr=0.0118
+2026-11-23 20:39:15 | INFO | cae_known_open7_s0               AE reconstruction (MSE)                AUROC=0.4562 FPR95=0.9397 unkF1@thr=0.0192
+2026-11-23 20:39:19 | INFO | cae_known_open7_s0               AE reconstruction (fail-channel MSE)   AUROC=0.4752 FPR95=0.9339 unkF1@thr=0.0192
+2026-11-23 20:39:23 | INFO | cae_known_open7_s0               Fusion MSP+Mahalanobis (exploratory)   AUROC=0.5290 FPR95=0.9052 unkF1@thr=0.0319
+2026-11-23 20:39:26 | INFO | cae_known_open7_s0               Fusion MSP+kNN (exploratory)           AUROC=0.4948 FPR95=0.9282 unkF1@thr=0.0224
+2026-11-23 20:39:28 | INFO | conventional_open7_rf_hc         MSP                                    AUROC=0.9441 FPR95=0.3851 unkF1@thr=0.1944
+2026-11-23 20:39:32 | INFO | conventional_open7_hgb_hc        MSP                                    AUROC=0.8716 FPR95=0.6408 unkF1@thr=0.1159
+2026-11-23 20:39:35 | INFO | conventional_open7_svm_hc        SVM margin                             AUROC=0.8622 FPR95=0.5374 unkF1@thr=0.1443
+2026-11-23 20:39:37 | INFO | conventional_open7_knn_hc        MSP                                    AUROC=0.7338 FPR95=0.6552 unkF1@thr=0.1190
+2026-11-23 20:43:01 | INFO | 
+                        system                               method  auroc_mean  auroc_std  fpr95_mean  unknown_f1_mean  n_seeds
+      Random Forest (features)                                  MSP    0.944050        NaN    0.385057         0.194371        1
+              CNN (supervised)                           kNN (k=10)    0.884563   0.002538    0.630268         0.118482        3
+              CNN (supervised)         Fusion MSP+kNN (exploratory)    0.883013   0.003116    0.622605         0.122467        3
+              CNN (supervised) Fusion MSP+Mahalanobis (exploratory)    0.874706   0.003766    0.585249         0.132402        3
+  Gradient Boosting (features)                                  MSP    0.871621        NaN    0.640805         0.115904        1
+            SVM-RBF (features)                           SVM margin    0.862214        NaN    0.537356         0.144276        1
+              CNN (supervised)                              Entropy    0.861965   0.005783    0.635057         0.121960        3
+              CNN (supervised)                                  MSP    0.861425   0.005806    0.633142         0.121991        3
+              CNN (supervised)                          Mahalanobis    0.837917   0.010698    0.599617         0.126183        3
+              CNN (supervised)                            Max-logit    0.798276   0.016622    0.663793         0.111783        3
+              CNN (supervised)                               Energy    0.793916   0.017109    0.674330         0.107536        3
+                KNN (features)                                  MSP    0.733785        NaN    0.655172         0.119008        1
+           CAE (known classes)                                  MSP    0.656346        NaN    0.824713         0.059483        1
+           CAE (known classes)                              Entropy    0.642686        NaN    0.844828         0.050450        1
+CAE-pool frozen + linear probe                                  MSP    0.629873        NaN    0.867816         0.046693        1
+CAE-pool frozen + linear probe                              Entropy    0.616756        NaN    0.847701         0.047678        1
+           CAE (known classes)                            Max-logit    0.590823        NaN    0.862069         0.047993        1
+CAE-pool frozen + linear probe                            Max-logit    0.587189        NaN    0.870690         0.043335        1
+CAE-pool frozen + linear probe                               Energy    0.576337        NaN    0.890805         0.036801        1
+           CAE (known classes)                               Energy    0.571978        NaN    0.902299         0.034181        1
+           CAE (known classes) Fusion MSP+Mahalanobis (exploratory)    0.528965        NaN    0.905172         0.031920        1
+CAE-pool frozen + linear probe Fusion MSP+Mahalanobis (exploratory)    0.517730        NaN    0.910920         0.021042        1
+CAE-pool frozen + linear probe         Fusion MSP+kNN (exploratory)    0.496406        NaN    0.922414         0.019202        1
+           CAE (known classes)         Fusion MSP+kNN (exploratory)    0.494839        NaN    0.928161         0.022359        1
+           CAE (known classes) AE reconstruction (fail-channel MSE)    0.475193        NaN    0.933908         0.019231        1
+CAE-pool frozen + linear probe AE reconstruction (fail-channel MSE)    0.474344        NaN    0.931034         0.020793        1
+           CAE (known classes)              AE reconstruction (MSE)    0.456234        NaN    0.939655         0.019172        1
+CAE-pool frozen + linear probe              AE reconstruction (MSE)    0.451405        NaN    0.933908         0.019646        1
+CAE-pool frozen + linear probe                          Mahalanobis    0.450511        NaN    0.885057         0.025122        1
+           CAE (known classes)                          Mahalanobis    0.443000        NaN    0.885057         0.024696        1
+CAE-pool frozen + linear probe                           kNN (k=10)    0.408204        NaN    0.954023         0.012762        1
+           CAE (known classes)                           kNN (k=10)    0.394586        NaN    0.928161         0.011781        1
+2026-11-23 20:44:28 | INFO | cnn_open7_s0                     MSP                                    AUROC=0.8652 FPR95=0.6264 unkF1@thr=0.1231
+2026-11-23 20:44:32 | INFO | cnn_open7_s0                     Entropy                                AUROC=0.8659 FPR95=0.6351 unkF1@thr=0.1246
+2026-11-23 20:44:35 | INFO | cnn_open7_s0                     Energy                                 AUROC=0.8077 FPR95=0.6868 unkF1@thr=0.1021
+2026-11-23 20:44:37 | INFO | cnn_open7_s0                     Max-logit                              AUROC=0.8113 FPR95=0.6753 unkF1@thr=0.1092
+2026-11-23 20:44:40 | INFO | cnn_open7_s0                     Mahalanobis                            AUROC=0.8263 FPR95=0.5977 unkF1@thr=0.1244
+2026-11-23 20:44:44 | INFO | cnn_open7_s0                     kNN (k=10)                             AUROC=0.8821 FPR95=0.6293 unkF1@thr=0.1201
+2026-11-23 20:44:47 | INFO | cnn_open7_s0                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8736 FPR95=0.5862 unkF1@thr=0.1338
+2026-11-23 20:44:49 | INFO | cnn_open7_s0                     Fusion MSP+kNN (exploratory)           AUROC=0.8840 FPR95=0.6264 unkF1@thr=0.1219
+2026-11-23 20:45:39 | INFO | cnn_open7_s1                     MSP                                    AUROC=0.8644 FPR95=0.6379 unkF1@thr=0.1218
+2026-11-23 20:45:39 | INFO | cnn_open7_s1                     Entropy                                AUROC=0.8647 FPR95=0.6379 unkF1@thr=0.1207
+2026-11-23 20:45:40 | INFO | cnn_open7_s1                     Energy                                 AUROC=0.7993 FPR95=0.6523 unkF1@thr=0.1144
+2026-11-23 20:45:40 | INFO | cnn_open7_s1                     Max-logit                              AUROC=0.8039 FPR95=0.6466 unkF1@thr=0.1175
+2026-11-23 20:45:40 | INFO | cnn_open7_s1                     Mahalanobis                            AUROC=0.8473 FPR95=0.5862 unkF1@thr=0.1315
+2026-11-23 20:45:40 | INFO | cnn_open7_s1                     kNN (k=10)                             AUROC=0.8871 FPR95=0.6149 unkF1@thr=0.1195
+2026-11-23 20:45:40 | INFO | cnn_open7_s1                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8789 FPR95=0.5747 unkF1@thr=0.1395
+2026-11-23 20:45:40 | INFO | cnn_open7_s1                     Fusion MSP+kNN (exploratory)           AUROC=0.8855 FPR95=0.6092 unkF1@thr=0.1257
+2026-11-23 20:46:31 | INFO | cnn_open7_s2                     MSP                                    AUROC=0.8547 FPR95=0.6351 unkF1@thr=0.1211
+2026-11-23 20:46:31 | INFO | cnn_open7_s2                     Entropy                                AUROC=0.8553 FPR95=0.6322 unkF1@thr=0.1205
+2026-11-23 20:46:31 | INFO | cnn_open7_s2                     Energy                                 AUROC=0.7748 FPR95=0.6839 unkF1@thr=0.1061
+2026-11-23 20:46:31 | INFO | cnn_open7_s2                     Max-logit                              AUROC=0.7796 FPR95=0.6695 unkF1@thr=0.1086
+2026-11-23 20:46:31 | INFO | cnn_open7_s2                     Mahalanobis                            AUROC=0.8401 FPR95=0.6149 unkF1@thr=0.1226
+2026-11-23 20:46:31 | INFO | cnn_open7_s2                     kNN (k=10)                             AUROC=0.8845 FPR95=0.6466 unkF1@thr=0.1159
+2026-11-23 20:46:31 | INFO | cnn_open7_s2                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8716 FPR95=0.5948 unkF1@thr=0.1239
+2026-11-23 20:46:31 | INFO | cnn_open7_s2                     Fusion MSP+kNN (exploratory)           AUROC=0.8795 FPR95=0.6322 unkF1@thr=0.1199
+2026-11-23 20:46:48 | INFO | cae_pool_open7_s0                MSP                                    AUROC=0.6299 FPR95=0.8678 unkF1@thr=0.0467
+2026-11-23 20:46:51 | INFO | cae_pool_open7_s0                Entropy                                AUROC=0.6168 FPR95=0.8477 unkF1@thr=0.0477
+2026-11-23 20:46:54 | INFO | cae_pool_open7_s0                Energy                                 AUROC=0.5763 FPR95=0.8908 unkF1@thr=0.0368
+2026-11-23 20:46:58 | INFO | cae_pool_open7_s0                Max-logit                              AUROC=0.5872 FPR95=0.8707 unkF1@thr=0.0433
+2026-11-23 20:47:01 | INFO | cae_pool_open7_s0                Mahalanobis                            AUROC=0.4505 FPR95=0.8851 unkF1@thr=0.0251
+2026-11-23 20:47:03 | INFO | cae_pool_open7_s0                kNN (k=10)                             AUROC=0.4082 FPR95=0.9540 unkF1@thr=0.0128
+2026-11-23 20:47:06 | INFO | cae_pool_open7_s0                AE reconstruction (MSE)                AUROC=0.4514 FPR95=0.9339 unkF1@thr=0.0196
+2026-11-23 20:47:09 | INFO | cae_pool_open7_s0                AE reconstruction (fail-channel MSE)   AUROC=0.4743 FPR95=0.9310 unkF1@thr=0.0208
+2026-11-23 20:47:13 | INFO | cae_pool_open7_s0                Fusion MSP+Mahalanobis (exploratory)   AUROC=0.5177 FPR95=0.9109 unkF1@thr=0.0210
+2026-11-23 20:47:16 | INFO | cae_pool_open7_s0                Fusion MSP+kNN (exploratory)           AUROC=0.4964 FPR95=0.9224 unkF1@thr=0.0192
+2026-11-23 20:47:33 | INFO | cae_known_open7_s0               MSP                                    AUROC=0.6563 FPR95=0.8247 unkF1@thr=0.0595
+2026-11-23 20:47:36 | INFO | cae_known_open7_s0               Entropy                                AUROC=0.6427 FPR95=0.8448 unkF1@thr=0.0505
+2026-11-23 20:47:39 | INFO | cae_known_open7_s0               Energy                                 AUROC=0.5720 FPR95=0.9023 unkF1@thr=0.0342
+2026-11-23 20:47:43 | INFO | cae_known_open7_s0               Max-logit                              AUROC=0.5908 FPR95=0.8621 unkF1@thr=0.0480
+2026-11-23 20:47:46 | INFO | cae_known_open7_s0               Mahalanobis                            AUROC=0.4430 FPR95=0.8851 unkF1@thr=0.0247
+2026-11-23 20:47:49 | INFO | cae_known_open7_s0               kNN (k=10)                             AUROC=0.3946 FPR95=0.9282 unkF1@thr=0.0118
+2026-11-23 20:47:52 | INFO | cae_known_open7_s0               AE reconstruction (MSE)                AUROC=0.4562 FPR95=0.9397 unkF1@thr=0.0192
+2026-11-23 20:47:55 | INFO | cae_known_open7_s0               AE reconstruction (fail-channel MSE)   AUROC=0.4752 FPR95=0.9339 unkF1@thr=0.0192
+2026-11-23 20:47:58 | INFO | cae_known_open7_s0               Fusion MSP+Mahalanobis (exploratory)   AUROC=0.5290 FPR95=0.9052 unkF1@thr=0.0319
+2026-11-23 20:48:01 | INFO | cae_known_open7_s0               Fusion MSP+kNN (exploratory)           AUROC=0.4948 FPR95=0.9282 unkF1@thr=0.0224
+2026-11-23 20:48:03 | INFO | conventional_open7_rf_hc         MSP                                    AUROC=0.9441 FPR95=0.3851 unkF1@thr=0.1944
+2026-11-23 20:48:06 | INFO | conventional_open7_hgb_hc        MSP                                    AUROC=0.8716 FPR95=0.6408 unkF1@thr=0.1159
+2026-11-23 20:48:09 | INFO | conventional_open7_svm_hc        SVM margin                             AUROC=0.8622 FPR95=0.5374 unkF1@thr=0.1443
+2026-11-23 20:48:10 | INFO | conventional_open7_knn_hc        MSP                                    AUROC=0.7338 FPR95=0.6552 unkF1@thr=0.1190
+2026-11-23 20:51:02 | INFO | 
+                        system                               method  auroc_mean  auroc_std  fpr95_mean  unknown_f1_mean  n_seeds
+      Random Forest (features)                                  MSP    0.944050        NaN    0.385057         0.194371        1
+              CNN (supervised)                           kNN (k=10)    0.884563   0.002538    0.630268         0.118482        3
+              CNN (supervised)         Fusion MSP+kNN (exploratory)    0.883013   0.003116    0.622605         0.122467        3
+              CNN (supervised) Fusion MSP+Mahalanobis (exploratory)    0.874706   0.003766    0.585249         0.132402        3
+  Gradient Boosting (features)                                  MSP    0.871621        NaN    0.640805         0.115904        1
+            SVM-RBF (features)                           SVM margin    0.862214        NaN    0.537356         0.144276        1
+              CNN (supervised)                              Entropy    0.861965   0.005783    0.635057         0.121960        3
+              CNN (supervised)                                  MSP    0.861425   0.005806    0.633142         0.121991        3
+              CNN (supervised)                          Mahalanobis    0.837917   0.010698    0.599617         0.126183        3
+              CNN (supervised)                            Max-logit    0.798276   0.016622    0.663793         0.111783        3
+              CNN (supervised)                               Energy    0.793916   0.017109    0.674330         0.107536        3
+                KNN (features)                                  MSP    0.733785        NaN    0.655172         0.119008        1
+           CAE (known classes)                                  MSP    0.656346        NaN    0.824713         0.059483        1
+           CAE (known classes)                              Entropy    0.642686        NaN    0.844828         0.050450        1
+CAE-pool frozen + linear probe                                  MSP    0.629873        NaN    0.867816         0.046693        1
+CAE-pool frozen + linear probe                              Entropy    0.616756        NaN    0.847701         0.047678        1
+           CAE (known classes)                            Max-logit    0.590823        NaN    0.862069         0.047993        1
+CAE-pool frozen + linear probe                            Max-logit    0.587189        NaN    0.870690         0.043335        1
+CAE-pool frozen + linear probe                               Energy    0.576337        NaN    0.890805         0.036801        1
+           CAE (known classes)                               Energy    0.571978        NaN    0.902299         0.034181        1
+           CAE (known classes) Fusion MSP+Mahalanobis (exploratory)    0.528965        NaN    0.905172         0.031920        1
+CAE-pool frozen + linear probe Fusion MSP+Mahalanobis (exploratory)    0.517730        NaN    0.910920         0.021042        1
+CAE-pool frozen + linear probe         Fusion MSP+kNN (exploratory)    0.496406        NaN    0.922414         0.019202        1
+           CAE (known classes)         Fusion MSP+kNN (exploratory)    0.494839        NaN    0.928161         0.022359        1
+           CAE (known classes) AE reconstruction (fail-channel MSE)    0.475193        NaN    0.933908         0.019231        1
+CAE-pool frozen + linear probe AE reconstruction (fail-channel MSE)    0.474344        NaN    0.931034         0.020793        1
+           CAE (known classes)              AE reconstruction (MSE)    0.456234        NaN    0.939655         0.019172        1
+CAE-pool frozen + linear probe              AE reconstruction (MSE)    0.451405        NaN    0.933908         0.019646        1
+CAE-pool frozen + linear probe                          Mahalanobis    0.450511        NaN    0.885057         0.025122        1
+           CAE (known classes)                          Mahalanobis    0.443000        NaN    0.885057         0.024696        1
+CAE-pool frozen + linear probe                           kNN (k=10)    0.408204        NaN    0.954023         0.012762        1
+           CAE (known classes)                           kNN (k=10)    0.394586        NaN    0.928161         0.011781        1
+2026-11-23 21:31:36 | INFO | cnn_open7_s0                     MSP                                    AUROC=0.8652 FPR95=0.6264 unkF1@thr=0.1231
+2026-11-23 21:31:38 | INFO | cnn_open7_s0                     Entropy                                AUROC=0.8659 FPR95=0.6351 unkF1@thr=0.1246
+2026-11-23 21:31:40 | INFO | cnn_open7_s0                     Energy                                 AUROC=0.8077 FPR95=0.6868 unkF1@thr=0.1021
+2026-11-23 21:31:41 | INFO | cnn_open7_s0                     Max-logit                              AUROC=0.8113 FPR95=0.6753 unkF1@thr=0.1092
+2026-11-23 21:31:43 | INFO | cnn_open7_s0                     Mahalanobis                            AUROC=0.8263 FPR95=0.5977 unkF1@thr=0.1244
+2026-11-23 21:31:45 | INFO | cnn_open7_s0                     kNN (k=10)                             AUROC=0.8821 FPR95=0.6293 unkF1@thr=0.1201
+2026-11-23 21:31:46 | INFO | cnn_open7_s0                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8736 FPR95=0.5862 unkF1@thr=0.1338
+2026-11-23 21:31:48 | INFO | cnn_open7_s0                     Fusion MSP+kNN (exploratory)           AUROC=0.8840 FPR95=0.6264 unkF1@thr=0.1219
+2026-11-23 21:32:15 | INFO | cnn_open7_s1                     MSP                                    AUROC=0.8644 FPR95=0.6379 unkF1@thr=0.1218
+2026-11-23 21:32:15 | INFO | cnn_open7_s1                     Entropy                                AUROC=0.8647 FPR95=0.6379 unkF1@thr=0.1207
+2026-11-23 21:32:15 | INFO | cnn_open7_s1                     Energy                                 AUROC=0.7993 FPR95=0.6523 unkF1@thr=0.1144
+2026-11-23 21:32:15 | INFO | cnn_open7_s1                     Max-logit                              AUROC=0.8039 FPR95=0.6466 unkF1@thr=0.1175
+2026-11-23 21:32:15 | INFO | cnn_open7_s1                     Mahalanobis                            AUROC=0.8473 FPR95=0.5862 unkF1@thr=0.1315
+2026-11-23 21:32:16 | INFO | cnn_open7_s1                     kNN (k=10)                             AUROC=0.8871 FPR95=0.6149 unkF1@thr=0.1195
+2026-11-23 21:32:16 | INFO | cnn_open7_s1                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8789 FPR95=0.5747 unkF1@thr=0.1395
+2026-11-23 21:32:16 | INFO | cnn_open7_s1                     Fusion MSP+kNN (exploratory)           AUROC=0.8855 FPR95=0.6092 unkF1@thr=0.1257
+2026-11-23 21:32:43 | INFO | cnn_open7_s2                     MSP                                    AUROC=0.8547 FPR95=0.6351 unkF1@thr=0.1211
+2026-11-23 21:32:43 | INFO | cnn_open7_s2                     Entropy                                AUROC=0.8553 FPR95=0.6322 unkF1@thr=0.1205
+2026-11-23 21:32:43 | INFO | cnn_open7_s2                     Energy                                 AUROC=0.7748 FPR95=0.6839 unkF1@thr=0.1061
+2026-11-23 21:32:43 | INFO | cnn_open7_s2                     Max-logit                              AUROC=0.7796 FPR95=0.6695 unkF1@thr=0.1086
+2026-11-23 21:32:43 | INFO | cnn_open7_s2                     Mahalanobis                            AUROC=0.8401 FPR95=0.6149 unkF1@thr=0.1226
+2026-11-23 21:32:43 | INFO | cnn_open7_s2                     kNN (k=10)                             AUROC=0.8845 FPR95=0.6466 unkF1@thr=0.1159
+2026-11-23 21:32:43 | INFO | cnn_open7_s2                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8716 FPR95=0.5948 unkF1@thr=0.1239
+2026-11-23 21:32:43 | INFO | cnn_open7_s2                     Fusion MSP+kNN (exploratory)           AUROC=0.8795 FPR95=0.6322 unkF1@thr=0.1199
+2026-11-23 21:33:12 | INFO | simclr_linear_open7_s0           MSP                                    AUROC=0.6404 FPR95=0.8305 unkF1@thr=0.0573
+2026-11-23 21:33:14 | INFO | simclr_linear_open7_s0           Entropy                                AUROC=0.6236 FPR95=0.8793 unkF1@thr=0.0412
+2026-11-23 21:33:15 | INFO | simclr_linear_open7_s0           Energy                                 AUROC=0.4660 FPR95=0.9138 unkF1@thr=0.0289
+2026-11-23 21:33:17 | INFO | simclr_linear_open7_s0           Max-logit                              AUROC=0.4867 FPR95=0.8966 unkF1@thr=0.0348
+2026-11-23 21:33:20 | INFO | simclr_linear_open7_s0           Mahalanobis                            AUROC=0.7517 FPR95=0.6925 unkF1@thr=0.1068
+2026-11-23 21:33:24 | INFO | simclr_linear_open7_s0           kNN (k=10)                             AUROC=0.7176 FPR95=0.6983 unkF1@thr=0.0945
+2026-11-23 21:33:28 | INFO | simclr_linear_open7_s0           Fusion MSP+Mahalanobis (exploratory)   AUROC=0.7487 FPR95=0.7328 unkF1@thr=0.0865
+2026-11-23 21:33:33 | INFO | simclr_linear_open7_s0           Fusion MSP+kNN (exploratory)           AUROC=0.7142 FPR95=0.7845 unkF1@thr=0.0709
+2026-11-23 21:33:59 | INFO | cae_pool_open7_s0                MSP                                    AUROC=0.6299 FPR95=0.8678 unkF1@thr=0.0467
+2026-11-23 21:34:02 | INFO | cae_pool_open7_s0                Entropy                                AUROC=0.6168 FPR95=0.8477 unkF1@thr=0.0477
+2026-11-23 21:34:06 | INFO | cae_pool_open7_s0                Energy                                 AUROC=0.5763 FPR95=0.8908 unkF1@thr=0.0368
+2026-11-23 21:34:08 | INFO | cae_pool_open7_s0                Max-logit                              AUROC=0.5872 FPR95=0.8707 unkF1@thr=0.0433
+2026-11-23 21:34:11 | INFO | cae_pool_open7_s0                Mahalanobis                            AUROC=0.4505 FPR95=0.8851 unkF1@thr=0.0251
+2026-11-23 21:34:15 | INFO | cae_pool_open7_s0                kNN (k=10)                             AUROC=0.4082 FPR95=0.9540 unkF1@thr=0.0128
+2026-11-23 21:34:17 | INFO | cae_pool_open7_s0                AE reconstruction (MSE)                AUROC=0.4514 FPR95=0.9339 unkF1@thr=0.0196
+2026-11-23 21:34:18 | INFO | cae_pool_open7_s0                AE reconstruction (fail-channel MSE)   AUROC=0.4743 FPR95=0.9310 unkF1@thr=0.0208
+2026-11-23 21:34:20 | INFO | cae_pool_open7_s0                Fusion MSP+Mahalanobis (exploratory)   AUROC=0.5177 FPR95=0.9109 unkF1@thr=0.0210
+2026-11-23 21:34:22 | INFO | cae_pool_open7_s0                Fusion MSP+kNN (exploratory)           AUROC=0.4964 FPR95=0.9224 unkF1@thr=0.0192
+2026-11-23 21:34:32 | INFO | cae_known_open7_s0               MSP                                    AUROC=0.6563 FPR95=0.8247 unkF1@thr=0.0595
+2026-11-23 21:34:34 | INFO | cae_known_open7_s0               Entropy                                AUROC=0.6427 FPR95=0.8448 unkF1@thr=0.0505
+2026-11-23 21:34:36 | INFO | cae_known_open7_s0               Energy                                 AUROC=0.5720 FPR95=0.9023 unkF1@thr=0.0342
+2026-11-23 21:34:37 | INFO | cae_known_open7_s0               Max-logit                              AUROC=0.5908 FPR95=0.8621 unkF1@thr=0.0480
+2026-11-23 21:34:39 | INFO | cae_known_open7_s0               Mahalanobis                            AUROC=0.4430 FPR95=0.8851 unkF1@thr=0.0247
+2026-11-23 21:34:41 | INFO | cae_known_open7_s0               kNN (k=10)                             AUROC=0.3946 FPR95=0.9282 unkF1@thr=0.0118
+2026-11-23 21:34:43 | INFO | cae_known_open7_s0               AE reconstruction (MSE)                AUROC=0.4562 FPR95=0.9397 unkF1@thr=0.0192
+2026-11-23 21:34:45 | INFO | cae_known_open7_s0               AE reconstruction (fail-channel MSE)   AUROC=0.4752 FPR95=0.9339 unkF1@thr=0.0192
+2026-11-23 21:34:47 | INFO | cae_known_open7_s0               Fusion MSP+Mahalanobis (exploratory)   AUROC=0.5290 FPR95=0.9052 unkF1@thr=0.0319
+2026-11-23 21:34:48 | INFO | cae_known_open7_s0               Fusion MSP+kNN (exploratory)           AUROC=0.4948 FPR95=0.9282 unkF1@thr=0.0224
+2026-11-23 21:34:49 | INFO | conventional_open7_rf_hc         MSP                                    AUROC=0.9441 FPR95=0.3851 unkF1@thr=0.1944
+2026-11-23 21:34:51 | INFO | conventional_open7_hgb_hc        MSP                                    AUROC=0.8716 FPR95=0.6408 unkF1@thr=0.1159
+2026-11-23 21:34:53 | INFO | conventional_open7_svm_hc        SVM margin                             AUROC=0.8622 FPR95=0.5374 unkF1@thr=0.1443
+2026-11-23 21:34:54 | INFO | conventional_open7_knn_hc        MSP                                    AUROC=0.7338 FPR95=0.6552 unkF1@thr=0.1190
+2026-11-23 21:35:14 | INFO | 
+                           comparison  seed      method  auroc_baseline  auroc_ssl    diff  diff_ci95_low  diff_ci95_high
+SimCLR frozen vs scratch CNN (seed 0)     0 Mahalanobis          0.8263     0.7517 -0.0746        -0.1090         -0.0392
+SimCLR frozen vs scratch CNN (seed 0)     0  kNN (k=10)          0.8821     0.7176 -0.1645        -0.1946         -0.1329
+SimCLR frozen vs scratch CNN (seed 0)     0         MSP          0.8652     0.6404 -0.2248        -0.2578         -0.1941
+2026-11-23 21:36:38 | INFO | 
+                        system                               method  auroc_mean  auroc_std  fpr95_mean  unknown_f1_mean  n_seeds
+      Random Forest (features)                                  MSP    0.944050        NaN    0.385057         0.194371        1
+              CNN (supervised)                           kNN (k=10)    0.884563   0.002538    0.630268         0.118482        3
+              CNN (supervised)         Fusion MSP+kNN (exploratory)    0.883013   0.003116    0.622605         0.122467        3
+              CNN (supervised) Fusion MSP+Mahalanobis (exploratory)    0.874706   0.003766    0.585249         0.132402        3
+  Gradient Boosting (features)                                  MSP    0.871621        NaN    0.640805         0.115904        1
+            SVM-RBF (features)                           SVM margin    0.862214        NaN    0.537356         0.144276        1
+              CNN (supervised)                              Entropy    0.861965   0.005783    0.635057         0.121960        3
+              CNN (supervised)                                  MSP    0.861425   0.005806    0.633142         0.121991        3
+              CNN (supervised)                          Mahalanobis    0.837917   0.010698    0.599617         0.126183        3
+              CNN (supervised)                            Max-logit    0.798276   0.016622    0.663793         0.111783        3
+              CNN (supervised)                               Energy    0.793916   0.017109    0.674330         0.107536        3
+  SimCLR frozen + linear probe                          Mahalanobis    0.751736        NaN    0.692529         0.106804        1
+  SimCLR frozen + linear probe Fusion MSP+Mahalanobis (exploratory)    0.748716        NaN    0.732759         0.086500        1
+                KNN (features)                                  MSP    0.733785        NaN    0.655172         0.119008        1
+  SimCLR frozen + linear probe                           kNN (k=10)    0.717607        NaN    0.698276         0.094502        1
+  SimCLR frozen + linear probe         Fusion MSP+kNN (exploratory)    0.714194        NaN    0.784483         0.070896        1
+           CAE (known classes)                                  MSP    0.656346        NaN    0.824713         0.059483        1
+           CAE (known classes)                              Entropy    0.642686        NaN    0.844828         0.050450        1
+  SimCLR frozen + linear probe                                  MSP    0.640367        NaN    0.830460         0.057307        1
+CAE-pool frozen + linear probe                                  MSP    0.629873        NaN    0.867816         0.046693        1
+  SimCLR frozen + linear probe                              Entropy    0.623624        NaN    0.879310         0.041176        1
+CAE-pool frozen + linear probe                              Entropy    0.616756        NaN    0.847701         0.047678        1
+           CAE (known classes)                            Max-logit    0.590823        NaN    0.862069         0.047993        1
+CAE-pool frozen + linear probe                            Max-logit    0.587189        NaN    0.870690         0.043335        1
+CAE-pool frozen + linear probe                               Energy    0.576337        NaN    0.890805         0.036801        1
+           CAE (known classes)                               Energy    0.571978        NaN    0.902299         0.034181        1
+           CAE (known classes) Fusion MSP+Mahalanobis (exploratory)    0.528965        NaN    0.905172         0.031920        1
+CAE-pool frozen + linear probe Fusion MSP+Mahalanobis (exploratory)    0.517730        NaN    0.910920         0.021042        1
+CAE-pool frozen + linear probe         Fusion MSP+kNN (exploratory)    0.496406        NaN    0.922414         0.019202        1
+           CAE (known classes)         Fusion MSP+kNN (exploratory)    0.494839        NaN    0.928161         0.022359        1
+  SimCLR frozen + linear probe                            Max-logit    0.486702        NaN    0.896552         0.034843        1
+           CAE (known classes) AE reconstruction (fail-channel MSE)    0.475193        NaN    0.933908         0.019231        1
+CAE-pool frozen + linear probe AE reconstruction (fail-channel MSE)    0.474344        NaN    0.931034         0.020793        1
+  SimCLR frozen + linear probe                               Energy    0.465970        NaN    0.913793         0.028942        1
+           CAE (known classes)              AE reconstruction (MSE)    0.456234        NaN    0.939655         0.019172        1
+CAE-pool frozen + linear probe              AE reconstruction (MSE)    0.451405        NaN    0.933908         0.019646        1
+CAE-pool frozen + linear probe                          Mahalanobis    0.450511        NaN    0.885057         0.025122        1
+           CAE (known classes)                          Mahalanobis    0.443000        NaN    0.885057         0.024696        1
+CAE-pool frozen + linear probe                           kNN (k=10)    0.408204        NaN    0.954023         0.012762        1
+           CAE (known classes)                           kNN (k=10)    0.394586        NaN    0.928161         0.011781        1
+2026-11-23 21:50:39 | INFO | cnn_open7_s0                     MSP                                    AUROC=0.8652 FPR95=0.6264 unkF1@thr=0.1231
+2026-11-23 21:50:41 | INFO | cnn_open7_s0                     Entropy                                AUROC=0.8659 FPR95=0.6351 unkF1@thr=0.1246
+2026-11-23 21:50:43 | INFO | cnn_open7_s0                     Energy                                 AUROC=0.8077 FPR95=0.6868 unkF1@thr=0.1021
+2026-11-23 21:50:44 | INFO | cnn_open7_s0                     Max-logit                              AUROC=0.8113 FPR95=0.6753 unkF1@thr=0.1092
+2026-11-23 21:50:46 | INFO | cnn_open7_s0                     Mahalanobis                            AUROC=0.8263 FPR95=0.5977 unkF1@thr=0.1244
+2026-11-23 21:50:47 | INFO | cnn_open7_s0                     kNN (k=10)                             AUROC=0.8821 FPR95=0.6293 unkF1@thr=0.1201
+2026-11-23 21:50:49 | INFO | cnn_open7_s0                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8736 FPR95=0.5862 unkF1@thr=0.1338
+2026-11-23 21:50:51 | INFO | cnn_open7_s0                     Fusion MSP+kNN (exploratory)           AUROC=0.8840 FPR95=0.6264 unkF1@thr=0.1219
+2026-11-23 21:51:17 | INFO | cnn_open7_s1                     MSP                                    AUROC=0.8644 FPR95=0.6379 unkF1@thr=0.1218
+2026-11-23 21:51:17 | INFO | cnn_open7_s1                     Entropy                                AUROC=0.8647 FPR95=0.6379 unkF1@thr=0.1207
+2026-11-23 21:51:17 | INFO | cnn_open7_s1                     Energy                                 AUROC=0.7993 FPR95=0.6523 unkF1@thr=0.1144
+2026-11-23 21:51:17 | INFO | cnn_open7_s1                     Max-logit                              AUROC=0.8039 FPR95=0.6466 unkF1@thr=0.1175
+2026-11-23 21:51:17 | INFO | cnn_open7_s1                     Mahalanobis                            AUROC=0.8473 FPR95=0.5862 unkF1@thr=0.1315
+2026-11-23 21:51:17 | INFO | cnn_open7_s1                     kNN (k=10)                             AUROC=0.8871 FPR95=0.6149 unkF1@thr=0.1195
+2026-11-23 21:51:17 | INFO | cnn_open7_s1                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8789 FPR95=0.5747 unkF1@thr=0.1395
+2026-11-23 21:51:17 | INFO | cnn_open7_s1                     Fusion MSP+kNN (exploratory)           AUROC=0.8855 FPR95=0.6092 unkF1@thr=0.1257
+2026-11-23 21:51:44 | INFO | cnn_open7_s2                     MSP                                    AUROC=0.8547 FPR95=0.6351 unkF1@thr=0.1211
+2026-11-23 21:51:44 | INFO | cnn_open7_s2                     Entropy                                AUROC=0.8553 FPR95=0.6322 unkF1@thr=0.1205
+2026-11-23 21:51:44 | INFO | cnn_open7_s2                     Energy                                 AUROC=0.7748 FPR95=0.6839 unkF1@thr=0.1061
+2026-11-23 21:51:44 | INFO | cnn_open7_s2                     Max-logit                              AUROC=0.7796 FPR95=0.6695 unkF1@thr=0.1086
+2026-11-23 21:51:44 | INFO | cnn_open7_s2                     Mahalanobis                            AUROC=0.8401 FPR95=0.6149 unkF1@thr=0.1226
+2026-11-23 21:51:44 | INFO | cnn_open7_s2                     kNN (k=10)                             AUROC=0.8845 FPR95=0.6466 unkF1@thr=0.1159
+2026-11-23 21:51:44 | INFO | cnn_open7_s2                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8716 FPR95=0.5948 unkF1@thr=0.1239
+2026-11-23 21:51:44 | INFO | cnn_open7_s2                     Fusion MSP+kNN (exploratory)           AUROC=0.8795 FPR95=0.6322 unkF1@thr=0.1199
+2026-11-23 21:52:13 | INFO | cnn_open7_s0_simclr_ft           MSP                                    AUROC=0.8570 FPR95=0.6293 unkF1@thr=0.1198
+2026-11-23 21:52:14 | INFO | cnn_open7_s0_simclr_ft           Entropy                                AUROC=0.8574 FPR95=0.6408 unkF1@thr=0.1176
+2026-11-23 21:52:16 | INFO | cnn_open7_s0_simclr_ft           Energy                                 AUROC=0.7947 FPR95=0.6983 unkF1@thr=0.0996
+2026-11-23 21:52:17 | INFO | cnn_open7_s0_simclr_ft           Max-logit                              AUROC=0.7998 FPR95=0.6724 unkF1@thr=0.1092
+2026-11-23 21:52:19 | INFO | cnn_open7_s0_simclr_ft           Mahalanobis                            AUROC=0.8325 FPR95=0.6063 unkF1@thr=0.1175
+2026-11-23 21:52:21 | INFO | cnn_open7_s0_simclr_ft           kNN (k=10)                             AUROC=0.8770 FPR95=0.6207 unkF1@thr=0.1259
+2026-11-23 21:52:23 | INFO | cnn_open7_s0_simclr_ft           Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8698 FPR95=0.5632 unkF1@thr=0.1353
+2026-11-23 21:52:24 | INFO | cnn_open7_s0_simclr_ft           Fusion MSP+kNN (exploratory)           AUROC=0.8761 FPR95=0.6149 unkF1@thr=0.1242
+2026-11-23 21:52:51 | INFO | cnn_open7_s1_simclr_ft           MSP                                    AUROC=0.8688 FPR95=0.6264 unkF1@thr=0.1199
+2026-11-23 21:52:51 | INFO | cnn_open7_s1_simclr_ft           Entropy                                AUROC=0.8694 FPR95=0.6293 unkF1@thr=0.1191
+2026-11-23 21:52:51 | INFO | cnn_open7_s1_simclr_ft           Energy                                 AUROC=0.8378 FPR95=0.7098 unkF1@thr=0.0946
+2026-11-23 21:52:51 | INFO | cnn_open7_s1_simclr_ft           Max-logit                              AUROC=0.8405 FPR95=0.6925 unkF1@thr=0.0988
+2026-11-23 21:52:51 | INFO | cnn_open7_s1_simclr_ft           Mahalanobis                            AUROC=0.8140 FPR95=0.6121 unkF1@thr=0.1208
+2026-11-23 21:52:51 | INFO | cnn_open7_s1_simclr_ft           kNN (k=10)                             AUROC=0.8618 FPR95=0.5920 unkF1@thr=0.1359
+2026-11-23 21:52:51 | INFO | cnn_open7_s1_simclr_ft           Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8676 FPR95=0.5690 unkF1@thr=0.1334
+2026-11-23 21:52:51 | INFO | cnn_open7_s1_simclr_ft           Fusion MSP+kNN (exploratory)           AUROC=0.8754 FPR95=0.6121 unkF1@thr=0.1269
+2026-11-23 21:53:18 | INFO | cnn_open7_s2_simclr_ft           MSP                                    AUROC=0.8390 FPR95=0.6264 unkF1@thr=0.1222
+2026-11-23 21:53:18 | INFO | cnn_open7_s2_simclr_ft           Entropy                                AUROC=0.8396 FPR95=0.6236 unkF1@thr=0.1225
+2026-11-23 21:53:18 | INFO | cnn_open7_s2_simclr_ft           Energy                                 AUROC=0.7754 FPR95=0.7500 unkF1@thr=0.0820
+2026-11-23 21:53:18 | INFO | cnn_open7_s2_simclr_ft           Max-logit                              AUROC=0.7800 FPR95=0.7356 unkF1@thr=0.0880
+2026-11-23 21:53:19 | INFO | cnn_open7_s2_simclr_ft           Mahalanobis                            AUROC=0.8249 FPR95=0.6322 unkF1@thr=0.1202
+2026-11-23 21:53:19 | INFO | cnn_open7_s2_simclr_ft           kNN (k=10)                             AUROC=0.8501 FPR95=0.6494 unkF1@thr=0.1134
+2026-11-23 21:53:19 | INFO | cnn_open7_s2_simclr_ft           Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8545 FPR95=0.6092 unkF1@thr=0.1264
+2026-11-23 21:53:19 | INFO | cnn_open7_s2_simclr_ft           Fusion MSP+kNN (exploratory)           AUROC=0.8512 FPR95=0.6408 unkF1@thr=0.1217
+2026-11-23 21:53:47 | INFO | simclr_linear_open7_s0           MSP                                    AUROC=0.6404 FPR95=0.8305 unkF1@thr=0.0573
+2026-11-23 21:53:49 | INFO | simclr_linear_open7_s0           Entropy                                AUROC=0.6236 FPR95=0.8793 unkF1@thr=0.0412
+2026-11-23 21:53:50 | INFO | simclr_linear_open7_s0           Energy                                 AUROC=0.4660 FPR95=0.9138 unkF1@thr=0.0289
+2026-11-23 21:53:52 | INFO | simclr_linear_open7_s0           Max-logit                              AUROC=0.4867 FPR95=0.8966 unkF1@thr=0.0348
+2026-11-23 21:53:54 | INFO | simclr_linear_open7_s0           Mahalanobis                            AUROC=0.7517 FPR95=0.6925 unkF1@thr=0.1068
+2026-11-23 21:53:56 | INFO | simclr_linear_open7_s0           kNN (k=10)                             AUROC=0.7176 FPR95=0.6983 unkF1@thr=0.0945
+2026-11-23 21:53:57 | INFO | simclr_linear_open7_s0           Fusion MSP+Mahalanobis (exploratory)   AUROC=0.7487 FPR95=0.7328 unkF1@thr=0.0865
+2026-11-23 21:53:59 | INFO | simclr_linear_open7_s0           Fusion MSP+kNN (exploratory)           AUROC=0.7142 FPR95=0.7845 unkF1@thr=0.0709
+2026-11-23 21:54:09 | INFO | cae_pool_open7_s0                MSP                                    AUROC=0.6299 FPR95=0.8678 unkF1@thr=0.0467
+2026-11-23 21:54:11 | INFO | cae_pool_open7_s0                Entropy                                AUROC=0.6168 FPR95=0.8477 unkF1@thr=0.0477
+2026-11-23 21:54:12 | INFO | cae_pool_open7_s0                Energy                                 AUROC=0.5763 FPR95=0.8908 unkF1@thr=0.0368
+2026-11-23 21:54:14 | INFO | cae_pool_open7_s0                Max-logit                              AUROC=0.5872 FPR95=0.8707 unkF1@thr=0.0433
+2026-11-23 21:54:16 | INFO | cae_pool_open7_s0                Mahalanobis                            AUROC=0.4505 FPR95=0.8851 unkF1@thr=0.0251
+2026-11-23 21:54:18 | INFO | cae_pool_open7_s0                kNN (k=10)                             AUROC=0.4082 FPR95=0.9540 unkF1@thr=0.0128
+2026-11-23 21:54:19 | INFO | cae_pool_open7_s0                AE reconstruction (MSE)                AUROC=0.4514 FPR95=0.9339 unkF1@thr=0.0196
+2026-11-23 21:54:21 | INFO | cae_pool_open7_s0                AE reconstruction (fail-channel MSE)   AUROC=0.4743 FPR95=0.9310 unkF1@thr=0.0208
+2026-11-23 21:54:23 | INFO | cae_pool_open7_s0                Fusion MSP+Mahalanobis (exploratory)   AUROC=0.5177 FPR95=0.9109 unkF1@thr=0.0210
+2026-11-23 21:54:25 | INFO | cae_pool_open7_s0                Fusion MSP+kNN (exploratory)           AUROC=0.4964 FPR95=0.9224 unkF1@thr=0.0192
+2026-11-23 21:54:34 | INFO | cae_known_open7_s0               MSP                                    AUROC=0.6563 FPR95=0.8247 unkF1@thr=0.0595
+2026-11-23 21:54:36 | INFO | cae_known_open7_s0               Entropy                                AUROC=0.6427 FPR95=0.8448 unkF1@thr=0.0505
+2026-11-23 21:54:38 | INFO | cae_known_open7_s0               Energy                                 AUROC=0.5720 FPR95=0.9023 unkF1@thr=0.0342
+2026-11-23 21:54:40 | INFO | cae_known_open7_s0               Max-logit                              AUROC=0.5908 FPR95=0.8621 unkF1@thr=0.0480
+2026-11-23 21:54:42 | INFO | cae_known_open7_s0               Mahalanobis                            AUROC=0.4430 FPR95=0.8851 unkF1@thr=0.0247
+2026-11-23 21:54:43 | INFO | cae_known_open7_s0               kNN (k=10)                             AUROC=0.3946 FPR95=0.9282 unkF1@thr=0.0118
+2026-11-23 21:54:45 | INFO | cae_known_open7_s0               AE reconstruction (MSE)                AUROC=0.4562 FPR95=0.9397 unkF1@thr=0.0192
+2026-11-23 21:54:47 | INFO | cae_known_open7_s0               AE reconstruction (fail-channel MSE)   AUROC=0.4752 FPR95=0.9339 unkF1@thr=0.0192
+2026-11-23 21:54:49 | INFO | cae_known_open7_s0               Fusion MSP+Mahalanobis (exploratory)   AUROC=0.5290 FPR95=0.9052 unkF1@thr=0.0319
+2026-11-23 21:54:51 | INFO | cae_known_open7_s0               Fusion MSP+kNN (exploratory)           AUROC=0.4948 FPR95=0.9282 unkF1@thr=0.0224
+2026-11-23 21:54:52 | INFO | conventional_open7_rf_hc         MSP                                    AUROC=0.9441 FPR95=0.3851 unkF1@thr=0.1944
+2026-11-23 21:54:53 | INFO | conventional_open7_hgb_hc        MSP                                    AUROC=0.8716 FPR95=0.6408 unkF1@thr=0.1159
+2026-11-23 21:54:55 | INFO | conventional_open7_svm_hc        SVM margin                             AUROC=0.8622 FPR95=0.5374 unkF1@thr=0.1443
+2026-11-23 21:54:56 | INFO | conventional_open7_knn_hc        MSP                                    AUROC=0.7338 FPR95=0.6552 unkF1@thr=0.1190
+2026-11-23 21:56:53 | INFO | 
+                           comparison  seed      method  auroc_baseline  auroc_ssl    diff  diff_ci95_low  diff_ci95_high
+     SimCLR fine-tuned vs scratch CNN     0         MSP          0.8652     0.8570 -0.0082        -0.0157         -0.0010
+     SimCLR fine-tuned vs scratch CNN     0      Energy          0.8077     0.7947 -0.0130        -0.0229         -0.0045
+     SimCLR fine-tuned vs scratch CNN     0   Max-logit          0.8113     0.7998 -0.0115        -0.0217         -0.0028
+     SimCLR fine-tuned vs scratch CNN     0 Mahalanobis          0.8263     0.8325  0.0062        -0.0029          0.0153
+     SimCLR fine-tuned vs scratch CNN     0  kNN (k=10)          0.8821     0.8770 -0.0051        -0.0118          0.0011
+SimCLR frozen vs scratch CNN (seed 0)     0 Mahalanobis          0.8263     0.7517 -0.0746        -0.1090         -0.0392
+SimCLR frozen vs scratch CNN (seed 0)     0  kNN (k=10)          0.8821     0.7176 -0.1645        -0.1946         -0.1329
+SimCLR frozen vs scratch CNN (seed 0)     0         MSP          0.8652     0.6404 -0.2248        -0.2578         -0.1941
+     SimCLR fine-tuned vs scratch CNN     1         MSP          0.8644     0.8688  0.0044        -0.0053          0.0148
+     SimCLR fine-tuned vs scratch CNN     1      Energy          0.7993     0.8378  0.0385         0.0238          0.0543
+     SimCLR fine-tuned vs scratch CNN     1   Max-logit          0.8039     0.8405  0.0366         0.0222          0.0518
+     SimCLR fine-tuned vs scratch CNN     1 Mahalanobis          0.8473     0.8140 -0.0334        -0.0430         -0.0241
+     SimCLR fine-tuned vs scratch CNN     1  kNN (k=10)          0.8871     0.8618 -0.0254        -0.0374         -0.0152
+     SimCLR fine-tuned vs scratch CNN     2         MSP          0.8547     0.8390 -0.0158        -0.0283         -0.0033
+     SimCLR fine-tuned vs scratch CNN     2      Energy          0.7748     0.7754  0.0007        -0.0147          0.0172
+     SimCLR fine-tuned vs scratch CNN     2   Max-logit          0.7796     0.7800  0.0005        -0.0152          0.0171
+     SimCLR fine-tuned vs scratch CNN     2 Mahalanobis          0.8401     0.8249 -0.0153        -0.0233         -0.0065
+     SimCLR fine-tuned vs scratch CNN     2  kNN (k=10)          0.8845     0.8501 -0.0344        -0.0445         -0.0254
+2026-11-23 21:59:34 | INFO | 
+                        system                               method  auroc_mean  auroc_std  fpr95_mean  unknown_f1_mean  n_seeds
+      Random Forest (features)                                  MSP    0.944050        NaN    0.385057         0.194371        1
+              CNN (supervised)                           kNN (k=10)    0.884563   0.002538    0.630268         0.118482        3
+              CNN (supervised)         Fusion MSP+kNN (exploratory)    0.883013   0.003116    0.622605         0.122467        3
+              CNN (supervised) Fusion MSP+Mahalanobis (exploratory)    0.874706   0.003766    0.585249         0.132402        3
+  Gradient Boosting (features)                                  MSP    0.871621        NaN    0.640805         0.115904        1
+ CNN (SimCLR init, fine-tuned)         Fusion MSP+kNN (exploratory)    0.867561   0.014183    0.622605         0.124290        3
+ CNN (SimCLR init, fine-tuned) Fusion MSP+Mahalanobis (exploratory)    0.863998   0.008279    0.580460         0.131677        3
+ CNN (SimCLR init, fine-tuned)                           kNN (k=10)    0.862952   0.013454    0.620690         0.125047        3
+            SVM-RBF (features)                           SVM margin    0.862214        NaN    0.537356         0.144276        1
+              CNN (supervised)                              Entropy    0.861965   0.005783    0.635057         0.121960        3
+              CNN (supervised)                                  MSP    0.861425   0.005806    0.633142         0.121991        3
+ CNN (SimCLR init, fine-tuned)                              Entropy    0.855493   0.014991    0.631226         0.119750        3
+ CNN (SimCLR init, fine-tuned)                                  MSP    0.854904   0.015011    0.627395         0.120633        3
+              CNN (supervised)                          Mahalanobis    0.837917   0.010698    0.599617         0.126183        3
+ CNN (SimCLR init, fine-tuned)                          Mahalanobis    0.823778   0.009331    0.616858         0.119504        3
+ CNN (SimCLR init, fine-tuned)                            Max-logit    0.806793   0.030822    0.700192         0.098662        3
+ CNN (SimCLR init, fine-tuned)                               Energy    0.802642   0.031906    0.719349         0.092071        3
+              CNN (supervised)                            Max-logit    0.798276   0.016622    0.663793         0.111783        3
+              CNN (supervised)                               Energy    0.793916   0.017109    0.674330         0.107536        3
+  SimCLR frozen + linear probe                          Mahalanobis    0.751736        NaN    0.692529         0.106804        1
+  SimCLR frozen + linear probe Fusion MSP+Mahalanobis (exploratory)    0.748716        NaN    0.732759         0.086500        1
+                KNN (features)                                  MSP    0.733785        NaN    0.655172         0.119008        1
+  SimCLR frozen + linear probe                           kNN (k=10)    0.717607        NaN    0.698276         0.094502        1
+  SimCLR frozen + linear probe         Fusion MSP+kNN (exploratory)    0.714194        NaN    0.784483         0.070896        1
+           CAE (known classes)                                  MSP    0.656346        NaN    0.824713         0.059483        1
+           CAE (known classes)                              Entropy    0.642686        NaN    0.844828         0.050450        1
+  SimCLR frozen + linear probe                                  MSP    0.640367        NaN    0.830460         0.057307        1
+CAE-pool frozen + linear probe                                  MSP    0.629873        NaN    0.867816         0.046693        1
+  SimCLR frozen + linear probe                              Entropy    0.623624        NaN    0.879310         0.041176        1
+CAE-pool frozen + linear probe                              Entropy    0.616756        NaN    0.847701         0.047678        1
+           CAE (known classes)                            Max-logit    0.590823        NaN    0.862069         0.047993        1
+CAE-pool frozen + linear probe                            Max-logit    0.587189        NaN    0.870690         0.043335        1
+CAE-pool frozen + linear probe                               Energy    0.576337        NaN    0.890805         0.036801        1
+           CAE (known classes)                               Energy    0.571978        NaN    0.902299         0.034181        1
+           CAE (known classes) Fusion MSP+Mahalanobis (exploratory)    0.528965        NaN    0.905172         0.031920        1
+CAE-pool frozen + linear probe Fusion MSP+Mahalanobis (exploratory)    0.517730        NaN    0.910920         0.021042        1
+CAE-pool frozen + linear probe         Fusion MSP+kNN (exploratory)    0.496406        NaN    0.922414         0.019202        1
+           CAE (known classes)         Fusion MSP+kNN (exploratory)    0.494839        NaN    0.928161         0.022359        1
+  SimCLR frozen + linear probe                            Max-logit    0.486702        NaN    0.896552         0.034843        1
+           CAE (known classes) AE reconstruction (fail-channel MSE)    0.475193        NaN    0.933908         0.019231        1
+CAE-pool frozen + linear probe AE reconstruction (fail-channel MSE)    0.474344        NaN    0.931034         0.020793        1
+  SimCLR frozen + linear probe                               Energy    0.465970        NaN    0.913793         0.028942        1
+           CAE (known classes)              AE reconstruction (MSE)    0.456234        NaN    0.939655         0.019172        1
+CAE-pool frozen + linear probe              AE reconstruction (MSE)    0.451405        NaN    0.933908         0.019646        1
+CAE-pool frozen + linear probe                          Mahalanobis    0.450511        NaN    0.885057         0.025122        1
+           CAE (known classes)                          Mahalanobis    0.443000        NaN    0.885057         0.024696        1
+CAE-pool frozen + linear probe                           kNN (k=10)    0.408204        NaN    0.954023         0.012762        1
+           CAE (known classes)                           kNN (k=10)    0.394586        NaN    0.928161         0.011781        1
+2026-11-23 22:17:25 | INFO | cnn_open7_s0                     MSP                                    AUROC=0.8652 FPR95=0.6264 unkF1@thr=0.1231
+2026-11-23 22:17:26 | INFO | cnn_open7_s0                     Entropy                                AUROC=0.8659 FPR95=0.6351 unkF1@thr=0.1246
+2026-11-23 22:17:28 | INFO | cnn_open7_s0                     Energy                                 AUROC=0.8077 FPR95=0.6868 unkF1@thr=0.1021
+2026-11-23 22:17:29 | INFO | cnn_open7_s0                     Max-logit                              AUROC=0.8113 FPR95=0.6753 unkF1@thr=0.1092
+2026-11-23 22:17:31 | INFO | cnn_open7_s0                     Mahalanobis                            AUROC=0.8263 FPR95=0.5977 unkF1@thr=0.1244
+2026-11-23 22:17:33 | INFO | cnn_open7_s0                     kNN (k=10)                             AUROC=0.8821 FPR95=0.6293 unkF1@thr=0.1201
+2026-11-23 22:17:34 | INFO | cnn_open7_s0                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8736 FPR95=0.5862 unkF1@thr=0.1338
+2026-11-23 22:17:36 | INFO | cnn_open7_s0                     Fusion MSP+kNN (exploratory)           AUROC=0.8840 FPR95=0.6264 unkF1@thr=0.1219
+2026-11-23 22:18:04 | INFO | cnn_open7_s1                     MSP                                    AUROC=0.8644 FPR95=0.6379 unkF1@thr=0.1218
+2026-11-23 22:18:04 | INFO | cnn_open7_s1                     Entropy                                AUROC=0.8647 FPR95=0.6379 unkF1@thr=0.1207
+2026-11-23 22:18:04 | INFO | cnn_open7_s1                     Energy                                 AUROC=0.7993 FPR95=0.6523 unkF1@thr=0.1144
+2026-11-23 22:18:04 | INFO | cnn_open7_s1                     Max-logit                              AUROC=0.8039 FPR95=0.6466 unkF1@thr=0.1175
+2026-11-23 22:18:04 | INFO | cnn_open7_s1                     Mahalanobis                            AUROC=0.8473 FPR95=0.5862 unkF1@thr=0.1315
+2026-11-23 22:18:04 | INFO | cnn_open7_s1                     kNN (k=10)                             AUROC=0.8871 FPR95=0.6149 unkF1@thr=0.1195
+2026-11-23 22:18:04 | INFO | cnn_open7_s1                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8789 FPR95=0.5747 unkF1@thr=0.1395
+2026-11-23 22:18:04 | INFO | cnn_open7_s1                     Fusion MSP+kNN (exploratory)           AUROC=0.8855 FPR95=0.6092 unkF1@thr=0.1257
+2026-11-23 22:18:32 | INFO | cnn_open7_s2                     MSP                                    AUROC=0.8547 FPR95=0.6351 unkF1@thr=0.1211
+2026-11-23 22:18:32 | INFO | cnn_open7_s2                     Entropy                                AUROC=0.8553 FPR95=0.6322 unkF1@thr=0.1205
+2026-11-23 22:18:32 | INFO | cnn_open7_s2                     Energy                                 AUROC=0.7748 FPR95=0.6839 unkF1@thr=0.1061
+2026-11-23 22:18:32 | INFO | cnn_open7_s2                     Max-logit                              AUROC=0.7796 FPR95=0.6695 unkF1@thr=0.1086
+2026-11-23 22:18:32 | INFO | cnn_open7_s2                     Mahalanobis                            AUROC=0.8401 FPR95=0.6149 unkF1@thr=0.1226
+2026-11-23 22:18:32 | INFO | cnn_open7_s2                     kNN (k=10)                             AUROC=0.8845 FPR95=0.6466 unkF1@thr=0.1159
+2026-11-23 22:18:32 | INFO | cnn_open7_s2                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8716 FPR95=0.5948 unkF1@thr=0.1239
+2026-11-23 22:18:32 | INFO | cnn_open7_s2                     Fusion MSP+kNN (exploratory)           AUROC=0.8795 FPR95=0.6322 unkF1@thr=0.1199
+2026-11-23 22:19:08 | INFO | mlp_open7_s0                     MSP                                    AUROC=0.7719 FPR95=0.7989 unkF1@thr=0.0675
+2026-11-23 22:19:11 | INFO | mlp_open7_s0                     Entropy                                AUROC=0.7637 FPR95=0.8592 unkF1@thr=0.0486
+2026-11-23 22:19:15 | INFO | mlp_open7_s0                     Energy                                 AUROC=0.6557 FPR95=0.8592 unkF1@thr=0.0461
+2026-11-23 22:19:18 | INFO | mlp_open7_s0                     Max-logit                              AUROC=0.6806 FPR95=0.8621 unkF1@thr=0.0470
+2026-11-23 22:19:22 | INFO | mlp_open7_s0                     Mahalanobis                            AUROC=0.6722 FPR95=0.6810 unkF1@thr=0.1009
+2026-11-23 22:19:26 | INFO | mlp_open7_s0                     kNN (k=10)                             AUROC=0.6870 FPR95=0.8276 unkF1@thr=0.0595
+2026-11-23 22:19:29 | INFO | mlp_open7_s0                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.7573 FPR95=0.7759 unkF1@thr=0.0646
+2026-11-23 22:19:33 | INFO | mlp_open7_s0                     Fusion MSP+kNN (exploratory)           AUROC=0.7491 FPR95=0.8477 unkF1@thr=0.0481
+2026-11-23 22:20:53 | INFO | mlp_open7_s1                     MSP                                    AUROC=0.7678 FPR95=0.7874 unkF1@thr=0.0693
+2026-11-23 22:20:53 | INFO | mlp_open7_s1                     Entropy                                AUROC=0.7630 FPR95=0.8247 unkF1@thr=0.0629
+2026-11-23 22:20:53 | INFO | mlp_open7_s1                     Energy                                 AUROC=0.6777 FPR95=0.8649 unkF1@thr=0.0511
+2026-11-23 22:20:53 | INFO | mlp_open7_s1                     Max-logit                              AUROC=0.6983 FPR95=0.8305 unkF1@thr=0.0591
+2026-11-23 22:20:53 | INFO | mlp_open7_s1                     Mahalanobis                            AUROC=0.6697 FPR95=0.6839 unkF1@thr=0.0980
+2026-11-23 22:20:53 | INFO | mlp_open7_s1                     kNN (k=10)                             AUROC=0.7146 FPR95=0.7902 unkF1@thr=0.0623
+2026-11-23 22:20:53 | INFO | mlp_open7_s1                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.7502 FPR95=0.7902 unkF1@thr=0.0641
+2026-11-23 22:20:53 | INFO | mlp_open7_s1                     Fusion MSP+kNN (exploratory)           AUROC=0.7588 FPR95=0.8391 unkF1@thr=0.0567
+2026-11-23 22:22:07 | INFO | mlp_open7_s2                     MSP                                    AUROC=0.7339 FPR95=0.8420 unkF1@thr=0.0545
+2026-11-23 22:22:07 | INFO | mlp_open7_s2                     Entropy                                AUROC=0.7263 FPR95=0.8563 unkF1@thr=0.0486
+2026-11-23 22:22:08 | INFO | mlp_open7_s2                     Energy                                 AUROC=0.6351 FPR95=0.8793 unkF1@thr=0.0410
+2026-11-23 22:22:08 | INFO | mlp_open7_s2                     Max-logit                              AUROC=0.6569 FPR95=0.8793 unkF1@thr=0.0456
+2026-11-23 22:22:08 | INFO | mlp_open7_s2                     Mahalanobis                            AUROC=0.6858 FPR95=0.6609 unkF1@thr=0.1017
+2026-11-23 22:22:08 | INFO | mlp_open7_s2                     kNN (k=10)                             AUROC=0.7287 FPR95=0.7730 unkF1@thr=0.0753
+2026-11-23 22:22:08 | INFO | mlp_open7_s2                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.7394 FPR95=0.8362 unkF1@thr=0.0527
+2026-11-23 22:22:08 | INFO | mlp_open7_s2                     Fusion MSP+kNN (exploratory)           AUROC=0.7486 FPR95=0.8764 unkF1@thr=0.0419
+2026-11-23 22:23:29 | INFO | cnn_open7_s0_simclr_ft           MSP                                    AUROC=0.8570 FPR95=0.6293 unkF1@thr=0.1198
+2026-11-23 22:23:32 | INFO | cnn_open7_s0_simclr_ft           Entropy                                AUROC=0.8574 FPR95=0.6408 unkF1@thr=0.1176
+2026-11-23 22:23:36 | INFO | cnn_open7_s0_simclr_ft           Energy                                 AUROC=0.7947 FPR95=0.6983 unkF1@thr=0.0996
+2026-11-23 22:23:39 | INFO | cnn_open7_s0_simclr_ft           Max-logit                              AUROC=0.7998 FPR95=0.6724 unkF1@thr=0.1092
+2026-11-23 22:23:44 | INFO | cnn_open7_s0_simclr_ft           Mahalanobis                            AUROC=0.8325 FPR95=0.6063 unkF1@thr=0.1175
+2026-11-23 22:23:47 | INFO | cnn_open7_s0_simclr_ft           kNN (k=10)                             AUROC=0.8770 FPR95=0.6207 unkF1@thr=0.1259
+2026-11-23 22:23:51 | INFO | cnn_open7_s0_simclr_ft           Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8698 FPR95=0.5632 unkF1@thr=0.1353
+2026-11-23 22:23:55 | INFO | cnn_open7_s0_simclr_ft           Fusion MSP+kNN (exploratory)           AUROC=0.8761 FPR95=0.6149 unkF1@thr=0.1242
+2026-11-23 22:25:12 | INFO | cnn_open7_s1_simclr_ft           MSP                                    AUROC=0.8688 FPR95=0.6264 unkF1@thr=0.1199
+2026-11-23 22:25:12 | INFO | cnn_open7_s1_simclr_ft           Entropy                                AUROC=0.8694 FPR95=0.6293 unkF1@thr=0.1191
+2026-11-23 22:25:12 | INFO | cnn_open7_s1_simclr_ft           Energy                                 AUROC=0.8378 FPR95=0.7098 unkF1@thr=0.0946
+2026-11-23 22:25:12 | INFO | cnn_open7_s1_simclr_ft           Max-logit                              AUROC=0.8405 FPR95=0.6925 unkF1@thr=0.0988
+2026-11-23 22:25:12 | INFO | cnn_open7_s1_simclr_ft           Mahalanobis                            AUROC=0.8140 FPR95=0.6121 unkF1@thr=0.1208
+2026-11-23 22:25:12 | INFO | cnn_open7_s1_simclr_ft           kNN (k=10)                             AUROC=0.8618 FPR95=0.5920 unkF1@thr=0.1359
+2026-11-23 22:25:12 | INFO | cnn_open7_s1_simclr_ft           Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8676 FPR95=0.5690 unkF1@thr=0.1334
+2026-11-23 22:25:13 | INFO | cnn_open7_s1_simclr_ft           Fusion MSP+kNN (exploratory)           AUROC=0.8754 FPR95=0.6121 unkF1@thr=0.1269
+2026-11-23 22:26:36 | INFO | cnn_open7_s2_simclr_ft           MSP                                    AUROC=0.8390 FPR95=0.6264 unkF1@thr=0.1222
+2026-11-23 22:26:36 | INFO | cnn_open7_s2_simclr_ft           Entropy                                AUROC=0.8396 FPR95=0.6236 unkF1@thr=0.1225
+2026-11-23 22:26:36 | INFO | cnn_open7_s2_simclr_ft           Energy                                 AUROC=0.7754 FPR95=0.7500 unkF1@thr=0.0820
+2026-11-23 22:26:36 | INFO | cnn_open7_s2_simclr_ft           Max-logit                              AUROC=0.7800 FPR95=0.7356 unkF1@thr=0.0880
+2026-11-23 22:26:36 | INFO | cnn_open7_s2_simclr_ft           Mahalanobis                            AUROC=0.8249 FPR95=0.6322 unkF1@thr=0.1202
+2026-11-23 22:26:36 | INFO | cnn_open7_s2_simclr_ft           kNN (k=10)                             AUROC=0.8501 FPR95=0.6494 unkF1@thr=0.1134
+2026-11-23 22:26:37 | INFO | cnn_open7_s2_simclr_ft           Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8545 FPR95=0.6092 unkF1@thr=0.1264
+2026-11-23 22:26:37 | INFO | cnn_open7_s2_simclr_ft           Fusion MSP+kNN (exploratory)           AUROC=0.8512 FPR95=0.6408 unkF1@thr=0.1217
+2026-11-23 22:28:00 | INFO | simclr_linear_open7_s0           MSP                                    AUROC=0.6404 FPR95=0.8305 unkF1@thr=0.0573
+2026-11-23 22:28:03 | INFO | simclr_linear_open7_s0           Entropy                                AUROC=0.6236 FPR95=0.8793 unkF1@thr=0.0412
+2026-11-23 22:28:07 | INFO | simclr_linear_open7_s0           Energy                                 AUROC=0.4660 FPR95=0.9138 unkF1@thr=0.0289
+2026-11-23 22:28:11 | INFO | simclr_linear_open7_s0           Max-logit                              AUROC=0.4867 FPR95=0.8966 unkF1@thr=0.0348
+2026-11-23 22:28:15 | INFO | simclr_linear_open7_s0           Mahalanobis                            AUROC=0.7517 FPR95=0.6925 unkF1@thr=0.1068
+2026-11-23 22:28:19 | INFO | simclr_linear_open7_s0           kNN (k=10)                             AUROC=0.7176 FPR95=0.6983 unkF1@thr=0.0945
+2026-11-23 22:28:22 | INFO | simclr_linear_open7_s0           Fusion MSP+Mahalanobis (exploratory)   AUROC=0.7487 FPR95=0.7328 unkF1@thr=0.0865
+2026-11-23 22:28:26 | INFO | simclr_linear_open7_s0           Fusion MSP+kNN (exploratory)           AUROC=0.7142 FPR95=0.7845 unkF1@thr=0.0709
+2026-11-23 22:28:50 | INFO | cae_pool_open7_s0                MSP                                    AUROC=0.6299 FPR95=0.8678 unkF1@thr=0.0467
+2026-11-23 22:28:53 | INFO | cae_pool_open7_s0                Entropy                                AUROC=0.6168 FPR95=0.8477 unkF1@thr=0.0477
+2026-11-23 22:28:57 | INFO | cae_pool_open7_s0                Energy                                 AUROC=0.5763 FPR95=0.8908 unkF1@thr=0.0368
+2026-11-23 22:29:01 | INFO | cae_pool_open7_s0                Max-logit                              AUROC=0.5872 FPR95=0.8707 unkF1@thr=0.0433
+2026-11-23 22:29:04 | INFO | cae_pool_open7_s0                Mahalanobis                            AUROC=0.4505 FPR95=0.8851 unkF1@thr=0.0251
+2026-11-23 22:29:08 | INFO | cae_pool_open7_s0                kNN (k=10)                             AUROC=0.4082 FPR95=0.9540 unkF1@thr=0.0128
+2026-11-23 22:29:11 | INFO | cae_pool_open7_s0                AE reconstruction (MSE)                AUROC=0.4514 FPR95=0.9339 unkF1@thr=0.0196
+2026-11-23 22:29:15 | INFO | cae_pool_open7_s0                AE reconstruction (fail-channel MSE)   AUROC=0.4743 FPR95=0.9310 unkF1@thr=0.0208
+2026-11-23 22:29:18 | INFO | cae_pool_open7_s0                Fusion MSP+Mahalanobis (exploratory)   AUROC=0.5177 FPR95=0.9109 unkF1@thr=0.0210
+2026-11-23 22:29:22 | INFO | cae_pool_open7_s0                Fusion MSP+kNN (exploratory)           AUROC=0.4964 FPR95=0.9224 unkF1@thr=0.0192
+2026-11-23 22:29:45 | INFO | cae_known_open7_s0               MSP                                    AUROC=0.6563 FPR95=0.8247 unkF1@thr=0.0595
+2026-11-23 22:29:49 | INFO | cae_known_open7_s0               Entropy                                AUROC=0.6427 FPR95=0.8448 unkF1@thr=0.0505
+2026-11-23 22:29:52 | INFO | cae_known_open7_s0               Energy                                 AUROC=0.5720 FPR95=0.9023 unkF1@thr=0.0342
+2026-11-23 22:29:56 | INFO | cae_known_open7_s0               Max-logit                              AUROC=0.5908 FPR95=0.8621 unkF1@thr=0.0480
+2026-11-23 22:30:00 | INFO | cae_known_open7_s0               Mahalanobis                            AUROC=0.4430 FPR95=0.8851 unkF1@thr=0.0247
+2026-11-23 22:30:03 | INFO | cae_known_open7_s0               kNN (k=10)                             AUROC=0.3946 FPR95=0.9282 unkF1@thr=0.0118
+2026-11-23 22:30:07 | INFO | cae_known_open7_s0               AE reconstruction (MSE)                AUROC=0.4562 FPR95=0.9397 unkF1@thr=0.0192
+2026-11-23 22:30:10 | INFO | cae_known_open7_s0               AE reconstruction (fail-channel MSE)   AUROC=0.4752 FPR95=0.9339 unkF1@thr=0.0192
+2026-11-23 22:30:14 | INFO | cae_known_open7_s0               Fusion MSP+Mahalanobis (exploratory)   AUROC=0.5290 FPR95=0.9052 unkF1@thr=0.0319
+2026-11-23 22:30:17 | INFO | cae_known_open7_s0               Fusion MSP+kNN (exploratory)           AUROC=0.4948 FPR95=0.9282 unkF1@thr=0.0224
+2026-11-23 22:30:20 | INFO | conventional_open7_rf_hc         MSP                                    AUROC=0.9441 FPR95=0.3851 unkF1@thr=0.1944
+2026-11-23 22:30:22 | INFO | conventional_open7_hgb_hc        MSP                                    AUROC=0.8716 FPR95=0.6408 unkF1@thr=0.1159
+2026-11-23 22:30:25 | INFO | conventional_open7_svm_hc        SVM margin                             AUROC=0.8622 FPR95=0.5374 unkF1@thr=0.1443
+2026-11-23 22:30:25 | INFO | conventional_open7_knn_hc        MSP                                    AUROC=0.7338 FPR95=0.6552 unkF1@thr=0.1190
+2026-11-23 22:32:23 | INFO | 
+                           comparison  seed      method  auroc_baseline  auroc_ssl    diff  diff_ci95_low  diff_ci95_high
+     SimCLR fine-tuned vs scratch CNN     0         MSP          0.8652     0.8570 -0.0082        -0.0157         -0.0010
+     SimCLR fine-tuned vs scratch CNN     0      Energy          0.8077     0.7947 -0.0130        -0.0229         -0.0045
+     SimCLR fine-tuned vs scratch CNN     0   Max-logit          0.8113     0.7998 -0.0115        -0.0217         -0.0028
+     SimCLR fine-tuned vs scratch CNN     0 Mahalanobis          0.8263     0.8325  0.0062        -0.0029          0.0153
+     SimCLR fine-tuned vs scratch CNN     0  kNN (k=10)          0.8821     0.8770 -0.0051        -0.0118          0.0011
+SimCLR frozen vs scratch CNN (seed 0)     0 Mahalanobis          0.8263     0.7517 -0.0746        -0.1090         -0.0392
+SimCLR frozen vs scratch CNN (seed 0)     0  kNN (k=10)          0.8821     0.7176 -0.1645        -0.1946         -0.1329
+SimCLR frozen vs scratch CNN (seed 0)     0         MSP          0.8652     0.6404 -0.2248        -0.2578         -0.1941
+     SimCLR fine-tuned vs scratch CNN     1         MSP          0.8644     0.8688  0.0044        -0.0053          0.0148
+     SimCLR fine-tuned vs scratch CNN     1      Energy          0.7993     0.8378  0.0385         0.0238          0.0543
+     SimCLR fine-tuned vs scratch CNN     1   Max-logit          0.8039     0.8405  0.0366         0.0222          0.0518
+     SimCLR fine-tuned vs scratch CNN     1 Mahalanobis          0.8473     0.8140 -0.0334        -0.0430         -0.0241
+     SimCLR fine-tuned vs scratch CNN     1  kNN (k=10)          0.8871     0.8618 -0.0254        -0.0374         -0.0152
+     SimCLR fine-tuned vs scratch CNN     2         MSP          0.8547     0.8390 -0.0158        -0.0283         -0.0033
+     SimCLR fine-tuned vs scratch CNN     2      Energy          0.7748     0.7754  0.0007        -0.0147          0.0172
+     SimCLR fine-tuned vs scratch CNN     2   Max-logit          0.7796     0.7800  0.0005        -0.0152          0.0171
+     SimCLR fine-tuned vs scratch CNN     2 Mahalanobis          0.8401     0.8249 -0.0153        -0.0233         -0.0065
+     SimCLR fine-tuned vs scratch CNN     2  kNN (k=10)          0.8845     0.8501 -0.0344        -0.0445         -0.0254
+2026-11-23 22:36:38 | INFO | 
+                        system                               method  auroc_mean  auroc_std  fpr95_mean  unknown_f1_mean  n_seeds
+      Random Forest (features)                                  MSP    0.944050        NaN    0.385057         0.194371        1
+              CNN (supervised)                           kNN (k=10)    0.884563   0.002538    0.630268         0.118482        3
+              CNN (supervised)         Fusion MSP+kNN (exploratory)    0.883013   0.003116    0.622605         0.122467        3
+              CNN (supervised) Fusion MSP+Mahalanobis (exploratory)    0.874706   0.003766    0.585249         0.132402        3
+  Gradient Boosting (features)                                  MSP    0.871621        NaN    0.640805         0.115904        1
+ CNN (SimCLR init, fine-tuned)         Fusion MSP+kNN (exploratory)    0.867561   0.014183    0.622605         0.124290        3
+ CNN (SimCLR init, fine-tuned) Fusion MSP+Mahalanobis (exploratory)    0.863998   0.008279    0.580460         0.131677        3
+ CNN (SimCLR init, fine-tuned)                           kNN (k=10)    0.862952   0.013454    0.620690         0.125047        3
+            SVM-RBF (features)                           SVM margin    0.862214        NaN    0.537356         0.144276        1
+              CNN (supervised)                              Entropy    0.861965   0.005783    0.635057         0.121960        3
+              CNN (supervised)                                  MSP    0.861425   0.005806    0.633142         0.121991        3
+ CNN (SimCLR init, fine-tuned)                              Entropy    0.855493   0.014991    0.631226         0.119750        3
+ CNN (SimCLR init, fine-tuned)                                  MSP    0.854904   0.015011    0.627395         0.120633        3
+              CNN (supervised)                          Mahalanobis    0.837917   0.010698    0.599617         0.126183        3
+ CNN (SimCLR init, fine-tuned)                          Mahalanobis    0.823778   0.009331    0.616858         0.119504        3
+ CNN (SimCLR init, fine-tuned)                            Max-logit    0.806793   0.030822    0.700192         0.098662        3
+ CNN (SimCLR init, fine-tuned)                               Energy    0.802642   0.031906    0.719349         0.092071        3
+              CNN (supervised)                            Max-logit    0.798276   0.016622    0.663793         0.111783        3
+              CNN (supervised)                               Energy    0.793916   0.017109    0.674330         0.107536        3
+              MLP (supervised)                                  MSP    0.757837   0.020864    0.809387         0.063773        3
+              MLP (supervised)         Fusion MSP+kNN (exploratory)    0.752177   0.005716    0.854406         0.048913        3
+  SimCLR frozen + linear probe                          Mahalanobis    0.751736        NaN    0.692529         0.106804        1
+              MLP (supervised)                              Entropy    0.751017   0.021382    0.846743         0.053354        3
+              MLP (supervised) Fusion MSP+Mahalanobis (exploratory)    0.748996   0.009010    0.800766         0.060456        3
+  SimCLR frozen + linear probe Fusion MSP+Mahalanobis (exploratory)    0.748716        NaN    0.732759         0.086500        1
+                KNN (features)                                  MSP    0.733785        NaN    0.655172         0.119008        1
+  SimCLR frozen + linear probe                           kNN (k=10)    0.717607        NaN    0.698276         0.094502        1
+  SimCLR frozen + linear probe         Fusion MSP+kNN (exploratory)    0.714194        NaN    0.784483         0.070896        1
+              MLP (supervised)                           kNN (k=10)    0.710127   0.021218    0.796935         0.065698        3
+              MLP (supervised)                            Max-logit    0.678583   0.020740    0.857280         0.050575        3
+              MLP (supervised)                          Mahalanobis    0.675894   0.008653    0.675287         0.100196        3
+           CAE (known classes)                                  MSP    0.656346        NaN    0.824713         0.059483        1
+              MLP (supervised)                               Energy    0.656157   0.021304    0.867816         0.046066        3
+           CAE (known classes)                              Entropy    0.642686        NaN    0.844828         0.050450        1
+  SimCLR frozen + linear probe                                  MSP    0.640367        NaN    0.830460         0.057307        1
+CAE-pool frozen + linear probe                                  MSP    0.629873        NaN    0.867816         0.046693        1
+  SimCLR frozen + linear probe                              Entropy    0.623624        NaN    0.879310         0.041176        1
+CAE-pool frozen + linear probe                              Entropy    0.616756        NaN    0.847701         0.047678        1
+           CAE (known classes)                            Max-logit    0.590823        NaN    0.862069         0.047993        1
+CAE-pool frozen + linear probe                            Max-logit    0.587189        NaN    0.870690         0.043335        1
+CAE-pool frozen + linear probe                               Energy    0.576337        NaN    0.890805         0.036801        1
+           CAE (known classes)                               Energy    0.571978        NaN    0.902299         0.034181        1
+           CAE (known classes) Fusion MSP+Mahalanobis (exploratory)    0.528965        NaN    0.905172         0.031920        1
+CAE-pool frozen + linear probe Fusion MSP+Mahalanobis (exploratory)    0.517730        NaN    0.910920         0.021042        1
+CAE-pool frozen + linear probe         Fusion MSP+kNN (exploratory)    0.496406        NaN    0.922414         0.019202        1
+           CAE (known classes)         Fusion MSP+kNN (exploratory)    0.494839        NaN    0.928161         0.022359        1
+  SimCLR frozen + linear probe                            Max-logit    0.486702        NaN    0.896552         0.034843        1
+           CAE (known classes) AE reconstruction (fail-channel MSE)    0.475193        NaN    0.933908         0.019231        1
+CAE-pool frozen + linear probe AE reconstruction (fail-channel MSE)    0.474344        NaN    0.931034         0.020793        1
+  SimCLR frozen + linear probe                               Energy    0.465970        NaN    0.913793         0.028942        1
+           CAE (known classes)              AE reconstruction (MSE)    0.456234        NaN    0.939655         0.019172        1
+CAE-pool frozen + linear probe              AE reconstruction (MSE)    0.451405        NaN    0.933908         0.019646        1
+CAE-pool frozen + linear probe                          Mahalanobis    0.450511        NaN    0.885057         0.025122        1
+           CAE (known classes)                          Mahalanobis    0.443000        NaN    0.885057         0.024696        1
+CAE-pool frozen + linear probe                           kNN (k=10)    0.408204        NaN    0.954023         0.012762        1
+           CAE (known classes)                           kNN (k=10)    0.394586        NaN    0.928161         0.011781        1
+2026-11-24 00:06:02 | INFO | cnn_open7_s0                     MSP                                    AUROC=0.8652 FPR95=0.6264 unkF1@thr=0.1231
+2026-11-24 00:06:03 | INFO | cnn_open7_s0                     Entropy                                AUROC=0.8659 FPR95=0.6351 unkF1@thr=0.1246
+2026-11-24 00:06:05 | INFO | cnn_open7_s0                     Energy                                 AUROC=0.8077 FPR95=0.6868 unkF1@thr=0.1021
+2026-11-24 00:06:06 | INFO | cnn_open7_s0                     Max-logit                              AUROC=0.8113 FPR95=0.6753 unkF1@thr=0.1092
+2026-11-24 00:06:08 | INFO | cnn_open7_s0                     Mahalanobis                            AUROC=0.8263 FPR95=0.5977 unkF1@thr=0.1244
+2026-11-24 00:06:09 | INFO | cnn_open7_s0                     kNN (k=10)                             AUROC=0.8821 FPR95=0.6293 unkF1@thr=0.1201
+2026-11-24 00:06:11 | INFO | cnn_open7_s0                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8736 FPR95=0.5862 unkF1@thr=0.1338
+2026-11-24 00:06:13 | INFO | cnn_open7_s0                     Fusion MSP+kNN (exploratory)           AUROC=0.8840 FPR95=0.6264 unkF1@thr=0.1219
+2026-11-24 00:06:38 | INFO | cnn_open7_s1                     MSP                                    AUROC=0.8644 FPR95=0.6379 unkF1@thr=0.1218
+2026-11-24 00:06:38 | INFO | cnn_open7_s1                     Entropy                                AUROC=0.8647 FPR95=0.6379 unkF1@thr=0.1207
+2026-11-24 00:06:38 | INFO | cnn_open7_s1                     Energy                                 AUROC=0.7993 FPR95=0.6523 unkF1@thr=0.1144
+2026-11-24 00:06:38 | INFO | cnn_open7_s1                     Max-logit                              AUROC=0.8039 FPR95=0.6466 unkF1@thr=0.1175
+2026-11-24 00:06:38 | INFO | cnn_open7_s1                     Mahalanobis                            AUROC=0.8473 FPR95=0.5862 unkF1@thr=0.1315
+2026-11-24 00:06:38 | INFO | cnn_open7_s1                     kNN (k=10)                             AUROC=0.8871 FPR95=0.6149 unkF1@thr=0.1195
+2026-11-24 00:06:38 | INFO | cnn_open7_s1                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8789 FPR95=0.5747 unkF1@thr=0.1395
+2026-11-24 00:06:38 | INFO | cnn_open7_s1                     Fusion MSP+kNN (exploratory)           AUROC=0.8855 FPR95=0.6092 unkF1@thr=0.1257
+2026-11-24 00:07:02 | INFO | cnn_open7_s2                     MSP                                    AUROC=0.8547 FPR95=0.6351 unkF1@thr=0.1211
+2026-11-24 00:07:02 | INFO | cnn_open7_s2                     Entropy                                AUROC=0.8553 FPR95=0.6322 unkF1@thr=0.1205
+2026-11-24 00:07:02 | INFO | cnn_open7_s2                     Energy                                 AUROC=0.7748 FPR95=0.6839 unkF1@thr=0.1061
+2026-11-24 00:07:02 | INFO | cnn_open7_s2                     Max-logit                              AUROC=0.7796 FPR95=0.6695 unkF1@thr=0.1086
+2026-11-24 00:07:02 | INFO | cnn_open7_s2                     Mahalanobis                            AUROC=0.8401 FPR95=0.6149 unkF1@thr=0.1226
+2026-11-24 00:07:03 | INFO | cnn_open7_s2                     kNN (k=10)                             AUROC=0.8845 FPR95=0.6466 unkF1@thr=0.1159
+2026-11-24 00:07:03 | INFO | cnn_open7_s2                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8716 FPR95=0.5948 unkF1@thr=0.1239
+2026-11-24 00:07:03 | INFO | cnn_open7_s2                     Fusion MSP+kNN (exploratory)           AUROC=0.8795 FPR95=0.6322 unkF1@thr=0.1199
+2026-11-24 00:07:30 | INFO | mlp_open7_s0                     MSP                                    AUROC=0.7719 FPR95=0.7989 unkF1@thr=0.0675
+2026-11-24 00:07:31 | INFO | mlp_open7_s0                     Entropy                                AUROC=0.7637 FPR95=0.8592 unkF1@thr=0.0486
+2026-11-24 00:07:33 | INFO | mlp_open7_s0                     Energy                                 AUROC=0.6557 FPR95=0.8592 unkF1@thr=0.0461
+2026-11-24 00:07:34 | INFO | mlp_open7_s0                     Max-logit                              AUROC=0.6806 FPR95=0.8621 unkF1@thr=0.0470
+2026-11-24 00:07:35 | INFO | mlp_open7_s0                     Mahalanobis                            AUROC=0.6722 FPR95=0.6810 unkF1@thr=0.1009
+2026-11-24 00:07:37 | INFO | mlp_open7_s0                     kNN (k=10)                             AUROC=0.6870 FPR95=0.8276 unkF1@thr=0.0595
+2026-11-24 00:07:38 | INFO | mlp_open7_s0                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.7573 FPR95=0.7759 unkF1@thr=0.0646
+2026-11-24 00:07:40 | INFO | mlp_open7_s0                     Fusion MSP+kNN (exploratory)           AUROC=0.7491 FPR95=0.8477 unkF1@thr=0.0481
+2026-11-24 00:08:03 | INFO | mlp_open7_s1                     MSP                                    AUROC=0.7678 FPR95=0.7874 unkF1@thr=0.0693
+2026-11-24 00:08:03 | INFO | mlp_open7_s1                     Entropy                                AUROC=0.7630 FPR95=0.8247 unkF1@thr=0.0629
+2026-11-24 00:08:03 | INFO | mlp_open7_s1                     Energy                                 AUROC=0.6777 FPR95=0.8649 unkF1@thr=0.0511
+2026-11-24 00:08:03 | INFO | mlp_open7_s1                     Max-logit                              AUROC=0.6983 FPR95=0.8305 unkF1@thr=0.0591
+2026-11-24 00:08:03 | INFO | mlp_open7_s1                     Mahalanobis                            AUROC=0.6697 FPR95=0.6839 unkF1@thr=0.0980
+2026-11-24 00:08:04 | INFO | mlp_open7_s1                     kNN (k=10)                             AUROC=0.7146 FPR95=0.7902 unkF1@thr=0.0623
+2026-11-24 00:08:04 | INFO | mlp_open7_s1                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.7502 FPR95=0.7902 unkF1@thr=0.0641
+2026-11-24 00:08:04 | INFO | mlp_open7_s1                     Fusion MSP+kNN (exploratory)           AUROC=0.7588 FPR95=0.8391 unkF1@thr=0.0567
+2026-11-24 00:08:29 | INFO | mlp_open7_s2                     MSP                                    AUROC=0.7339 FPR95=0.8420 unkF1@thr=0.0545
+2026-11-24 00:08:29 | INFO | mlp_open7_s2                     Entropy                                AUROC=0.7263 FPR95=0.8563 unkF1@thr=0.0486
+2026-11-24 00:08:29 | INFO | mlp_open7_s2                     Energy                                 AUROC=0.6351 FPR95=0.8793 unkF1@thr=0.0410
+2026-11-24 00:08:29 | INFO | mlp_open7_s2                     Max-logit                              AUROC=0.6569 FPR95=0.8793 unkF1@thr=0.0456
+2026-11-24 00:08:29 | INFO | mlp_open7_s2                     Mahalanobis                            AUROC=0.6858 FPR95=0.6609 unkF1@thr=0.1017
+2026-11-24 00:08:29 | INFO | mlp_open7_s2                     kNN (k=10)                             AUROC=0.7287 FPR95=0.7730 unkF1@thr=0.0753
+2026-11-24 00:08:29 | INFO | mlp_open7_s2                     Fusion MSP+Mahalanobis (exploratory)   AUROC=0.7394 FPR95=0.8362 unkF1@thr=0.0527
+2026-11-24 00:08:29 | INFO | mlp_open7_s2                     Fusion MSP+kNN (exploratory)           AUROC=0.7486 FPR95=0.8764 unkF1@thr=0.0419
+2026-11-24 00:08:54 | INFO | cnn_open7_s0_simclr_ft           MSP                                    AUROC=0.8570 FPR95=0.6293 unkF1@thr=0.1198
+2026-11-24 00:08:56 | INFO | cnn_open7_s0_simclr_ft           Entropy                                AUROC=0.8574 FPR95=0.6408 unkF1@thr=0.1176
+2026-11-24 00:08:57 | INFO | cnn_open7_s0_simclr_ft           Energy                                 AUROC=0.7947 FPR95=0.6983 unkF1@thr=0.0996
+2026-11-24 00:08:58 | INFO | cnn_open7_s0_simclr_ft           Max-logit                              AUROC=0.7998 FPR95=0.6724 unkF1@thr=0.1092
+2026-11-24 00:09:00 | INFO | cnn_open7_s0_simclr_ft           Mahalanobis                            AUROC=0.8325 FPR95=0.6063 unkF1@thr=0.1175
+2026-11-24 00:09:01 | INFO | cnn_open7_s0_simclr_ft           kNN (k=10)                             AUROC=0.8770 FPR95=0.6207 unkF1@thr=0.1259
+2026-11-24 00:09:03 | INFO | cnn_open7_s0_simclr_ft           Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8698 FPR95=0.5632 unkF1@thr=0.1353
+2026-11-24 00:09:04 | INFO | cnn_open7_s0_simclr_ft           Fusion MSP+kNN (exploratory)           AUROC=0.8761 FPR95=0.6149 unkF1@thr=0.1242
+2026-11-24 00:09:28 | INFO | cnn_open7_s1_simclr_ft           MSP                                    AUROC=0.8688 FPR95=0.6264 unkF1@thr=0.1199
+2026-11-24 00:09:28 | INFO | cnn_open7_s1_simclr_ft           Entropy                                AUROC=0.8694 FPR95=0.6293 unkF1@thr=0.1191
+2026-11-24 00:09:28 | INFO | cnn_open7_s1_simclr_ft           Energy                                 AUROC=0.8378 FPR95=0.7098 unkF1@thr=0.0946
+2026-11-24 00:09:28 | INFO | cnn_open7_s1_simclr_ft           Max-logit                              AUROC=0.8405 FPR95=0.6925 unkF1@thr=0.0988
+2026-11-24 00:09:28 | INFO | cnn_open7_s1_simclr_ft           Mahalanobis                            AUROC=0.8140 FPR95=0.6121 unkF1@thr=0.1208
+2026-11-24 00:09:28 | INFO | cnn_open7_s1_simclr_ft           kNN (k=10)                             AUROC=0.8618 FPR95=0.5920 unkF1@thr=0.1359
+2026-11-24 00:09:28 | INFO | cnn_open7_s1_simclr_ft           Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8676 FPR95=0.5690 unkF1@thr=0.1334
+2026-11-24 00:09:28 | INFO | cnn_open7_s1_simclr_ft           Fusion MSP+kNN (exploratory)           AUROC=0.8754 FPR95=0.6121 unkF1@thr=0.1269
+2026-11-24 00:09:52 | INFO | cnn_open7_s2_simclr_ft           MSP                                    AUROC=0.8390 FPR95=0.6264 unkF1@thr=0.1222
+2026-11-24 00:09:52 | INFO | cnn_open7_s2_simclr_ft           Entropy                                AUROC=0.8396 FPR95=0.6236 unkF1@thr=0.1225
+2026-11-24 00:09:52 | INFO | cnn_open7_s2_simclr_ft           Energy                                 AUROC=0.7754 FPR95=0.7500 unkF1@thr=0.0820
+2026-11-24 00:09:52 | INFO | cnn_open7_s2_simclr_ft           Max-logit                              AUROC=0.7800 FPR95=0.7356 unkF1@thr=0.0880
+2026-11-24 00:09:52 | INFO | cnn_open7_s2_simclr_ft           Mahalanobis                            AUROC=0.8249 FPR95=0.6322 unkF1@thr=0.1202
+2026-11-24 00:09:52 | INFO | cnn_open7_s2_simclr_ft           kNN (k=10)                             AUROC=0.8501 FPR95=0.6494 unkF1@thr=0.1134
+2026-11-24 00:09:52 | INFO | cnn_open7_s2_simclr_ft           Fusion MSP+Mahalanobis (exploratory)   AUROC=0.8545 FPR95=0.6092 unkF1@thr=0.1264
+2026-11-24 00:09:52 | INFO | cnn_open7_s2_simclr_ft           Fusion MSP+kNN (exploratory)           AUROC=0.8512 FPR95=0.6408 unkF1@thr=0.1217
+2026-11-24 00:10:18 | INFO | simclr_linear_open7_s0           MSP                                    AUROC=0.6404 FPR95=0.8305 unkF1@thr=0.0573
+2026-11-24 00:10:19 | INFO | simclr_linear_open7_s0           Entropy                                AUROC=0.6236 FPR95=0.8793 unkF1@thr=0.0412
+2026-11-24 00:10:21 | INFO | simclr_linear_open7_s0           Energy                                 AUROC=0.4660 FPR95=0.9138 unkF1@thr=0.0289
+2026-11-24 00:10:22 | INFO | simclr_linear_open7_s0           Max-logit                              AUROC=0.4867 FPR95=0.8966 unkF1@thr=0.0348
+2026-11-24 00:10:24 | INFO | simclr_linear_open7_s0           Mahalanobis                            AUROC=0.7517 FPR95=0.6925 unkF1@thr=0.1068
+2026-11-24 00:10:25 | INFO | simclr_linear_open7_s0           kNN (k=10)                             AUROC=0.7176 FPR95=0.6983 unkF1@thr=0.0945
+2026-11-24 00:10:27 | INFO | simclr_linear_open7_s0           Fusion MSP+Mahalanobis (exploratory)   AUROC=0.7487 FPR95=0.7328 unkF1@thr=0.0865
+2026-11-24 00:10:28 | INFO | simclr_linear_open7_s0           Fusion MSP+kNN (exploratory)           AUROC=0.7142 FPR95=0.7845 unkF1@thr=0.0709
+2026-11-24 00:10:37 | INFO | cae_pool_open7_s0                MSP                                    AUROC=0.6299 FPR95=0.8678 unkF1@thr=0.0467
+2026-11-24 00:10:38 | INFO | cae_pool_open7_s0                Entropy                                AUROC=0.6168 FPR95=0.8477 unkF1@thr=0.0477
+2026-11-24 00:10:40 | INFO | cae_pool_open7_s0                Energy                                 AUROC=0.5763 FPR95=0.8908 unkF1@thr=0.0368
+2026-11-24 00:10:41 | INFO | cae_pool_open7_s0                Max-logit                              AUROC=0.5872 FPR95=0.8707 unkF1@thr=0.0433
+2026-11-24 00:10:43 | INFO | cae_pool_open7_s0                Mahalanobis                            AUROC=0.4505 FPR95=0.8851 unkF1@thr=0.0251
+2026-11-24 00:10:44 | INFO | cae_pool_open7_s0                kNN (k=10)                             AUROC=0.4082 FPR95=0.9540 unkF1@thr=0.0128
+2026-11-24 00:10:46 | INFO | cae_pool_open7_s0                AE reconstruction (MSE)                AUROC=0.4514 FPR95=0.9339 unkF1@thr=0.0196
+2026-11-24 00:10:47 | INFO | cae_pool_open7_s0                AE reconstruction (fail-channel MSE)   AUROC=0.4743 FPR95=0.9310 unkF1@thr=0.0208
+2026-11-24 00:10:49 | INFO | cae_pool_open7_s0                Fusion MSP+Mahalanobis (exploratory)   AUROC=0.5177 FPR95=0.9109 unkF1@thr=0.0210
+2026-11-24 00:10:51 | INFO | cae_pool_open7_s0                Fusion MSP+kNN (exploratory)           AUROC=0.4964 FPR95=0.9224 unkF1@thr=0.0192
+2026-11-24 00:10:59 | INFO | cae_known_open7_s0               MSP                                    AUROC=0.6563 FPR95=0.8247 unkF1@thr=0.0595
+2026-11-24 00:11:01 | INFO | cae_known_open7_s0               Entropy                                AUROC=0.6427 FPR95=0.8448 unkF1@thr=0.0505
+2026-11-24 00:11:02 | INFO | cae_known_open7_s0               Energy                                 AUROC=0.5720 FPR95=0.9023 unkF1@thr=0.0342
+2026-11-24 00:11:04 | INFO | cae_known_open7_s0               Max-logit                              AUROC=0.5908 FPR95=0.8621 unkF1@thr=0.0480
+2026-11-24 00:11:05 | INFO | cae_known_open7_s0               Mahalanobis                            AUROC=0.4430 FPR95=0.8851 unkF1@thr=0.0247
+2026-11-24 00:11:07 | INFO | cae_known_open7_s0               kNN (k=10)                             AUROC=0.3946 FPR95=0.9282 unkF1@thr=0.0118
+2026-11-24 00:11:08 | INFO | cae_known_open7_s0               AE reconstruction (MSE)                AUROC=0.4562 FPR95=0.9397 unkF1@thr=0.0192
+2026-11-24 00:11:10 | INFO | cae_known_open7_s0               AE reconstruction (fail-channel MSE)   AUROC=0.4752 FPR95=0.9339 unkF1@thr=0.0192
+2026-11-24 00:11:11 | INFO | cae_known_open7_s0               Fusion MSP+Mahalanobis (exploratory)   AUROC=0.5290 FPR95=0.9052 unkF1@thr=0.0319
+2026-11-24 00:11:13 | INFO | cae_known_open7_s0               Fusion MSP+kNN (exploratory)           AUROC=0.4948 FPR95=0.9282 unkF1@thr=0.0224
+2026-11-24 00:11:14 | INFO | conventional_open7_rf_hc         MSP                                    AUROC=0.9441 FPR95=0.3851 unkF1@thr=0.1944
+2026-11-24 00:11:15 | INFO | conventional_open7_hgb_hc        MSP                                    AUROC=0.8716 FPR95=0.6408 unkF1@thr=0.1159
+2026-11-24 00:11:17 | INFO | conventional_open7_svm_hc        SVM margin                             AUROC=0.8622 FPR95=0.5374 unkF1@thr=0.1443
+2026-11-24 00:11:17 | INFO | conventional_open7_knn_hc        MSP                                    AUROC=0.7338 FPR95=0.6552 unkF1@thr=0.1190
+2026-11-24 00:12:54 | INFO | 
+                           comparison  seed      method  auroc_baseline  auroc_ssl    diff  diff_ci95_low  diff_ci95_high
+     SimCLR fine-tuned vs scratch CNN     0         MSP          0.8652     0.8570 -0.0082        -0.0157         -0.0010
+     SimCLR fine-tuned vs scratch CNN     0      Energy          0.8077     0.7947 -0.0130        -0.0229         -0.0045
+     SimCLR fine-tuned vs scratch CNN     0   Max-logit          0.8113     0.7998 -0.0115        -0.0217         -0.0028
+     SimCLR fine-tuned vs scratch CNN     0 Mahalanobis          0.8263     0.8325  0.0062        -0.0029          0.0153
+     SimCLR fine-tuned vs scratch CNN     0  kNN (k=10)          0.8821     0.8770 -0.0051        -0.0118          0.0011
+SimCLR frozen vs scratch CNN (seed 0)     0 Mahalanobis          0.8263     0.7517 -0.0746        -0.1090         -0.0392
+SimCLR frozen vs scratch CNN (seed 0)     0  kNN (k=10)          0.8821     0.7176 -0.1645        -0.1946         -0.1329
+SimCLR frozen vs scratch CNN (seed 0)     0         MSP          0.8652     0.6404 -0.2248        -0.2578         -0.1941
+     SimCLR fine-tuned vs scratch CNN     1         MSP          0.8644     0.8688  0.0044        -0.0053          0.0148
+     SimCLR fine-tuned vs scratch CNN     1      Energy          0.7993     0.8378  0.0385         0.0238          0.0543
+     SimCLR fine-tuned vs scratch CNN     1   Max-logit          0.8039     0.8405  0.0366         0.0222          0.0518
+     SimCLR fine-tuned vs scratch CNN     1 Mahalanobis          0.8473     0.8140 -0.0334        -0.0430         -0.0241
+     SimCLR fine-tuned vs scratch CNN     1  kNN (k=10)          0.8871     0.8618 -0.0254        -0.0374         -0.0152
+     SimCLR fine-tuned vs scratch CNN     2         MSP          0.8547     0.8390 -0.0158        -0.0283         -0.0033
+     SimCLR fine-tuned vs scratch CNN     2      Energy          0.7748     0.7754  0.0007        -0.0147          0.0172
+     SimCLR fine-tuned vs scratch CNN     2   Max-logit          0.7796     0.7800  0.0005        -0.0152          0.0171
+     SimCLR fine-tuned vs scratch CNN     2 Mahalanobis          0.8401     0.8249 -0.0153        -0.0233         -0.0065
+     SimCLR fine-tuned vs scratch CNN     2  kNN (k=10)          0.8845     0.8501 -0.0344        -0.0445         -0.0254
+2026-11-24 00:22:41 | INFO | 
+                        system                               method  auroc_mean  auroc_std  fpr95_mean  unknown_f1_mean  n_seeds
+      Random Forest (features)                                  MSP    0.944050        NaN    0.385057         0.194371        1
+              CNN (supervised)                           kNN (k=10)    0.884563   0.002538    0.630268         0.118482        3
+              CNN (supervised)         Fusion MSP+kNN (exploratory)    0.883013   0.003116    0.622605         0.122467        3
+              CNN (supervised) Fusion MSP+Mahalanobis (exploratory)    0.874706   0.003766    0.585249         0.132402        3
+  Gradient Boosting (features)                                  MSP    0.871621        NaN    0.640805         0.115904        1
+ CNN (SimCLR init, fine-tuned)         Fusion MSP+kNN (exploratory)    0.867561   0.014183    0.622605         0.124290        3
+ CNN (SimCLR init, fine-tuned) Fusion MSP+Mahalanobis (exploratory)    0.863998   0.008279    0.580460         0.131677        3
+ CNN (SimCLR init, fine-tuned)                           kNN (k=10)    0.862952   0.013454    0.620690         0.125047        3
+            SVM-RBF (features)                           SVM margin    0.862214        NaN    0.537356         0.144276        1
+              CNN (supervised)                              Entropy    0.861965   0.005783    0.635057         0.121960        3
+              CNN (supervised)                                  MSP    0.861425   0.005806    0.633142         0.121991        3
+ CNN (SimCLR init, fine-tuned)                              Entropy    0.855493   0.014991    0.631226         0.119750        3
+ CNN (SimCLR init, fine-tuned)                                  MSP    0.854904   0.015011    0.627395         0.120633        3
+              CNN (supervised)                          Mahalanobis    0.837917   0.010698    0.599617         0.126183        3
+ CNN (SimCLR init, fine-tuned)                          Mahalanobis    0.823778   0.009331    0.616858         0.119504        3
+ CNN (SimCLR init, fine-tuned)                            Max-logit    0.806793   0.030822    0.700192         0.098662        3
+ CNN (SimCLR init, fine-tuned)                               Energy    0.802642   0.031906    0.719349         0.092071        3
+              CNN (supervised)                            Max-logit    0.798276   0.016622    0.663793         0.111783        3
+              CNN (supervised)                               Energy    0.793916   0.017109    0.674330         0.107536        3
+              MLP (supervised)                                  MSP    0.757837   0.020864    0.809387         0.063773        3
+              MLP (supervised)         Fusion MSP+kNN (exploratory)    0.752177   0.005716    0.854406         0.048913        3
+  SimCLR frozen + linear probe                          Mahalanobis    0.751736        NaN    0.692529         0.106804        1
+              MLP (supervised)                              Entropy    0.751017   0.021382    0.846743         0.053354        3
+              MLP (supervised) Fusion MSP+Mahalanobis (exploratory)    0.748996   0.009010    0.800766         0.060456        3
+  SimCLR frozen + linear probe Fusion MSP+Mahalanobis (exploratory)    0.748716        NaN    0.732759         0.086500        1
+                KNN (features)                                  MSP    0.733785        NaN    0.655172         0.119008        1
+  SimCLR frozen + linear probe                           kNN (k=10)    0.717607        NaN    0.698276         0.094502        1
+  SimCLR frozen + linear probe         Fusion MSP+kNN (exploratory)    0.714194        NaN    0.784483         0.070896        1
+              MLP (supervised)                           kNN (k=10)    0.710127   0.021218    0.796935         0.065698        3
+              MLP (supervised)                            Max-logit    0.678583   0.020740    0.857280         0.050575        3
+              MLP (supervised)                          Mahalanobis    0.675894   0.008653    0.675287         0.100196        3
+           CAE (known classes)                                  MSP    0.656346        NaN    0.824713         0.059483        1
+              MLP (supervised)                               Energy    0.656157   0.021304    0.867816         0.046066        3
+           CAE (known classes)                              Entropy    0.642686        NaN    0.844828         0.050450        1
+  SimCLR frozen + linear probe                                  MSP    0.640367        NaN    0.830460         0.057307        1
+CAE-pool frozen + linear probe                                  MSP    0.629873        NaN    0.867816         0.046693        1
+  SimCLR frozen + linear probe                              Entropy    0.623624        NaN    0.879310         0.041176        1
+CAE-pool frozen + linear probe                              Entropy    0.616756        NaN    0.847701         0.047678        1
+           CAE (known classes)                            Max-logit    0.590823        NaN    0.862069         0.047993        1
+CAE-pool frozen + linear probe                            Max-logit    0.587189        NaN    0.870690         0.043335        1
+CAE-pool frozen + linear probe                               Energy    0.576337        NaN    0.890805         0.036801        1
+           CAE (known classes)                               Energy    0.571978        NaN    0.902299         0.034181        1
+           CAE (known classes) Fusion MSP+Mahalanobis (exploratory)    0.528965        NaN    0.905172         0.031920        1
+CAE-pool frozen + linear probe Fusion MSP+Mahalanobis (exploratory)    0.517730        NaN    0.910920         0.021042        1
+CAE-pool frozen + linear probe         Fusion MSP+kNN (exploratory)    0.496406        NaN    0.922414         0.019202        1
+           CAE (known classes)         Fusion MSP+kNN (exploratory)    0.494839        NaN    0.928161         0.022359        1
+  SimCLR frozen + linear probe                            Max-logit    0.486702        NaN    0.896552         0.034843        1
+           CAE (known classes) AE reconstruction (fail-channel MSE)    0.475193        NaN    0.933908         0.019231        1
+CAE-pool frozen + linear probe AE reconstruction (fail-channel MSE)    0.474344        NaN    0.931034         0.020793        1
+  SimCLR frozen + linear probe                               Energy    0.465970        NaN    0.913793         0.028942        1
+           CAE (known classes)              AE reconstruction (MSE)    0.456234        NaN    0.939655         0.019172        1
+CAE-pool frozen + linear probe              AE reconstruction (MSE)    0.451405        NaN    0.933908         0.019646        1
+CAE-pool frozen + linear probe                          Mahalanobis    0.450511        NaN    0.885057         0.025122        1
+           CAE (known classes)                          Mahalanobis    0.443000        NaN    0.885057         0.024696        1
+CAE-pool frozen + linear probe                           kNN (k=10)    0.408204        NaN    0.954023         0.012762        1
+           CAE (known classes)                           kNN (k=10)    0.394586        NaN    0.928161         0.011781        1

@@ -1,0 +1,18 @@
+conventional_closed9_knn_pca  best config {'n_neighbors': 15, 'weights': 'distance'}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9666    0.9701    0.9683     28326
+      Center     0.8407    0.8926    0.8659       857
+       Donut     0.8452    0.6396    0.7282       111
+    Edge-Loc     0.7739    0.6447    0.7034      1030
+   Edge-Ring     0.7252    0.9643    0.8279      1935
+         Loc     0.8832    0.3385    0.4894       715
+   Near-full     0.8125    0.9286    0.8667        28
+      Random     0.6809    0.9357    0.7882       171
+     Scratch     0.1250    0.0084    0.0158       237
+
+    accuracy                         0.9361     33410
+   macro avg     0.7392    0.7025    0.6949     33410
+weighted avg     0.9337    0.9361    0.9306     33410

@@ -1,0 +1,92 @@
+19:52:41 START [cnn_open] scripts/05_train_deep.py --protocol open7 --model cnn --seed 0 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+20:00:11 END   [cnn_open] rc=0 (450s)
+20:00:11 START [cnn_open] scripts/05_train_deep.py --protocol open7 --model cnn --seed 1 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+20:07:57 END   [cnn_open] rc=0 (466s)
+20:07:57 START [cnn_open] scripts/05_train_deep.py --protocol open7 --model cnn --seed 2 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+20:15:57 END   [cnn_open] rc=0 (481s)
+20:15:57 START [ae] scripts/06_autoencoder.py --mode known
+20:24:16 END   [ae] rc=0 (499s)
+20:24:16 START [ae] scripts/06_autoencoder.py --mode pool
+20:31:52 END   [ae] rc=0 (455s)
+20:31:52 START [ssl] scripts/07_ssl_simclr.py --epochs 50
+21:28:55 END   [ssl] rc=0 (3424s)
+21:28:55 START [ssl_ft] scripts/05_train_deep.py --protocol open7 --model cnn --seed 0 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+21:36:06 END   [ssl_ft] rc=0 (431s)
+21:36:06 START [ssl_ft] scripts/05_train_deep.py --protocol open7 --model cnn --seed 1 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+21:42:54 END   [ssl_ft] rc=0 (408s)
+21:42:54 START [ssl_ft] scripts/05_train_deep.py --protocol open7 --model cnn --seed 2 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+21:43:03 RESTART queue with --min-steps-per-epoch for label_eff
+21:43:04 START [ssl_ft] scripts/05_train_deep.py --protocol open7 --model cnn --seed 0 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+21:43:06 END   [ssl_ft] rc=0 (3s)
+21:43:06 START [ssl_ft] scripts/05_train_deep.py --protocol open7 --model cnn --seed 1 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+21:43:09 END   [ssl_ft] rc=0 (3s)
+21:43:09 START [ssl_ft] scripts/05_train_deep.py --protocol open7 --model cnn --seed 2 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+21:49:50 END   [ssl_ft] rc=0 (401s)
+21:49:50 START [supervised] scripts/05_train_deep.py --protocol closed9 --model cnn --seed 0 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+21:56:50 END   [supervised] rc=0 (420s)
+21:56:50 START [supervised] scripts/05_train_deep.py --protocol closed9 --model cnn --seed 1 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+22:05:22 END   [supervised] rc=0 (511s)
+22:05:22 START [supervised] scripts/05_train_deep.py --protocol closed9 --model cnn --seed 2 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+22:12:11 END   [supervised] rc=0 (409s)
+22:12:11 START [supervised] scripts/05_train_deep.py --protocol open7 --model mlp --seed 0 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+22:12:51 END   [supervised] rc=0 (40s)
+22:12:51 START [supervised] scripts/05_train_deep.py --protocol open7 --model mlp --seed 1 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+22:13:32 END   [supervised] rc=0 (40s)
+22:13:32 START [supervised] scripts/05_train_deep.py --protocol open7 --model mlp --seed 2 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+22:14:11 END   [supervised] rc=0 (39s)
+22:14:11 START [supervised] scripts/05_train_deep.py --protocol closed9 --model mlp --seed 0 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+22:14:40 END   [supervised] rc=0 (29s)
+22:14:40 START [supervised] scripts/05_train_deep.py --protocol closed9 --model mlp --seed 1 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+22:15:09 END   [supervised] rc=0 (29s)
+22:15:09 START [supervised] scripts/05_train_deep.py --protocol closed9 --model mlp --seed 2 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+22:15:50 END   [supervised] rc=0 (41s)
+22:15:50 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 0 --train-fraction 0.01 --min-steps-per-epoch 100 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+22:20:53 END   [label_eff] rc=0 (303s)
+22:20:53 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 0 --train-fraction 0.01 --min-steps-per-epoch 100 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+22:26:34 END   [label_eff] rc=0 (341s)
+22:26:34 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 1 --train-fraction 0.01 --min-steps-per-epoch 100 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+22:30:42 END   [label_eff] rc=0 (248s)
+22:30:42 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 1 --train-fraction 0.01 --min-steps-per-epoch 100 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+22:34:57 END   [label_eff] rc=0 (254s)
+22:34:57 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 2 --train-fraction 0.01 --min-steps-per-epoch 100 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+22:37:24 END   [label_eff] rc=0 (147s)
+22:37:24 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 2 --train-fraction 0.01 --min-steps-per-epoch 100 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+22:40:36 RESTART: label_eff rerun with patience 30 (EMA warm-up vs early stopping)
+22:40:44 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 0 --train-fraction 0.01 --min-steps-per-epoch 100 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+22:45:36 END   [label_eff] rc=0 (292s)
+22:45:36 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 0 --train-fraction 0.01 --min-steps-per-epoch 100 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+22:50:02 END   [label_eff] rc=0 (267s)
+22:50:02 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 1 --train-fraction 0.01 --min-steps-per-epoch 100 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+22:54:30 END   [label_eff] rc=0 (268s)
+22:54:30 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 1 --train-fraction 0.01 --min-steps-per-epoch 100 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+22:58:57 END   [label_eff] rc=0 (267s)
+22:58:57 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 2 --train-fraction 0.01 --min-steps-per-epoch 100 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+23:03:25 END   [label_eff] rc=0 (268s)
+23:03:25 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 2 --train-fraction 0.01 --min-steps-per-epoch 100 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+23:07:52 END   [label_eff] rc=0 (267s)
+23:07:52 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 0 --train-fraction 0.05 --min-steps-per-epoch 100 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+23:12:20 END   [label_eff] rc=0 (269s)
+23:12:20 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 0 --train-fraction 0.05 --min-steps-per-epoch 100 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+23:16:49 END   [label_eff] rc=0 (268s)
+23:16:49 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 1 --train-fraction 0.05 --min-steps-per-epoch 100 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+23:21:19 END   [label_eff] rc=0 (270s)
+23:21:19 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 1 --train-fraction 0.05 --min-steps-per-epoch 100 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+23:25:48 END   [label_eff] rc=0 (269s)
+23:25:48 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 2 --train-fraction 0.05 --min-steps-per-epoch 100 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+23:30:17 END   [label_eff] rc=0 (269s)
+23:30:17 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 2 --train-fraction 0.05 --min-steps-per-epoch 100 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+23:34:45 END   [label_eff] rc=0 (268s)
+23:34:45 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 0 --train-fraction 0.2 --min-steps-per-epoch 100 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+23:39:15 END   [label_eff] rc=0 (270s)
+23:39:15 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 0 --train-fraction 0.2 --min-steps-per-epoch 100 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+23:43:44 END   [label_eff] rc=0 (269s)
+23:43:44 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 1 --train-fraction 0.2 --min-steps-per-epoch 100 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+23:48:14 END   [label_eff] rc=0 (270s)
+23:48:14 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 1 --train-fraction 0.2 --min-steps-per-epoch 100 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+23:52:43 END   [label_eff] rc=0 (269s)
+23:52:43 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 2 --train-fraction 0.2 --min-steps-per-epoch 100 --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+23:57:11 END   [label_eff] rc=0 (269s)
+23:57:11 START [label_eff] scripts/05_train_deep.py --protocol open7 --model cnn --seed 2 --train-fraction 0.2 --min-steps-per-epoch 100 --init models\checkpoints\simclr_encoder.pt --tag-suffix simclr_ft --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10 --patience 30
+00:01:41 END   [label_eff] rc=0 (270s)
+00:01:41 START [ablation] scripts/05_train_deep.py --protocol closed9 --model cnn --seed 0 --none-cap-subset --lr 0.001 --cw none --none-frac 0.35 --ema 0.998 --aug-mode rot --epochs 30 --patience 10
+00:05:53 END   [ablation] rc=0 (252s)

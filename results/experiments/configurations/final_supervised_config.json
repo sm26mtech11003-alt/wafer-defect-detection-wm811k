@@ -1,0 +1,14 @@
+{
+  "lr": 0.001,
+  "class_weighting": "none",
+  "none_frac": 0.35,
+  "ema": 0.998,
+  "aug_mode": "rot",
+  "epochs": 30,
+  "patience": 10,
+  "weight_decay": 0.0005,
+  "dropout": 0.3,
+  "batch_size": 256,
+  "selected_from": "tune_e",
+  "selection_metric": "validation macro-F1 (known classes, open-set protocol, seed 0)"
+}

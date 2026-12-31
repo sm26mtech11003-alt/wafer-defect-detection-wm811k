@@ -1,0 +1,25 @@
+system,tag,unknown_class,Loc,Random,Center,none,Edge-Loc,Edge-Ring,Near-full
+CNN (supervised),cnn_open7_s0,Donut,0.7838,0.0811,0.0721,0.036,0.027,0.0,0.0
+CNN (supervised),cnn_open7_s0,Scratch,0.2363,0.0084,0.0084,0.7257,0.0211,0.0,0.0
+CNN (supervised),cnn_open7_s1,Donut,0.7568,0.0901,0.0991,0.045,0.009,0.0,0.0
+CNN (supervised),cnn_open7_s1,Scratch,0.2574,0.0084,0.0042,0.7173,0.0127,0.0,0.0
+CNN (supervised),cnn_open7_s2,Donut,0.7658,0.1081,0.0721,0.045,0.009,0.0,0.0
+CNN (supervised),cnn_open7_s2,Scratch,0.2574,0.0042,0.0127,0.7004,0.0253,0.0,0.0
+MLP (supervised),mlp_open7_s0,Donut,0.7477,0.0541,0.1712,0.009,0.018,0.0,0.0
+MLP (supervised),mlp_open7_s0,Scratch,0.3418,0.0169,0.0253,0.5485,0.0633,0.0042,0.0
+MLP (supervised),mlp_open7_s1,Donut,0.7748,0.0901,0.1171,0.009,0.009,0.0,0.0
+MLP (supervised),mlp_open7_s1,Scratch,0.346,0.0127,0.0211,0.5443,0.0717,0.0042,0.0
+MLP (supervised),mlp_open7_s2,Donut,0.7568,0.0631,0.1441,0.018,0.018,0.0,0.0
+MLP (supervised),mlp_open7_s2,Scratch,0.3291,0.0169,0.0169,0.5781,0.0549,0.0042,0.0
+"CNN (SimCLR init, fine-tuned)",cnn_open7_s0_simclr_ft,Donut,0.7838,0.0901,0.0811,0.036,0.009,0.0,0.0
+"CNN (SimCLR init, fine-tuned)",cnn_open7_s0_simclr_ft,Scratch,0.2954,0.0042,0.0127,0.6582,0.0295,0.0,0.0
+"CNN (SimCLR init, fine-tuned)",cnn_open7_s1_simclr_ft,Donut,0.8018,0.0811,0.0721,0.036,0.009,0.0,0.0
+"CNN (SimCLR init, fine-tuned)",cnn_open7_s1_simclr_ft,Scratch,0.2447,0.0084,0.0127,0.7173,0.0169,0.0,0.0
+"CNN (SimCLR init, fine-tuned)",cnn_open7_s2_simclr_ft,Donut,0.8288,0.0541,0.0721,0.036,0.009,0.0,0.0
+"CNN (SimCLR init, fine-tuned)",cnn_open7_s2_simclr_ft,Scratch,0.2574,0.0,0.0127,0.7046,0.0253,0.0,0.0
+SimCLR frozen + linear probe,simclr_linear_open7_s0,Donut,0.8288,0.045,0.0901,0.018,0.018,0.0,0.0
+SimCLR frozen + linear probe,simclr_linear_open7_s0,Scratch,0.2532,0.0,0.0549,0.6203,0.0717,0.0,0.0
+CAE-pool frozen + linear probe,cae_pool_open7_s0,Donut,0.8198,0.0541,0.009,0.0721,0.018,0.027,0.0
+CAE-pool frozen + linear probe,cae_pool_open7_s0,Scratch,0.0338,0.0042,0.0169,0.9156,0.0211,0.0042,0.0042
+CAE (known classes),cae_known_open7_s0,Donut,0.7928,0.045,0.009,0.0901,0.018,0.027,0.018
+CAE (known classes),cae_known_open7_s0,Scratch,0.038,0.0127,0.0211,0.8903,0.0253,0.0127,0.0

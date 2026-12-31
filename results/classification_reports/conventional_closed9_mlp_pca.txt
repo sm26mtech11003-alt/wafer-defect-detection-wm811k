@@ -1,0 +1,18 @@
+conventional_closed9_mlp_pca  best config {'hidden_layer_sizes': (256, 128), 'alpha': 0.001, 'early_stopping': True, 'sample_weight': 'balanced'}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9910    0.7680    0.8653     28326
+      Center     0.6171    0.9533    0.7492       857
+       Donut     0.8151    0.8739    0.8435       111
+    Edge-Loc     0.3177    0.8417    0.4613      1030
+   Edge-Ring     0.9320    0.9494    0.9406      1935
+         Loc     0.1721    0.6238    0.2698       715
+   Near-full     0.7667    0.8214    0.7931        28
+      Random     0.5646    0.8947    0.6923       171
+     Scratch     0.0338    0.3460    0.0616       237
+
+    accuracy                         0.7805     33410
+   macro avg     0.5789    0.7858    0.6307     33410
+weighted avg     0.9300    0.7805    0.8348     33410

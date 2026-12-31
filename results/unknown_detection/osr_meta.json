@@ -1,0 +1,11 @@
+{
+  "n_runs": 16,
+  "systems": [
+    "CNN (supervised)",
+    "MLP (supervised)",
+    "CNN (SimCLR init, fine-tuned)",
+    "SimCLR frozen + linear probe",
+    "CAE-pool frozen + linear probe",
+    "CAE (known classes)"
+  ]
+}

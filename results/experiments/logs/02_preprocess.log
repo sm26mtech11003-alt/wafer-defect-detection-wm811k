@@ -1,0 +1,21 @@
+2026-11-23 18:46:23 | INFO | Lot components: 42546 (from 46293 lots)
+2026-11-23 18:46:23 | INFO | Labelled 172950 -> 169684 after de-duplication {'n_conflicting_wafers': 28, 'n_conflicting_groups': 14, 'n_redundant_copies_removed': 3238}
+2026-11-23 18:46:57 | INFO | Split seed chosen on class balance only: {'chosen_seed': 2, 'balance_objective': 0.0007262484954061189, 'n_seeds_tried': 30}
+2026-11-23 18:46:57 | INFO | Leakage checks: {'components_in_multiple_splits': 0, 'lots_in_multiple_splits': 0, 'identical_maps_in_multiple_splits': 0}
+2026-11-23 18:46:57 | INFO | Class counts per split:
+split        train    val   test
+failureType                     
+none         87559  28388  28326
+Center        2572    857    857
+Donut          333    111    111
+Edge-Loc      3091   1030   1030
+Edge-Ring     5803   1934   1935
+Loc           2143    714    715
+Near-full       85     28     28
+Random         511    170    171
+Scratch        709    236    237
+2026-11-23 18:46:58 | INFO | SSL pool: {'n_unlabelled': 638507, 'after_excluding_eval_components': 605227, 'after_excluding_eval_hashes': 605226, 'after_dedup': 502313, 'pool_size': 150000}
+2026-11-23 18:47:06 | INFO | Labelled tensors written (7.3s)
+2026-11-23 18:47:14 | INFO | SSL-pool tensors written (8.7s)
+2026-11-23 18:48:38 | INFO | Handcrafted features (169684, 90) (83.7s); non-finite=0
+2026-11-23 18:48:38 | INFO | Done in 136.4s

@@ -1,0 +1,16 @@
+conventional_open7_dt_pca  best config {'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9697    0.8403    0.9004     28326
+      Center     0.6302    0.8530    0.7248       857
+    Edge-Loc     0.2062    0.5612    0.3016      1030
+   Edge-Ring     0.8147    0.9245    0.8661      1935
+         Loc     0.1253    0.3706    0.1873       715
+   Near-full     0.8621    0.8929    0.8772        28
+      Random     0.6121    0.7661    0.6805       171
+
+    accuracy                         0.8264     33062
+   macro avg     0.6029    0.7441    0.6483     33062
+weighted avg     0.9079    0.8264    0.8586     33062

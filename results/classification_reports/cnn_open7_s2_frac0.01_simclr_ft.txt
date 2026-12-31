@@ -1,0 +1,16 @@
+cnn_open7_s2_frac0.01_simclr_ft
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9778    0.9954    0.9865     28326
+      Center     0.8531    0.8401    0.8466       857
+    Edge-Loc     0.7868    0.6592    0.7174      1030
+   Edge-Ring     0.9616    0.9318    0.9465      1935
+         Loc     0.7739    0.5315    0.6302       715
+   Near-full     0.4828    1.0000    0.6512        28
+      Random     1.0000    0.5556    0.7143       171
+
+    accuracy                         0.9649     33062
+   macro avg     0.8337    0.7877    0.7847     33062
+weighted avg     0.9630    0.9649    0.9628     33062

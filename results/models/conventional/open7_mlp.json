@@ -1,0 +1,13 @@
+{
+  "rep": "hc",
+  "val_macro_f1": 0.8210319375050386,
+  "config": {
+    "hidden_layer_sizes": [
+      256,
+      128
+    ],
+    "alpha": 0.001,
+    "early_stopping": true,
+    "sample_weight": "balanced"
+  }
+}

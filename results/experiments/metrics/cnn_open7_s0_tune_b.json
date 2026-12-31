@@ -1,0 +1,285 @@
+{
+  "tag": "cnn_open7_s0_tune_b",
+  "config": {
+    "tag": "cnn_open7_s0_tune_b",
+    "protocol": "open7",
+    "model": "cnn",
+    "seed": 0,
+    "epochs": 40,
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.0005,
+    "class_weighting": "none",
+    "dropout": 0.3,
+    "patience": 8,
+    "augment": true,
+    "none_frac": 0.35,
+    "channels_last": true,
+    "warmup_epochs": 1,
+    "init": null,
+    "train_fraction": 1.0,
+    "none_cap_subset": false,
+    "optimizer": "AdamW",
+    "schedule": "warmup+cosine",
+    "loss": "class-weighted cross-entropy",
+    "amp": "bfloat16",
+    "n_params": 1174727,
+    "classes": [
+      "none",
+      "Center",
+      "Edge-Loc",
+      "Edge-Ring",
+      "Loc",
+      "Near-full",
+      "Random"
+    ]
+  },
+  "val": {
+    "accuracy": 0.9771142175658948,
+    "balanced_accuracy": 0.9135560297275828,
+    "macro_precision": 0.8984230497566786,
+    "macro_recall": 0.9135560297275828,
+    "macro_f1": 0.9026226961311833,
+    "weighted_precision": 0.9796250367996956,
+    "weighted_recall": 0.9771142175658948,
+    "weighted_f1": 0.9777274628403549,
+    "defect_macro_f1": 0.8880176687241259,
+    "per_class": {
+      "none": {
+        "precision": 0.9927772270216684,
+        "recall": 0.9877412991404819,
+        "f1": 0.9902528605735273,
+        "support": 28388
+      },
+      "Center": {
+        "precision": 0.9376470588235294,
+        "recall": 0.9299883313885647,
+        "f1": 0.9338019917984769,
+        "support": 857
+      },
+      "Edge-Loc": {
+        "precision": 0.7044444444444444,
+        "recall": 0.9233009708737864,
+        "f1": 0.7991596638655463,
+        "support": 1030
+      },
+      "Edge-Ring": {
+        "precision": 0.9930740543420352,
+        "recall": 0.9638055842812823,
+        "f1": 0.978220939385988,
+        "support": 1934
+      },
+      "Loc": {
+        "precision": 0.9067796610169492,
+        "recall": 0.7492997198879552,
+        "f1": 0.8205521472392638,
+        "support": 714
+      },
+      "Near-full": {
+        "precision": 0.9310344827586207,
+        "recall": 0.9642857142857143,
+        "f1": 0.9473684210526315,
+        "support": 28
+      },
+      "Random": {
+        "precision": 0.8232044198895028,
+        "recall": 0.8764705882352941,
+        "f1": 0.8490028490028491,
+        "support": 170
+      }
+    },
+    "confusion_matrix": [
+      [
+        28040,
+        31,
+        244,
+        8,
+        38,
+        0,
+        27
+      ],
+      [
+        54,
+        797,
+        2,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        60,
+        2,
+        951,
+        5,
+        9,
+        1,
+        2
+      ],
+      [
+        12,
+        1,
+        56,
+        1864,
+        0,
+        0,
+        1
+      ],
+      [
+        76,
+        13,
+        88,
+        0,
+        535,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        27,
+        0
+      ],
+      [
+        2,
+        5,
+        9,
+        0,
+        4,
+        1,
+        149
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.9779202710059888,
+    "balanced_accuracy": 0.9100978267724738,
+    "macro_precision": 0.8759042440878854,
+    "macro_recall": 0.9100978267724738,
+    "macro_f1": 0.8890403194348859,
+    "weighted_precision": 0.9799271137081006,
+    "weighted_recall": 0.9779202710059888,
+    "weighted_f1": 0.9783785543894299,
+    "defect_macro_f1": 0.8720268700150551,
+    "per_class": {
+      "none": {
+        "precision": 0.9931234935488444,
+        "recall": 0.9891265974722869,
+        "f1": 0.9911210159538717,
+        "support": 28326
+      },
+      "Center": {
+        "precision": 0.9387990762124712,
+        "recall": 0.9486581096849475,
+        "f1": 0.9437028438769588,
+        "support": 857
+      },
+      "Edge-Loc": {
+        "precision": 0.7312161115414407,
+        "recall": 0.916504854368932,
+        "f1": 0.8134424816889272,
+        "support": 1030
+      },
+      "Edge-Ring": {
+        "precision": 0.9935309973045822,
+        "recall": 0.9524547803617571,
+        "f1": 0.9725593667546174,
+        "support": 1935
+      },
+      "Loc": {
+        "precision": 0.8877721943048577,
+        "recall": 0.7412587412587412,
+        "f1": 0.8079268292682927,
+        "support": 715
+      },
+      "Near-full": {
+        "precision": 0.8333333333333334,
+        "recall": 0.8928571428571429,
+        "f1": 0.8620689655172413,
+        "support": 28
+      },
+      "Random": {
+        "precision": 0.7535545023696683,
+        "recall": 0.9298245614035088,
+        "f1": 0.8324607329842932,
+        "support": 171
+      }
+    },
+    "confusion_matrix": [
+      [
+        28018,
+        20,
+        186,
+        10,
+        51,
+        0,
+        41
+      ],
+      [
+        37,
+        813,
+        1,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        65,
+        4,
+        944,
+        2,
+        6,
+        4,
+        5
+      ],
+      [
+        16,
+        1,
+        74,
+        1843,
+        0,
+        0,
+        1
+      ],
+      [
+        76,
+        25,
+        82,
+        0,
+        530,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        25,
+        3
+      ],
+      [
+        0,
+        3,
+        4,
+        0,
+        4,
+        1,
+        159
+      ]
+    ]
+  },
+  "best_epoch": 16,
+  "epochs_run": 24,
+  "train_seconds": 339.70680379999976,
+  "gpu_inference_ms_per_wafer": 0.31326900369009086,
+  "cpu_inference_ms_per_wafer": 3.3115548499990837,
+  "checkpoint_mb": 4.507672309875488,
+  "n_params": 1174727,
+  "n_train": 101764
+}

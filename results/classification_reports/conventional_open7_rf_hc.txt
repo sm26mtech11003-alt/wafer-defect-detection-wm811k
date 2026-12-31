@@ -1,0 +1,16 @@
+conventional_open7_rf_hc  best config {'n_estimators': 300, 'min_samples_leaf': 1, 'class_weight': None, 'max_features': 'sqrt'}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9917    0.9845    0.9881     28326
+      Center     0.9441    0.9265    0.9352       857
+    Edge-Loc     0.7217    0.8990    0.8007      1030
+   Edge-Ring     0.9801    0.9690    0.9745      1935
+         Loc     0.7622    0.7217    0.7414       715
+   Near-full     0.9000    0.9643    0.9310        28
+      Random     0.7677    0.8889    0.8238       171
+
+    accuracy                         0.9732     33062
+   macro avg     0.8668    0.9077    0.8850     33062
+weighted avg     0.9752    0.9732    0.9738     33062

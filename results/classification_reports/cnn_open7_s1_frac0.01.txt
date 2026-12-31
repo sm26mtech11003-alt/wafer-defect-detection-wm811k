@@ -1,0 +1,16 @@
+cnn_open7_s1_frac0.01
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9813    0.9925    0.9869     28326
+      Center     0.7517    0.9043    0.8210       857
+    Edge-Loc     0.8678    0.5738    0.6908      1030
+   Edge-Ring     0.9408    0.9618    0.9512      1935
+         Loc     0.6543    0.4923    0.5619       715
+   Near-full     0.5510    0.9643    0.7013        28
+      Random     0.9407    0.7427    0.8301       171
+
+    accuracy                         0.9633     33062
+   macro avg     0.8125    0.8045    0.7919     33062
+weighted avg     0.9618    0.9633    0.9610     33062

@@ -1,0 +1,9 @@
+{
+  "rep": "hc",
+  "val_macro_f1": 0.7614864637500887,
+  "config": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "class_weight": "balanced"
+  }
+}

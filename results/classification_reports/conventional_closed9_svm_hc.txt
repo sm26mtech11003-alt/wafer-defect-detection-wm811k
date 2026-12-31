@@ -1,0 +1,18 @@
+conventional_closed9_svm_hc  best config {'C': 100.0, 'gamma': 'scale', 'kernel': 'rbf', 'class_weight': 'balanced'}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9935    0.9699    0.9815     28326
+      Center     0.8443    0.9557    0.8966       857
+       Donut     0.9231    0.7568    0.8317       111
+    Edge-Loc     0.6857    0.8874    0.7736      1030
+   Edge-Ring     0.9707    0.9762    0.9735      1935
+         Loc     0.6205    0.7888    0.6946       715
+   Near-full     0.9310    0.9643    0.9474        28
+      Random     0.7586    0.9006    0.8235       171
+     Scratch     0.6131    0.7089    0.6575       237
+
+    accuracy                         0.9606     33410
+   macro avg     0.8156    0.8787    0.8422     33410
+weighted avg     0.9667    0.9606    0.9627     33410

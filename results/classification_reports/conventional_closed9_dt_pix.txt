@@ -1,0 +1,18 @@
+conventional_closed9_dt_pix  best config {'max_depth': None, 'min_samples_leaf': 1, 'class_weight': 'balanced'}
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9478    0.7461    0.8349     28326
+      Center     0.4170    0.7795    0.5433       857
+       Donut     0.2965    0.6036    0.3976       111
+    Edge-Loc     0.1354    0.4000    0.2024      1030
+   Edge-Ring     0.7083    0.8796    0.7847      1935
+         Loc     0.0609    0.2196    0.0954       715
+   Near-full     0.5484    0.6071    0.5763        28
+      Random     0.2517    0.4269    0.3167       171
+     Scratch     0.0191    0.0759    0.0305       237
+
+    accuracy                         0.7257     33410
+   macro avg     0.3761    0.5265    0.4202     33410
+weighted avg     0.8637    0.7257    0.7792     33410

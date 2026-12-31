@@ -1,0 +1,16 @@
+mlp_open7_s2
+
+TEST
+              precision    recall  f1-score   support
+
+        none     0.9934    0.9339    0.9628     28326
+      Center     0.7342    0.9603    0.8322       857
+    Edge-Loc     0.4940    0.8816    0.6332      1030
+   Edge-Ring     0.8540    0.9762    0.9110      1935
+         Loc     0.4915    0.6881    0.5734       715
+   Near-full     0.7647    0.9286    0.8387        28
+      Random     0.6756    0.8889    0.7677       171
+
+    accuracy                         0.9299     33062
+   macro avg     0.7153    0.8939    0.7884     33062
+weighted avg     0.9503    0.9299    0.9365     33062

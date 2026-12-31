@@ -1,0 +1,48 @@
+{
+  "original_file": "wm811k-wafer-map.zip",
+  "bytes": 156686283,
+  "sha256": "0e4bd4316a110a04e475a88071f5e1c7fe4303b12ee53c851d2cae4d995a93e2",
+  "contains": {
+    "LSWMD.pkl": {
+      "bytes": 2095505977,
+      "sha256": "1d04fccb3dd3176b276878b926b20fead7e077c5751e4d353ea9741a5e7b5c65"
+    }
+  },
+  "parts": [
+    {
+      "file": "wm811k-wafer-map.zip.001",
+      "bytes": 24000000,
+      "sha256": "bf0f5a93cdb240ea0e8fd2b6a25b429db14e8c0d3ef4ef2cfb92e602e1a91ced"
+    },
+    {
+      "file": "wm811k-wafer-map.zip.002",
+      "bytes": 24000000,
+      "sha256": "b64f43298b1a1a13cc5038853c4141cd4c7662335df1d3bed385db44defc0329"
+    },
+    {
+      "file": "wm811k-wafer-map.zip.003",
+      "bytes": 24000000,
+      "sha256": "b4a0dc606a59aa45e0583b123ace925fcfbe706b766ccc4099ad7a9fa31428af"
+    },
+    {
+      "file": "wm811k-wafer-map.zip.004",
+      "bytes": 24000000,
+      "sha256": "a907e1624f1d74717692527cf9bad93ca46e4accb5681f399cf6762b546c47ab"
+    },
+    {
+      "file": "wm811k-wafer-map.zip.005",
+      "bytes": 24000000,
+      "sha256": "0cc646eeacde3738e4532e8bf3f3252be01609bf69ce78623192078ed55a8ec2"
+    },
+    {
+      "file": "wm811k-wafer-map.zip.006",
+      "bytes": 24000000,
+      "sha256": "0cc3edf86bd5e6456b6d92c05ef66a030fc310731566e16800da9f5e0df17b9f"
+    },
+    {
+      "file": "wm811k-wafer-map.zip.007",
+      "bytes": 12686283,
+      "sha256": "cf0726175485ef74d849cabc5152a5ff8369ccde0cde6f372dad109db4a78a7f"
+    }
+  ]
+}

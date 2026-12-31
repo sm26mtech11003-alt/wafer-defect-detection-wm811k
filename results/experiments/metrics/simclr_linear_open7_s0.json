@@ -1,0 +1,265 @@
+{
+  "tag": "simclr_linear_open7_s0",
+  "val": {
+    "accuracy": 0.9376226563207632,
+    "balanced_accuracy": 0.799724980390362,
+    "macro_precision": 0.7382655967855979,
+    "macro_recall": 0.799724980390362,
+    "macro_f1": 0.7640462472823069,
+    "weighted_precision": 0.9410965394819258,
+    "weighted_recall": 0.9376226563207632,
+    "weighted_f1": 0.939130608301074,
+    "defect_macro_f1": 0.7297588059617296,
+    "per_class": {
+      "none": {
+        "precision": 0.9733498935415188,
+        "recall": 0.9662181203325348,
+        "f1": 0.9697708952057701,
+        "support": 28388
+      },
+      "Center": {
+        "precision": 0.8295739348370927,
+        "recall": 0.7724620770128354,
+        "f1": 0.8,
+        "support": 857
+      },
+      "Edge-Loc": {
+        "precision": 0.48322683706070285,
+        "recall": 0.587378640776699,
+        "f1": 0.530236634531113,
+        "support": 1030
+      },
+      "Edge-Ring": {
+        "precision": 0.9560496380558429,
+        "recall": 0.9560496380558429,
+        "f1": 0.9560496380558429,
+        "support": 1934
+      },
+      "Loc": {
+        "precision": 0.46502057613168724,
+        "recall": 0.47478991596638653,
+        "f1": 0.4698544698544699,
+        "support": 714
+      },
+      "Near-full": {
+        "precision": 0.7,
+        "recall": 1.0,
+        "f1": 0.8235294117647058,
+        "support": 28
+      },
+      "Random": {
+        "precision": 0.7606382978723404,
+        "recall": 0.8411764705882353,
+        "f1": 0.7988826815642458,
+        "support": 170
+      }
+    },
+    "confusion_matrix": [
+      [
+        27429,
+        91,
+        472,
+        54,
+        312,
+        0,
+        30
+      ],
+      [
+        162,
+        662,
+        8,
+        3,
+        20,
+        0,
+        2
+      ],
+      [
+        328,
+        6,
+        605,
+        28,
+        53,
+        1,
+        9
+      ],
+      [
+        17,
+        2,
+        65,
+        1849,
+        0,
+        0,
+        1
+      ],
+      [
+        244,
+        34,
+        94,
+        0,
+        339,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        28,
+        0
+      ],
+      [
+        0,
+        3,
+        8,
+        0,
+        5,
+        11,
+        143
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.9402939931038654,
+    "balanced_accuracy": 0.8235219483614168,
+    "macro_precision": 0.7592579804454463,
+    "macro_recall": 0.8235219483614168,
+    "macro_f1": 0.788597402407372,
+    "weighted_precision": 0.9456449147104454,
+    "weighted_recall": 0.9402939931038654,
+    "weighted_f1": 0.9426465936301343,
+    "defect_macro_f1": 0.7582196734495739,
+    "per_class": {
+      "none": {
+        "precision": 0.9777992623625882,
+        "recall": 0.9640259831956507,
+        "f1": 0.9708637761541606,
+        "support": 28326
+      },
+      "Center": {
+        "precision": 0.8114285714285714,
+        "recall": 0.8284714119019837,
+        "f1": 0.8198614318706697,
+        "support": 857
+      },
+      "Edge-Loc": {
+        "precision": 0.5237717908082409,
+        "recall": 0.641747572815534,
+        "f1": 0.5767888307155323,
+        "support": 1030
+      },
+      "Edge-Ring": {
+        "precision": 0.9482669425763063,
+        "recall": 0.9472868217054263,
+        "f1": 0.9477766287487074,
+        "support": 1935
+      },
+      "Loc": {
+        "precision": 0.4786729857819905,
+        "recall": 0.5650349650349651,
+        "f1": 0.5182809493264914,
+        "support": 715
+      },
+      "Near-full": {
+        "precision": 0.7941176470588235,
+        "recall": 0.9642857142857143,
+        "f1": 0.8709677419354839,
+        "support": 28
+      },
+      "Random": {
+        "precision": 0.7807486631016043,
+        "recall": 0.8538011695906432,
+        "f1": 0.8156424581005587,
+        "support": 171
+      }
+    },
+    "confusion_matrix": [
+      [
+        27307,
+        104,
+        450,
+        76,
+        353,
+        0,
+        36
+      ],
+      [
+        116,
+        710,
+        2,
+        1,
+        27,
+        0,
+        1
+      ],
+      [
+        281,
+        10,
+        661,
+        23,
+        53,
+        1,
+        1
+      ],
+      [
+        26,
+        1,
+        72,
+        1833,
+        2,
+        0,
+        1
+      ],
+      [
+        197,
+        47,
+        65,
+        0,
+        404,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        27,
+        1
+      ],
+      [
+        0,
+        3,
+        12,
+        0,
+        5,
+        5,
+        146
+      ]
+    ]
+  },
+  "probe": {
+    "best_epoch": 55,
+    "best_val_macro_f1": 0.7640462472823069
+  },
+  "probe_seconds": 8.366978799997014,
+  "pretrain_config": {
+    "method": "SimCLR",
+    "epochs": 50,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "temperature": 0.2,
+    "warmup_epochs": 3,
+    "seed": 0,
+    "projector": "256-512-128 MLP",
+    "encoder": "WaferEncoder (same as supervised CNN)",
+    "augmentations": "rotation U(-180,180) + isotropic shrink 0.92-1.0, horizontal flip, die noise (salt <=2%, failing-die dropout <=30%); NO crop / translation / colour jitter",
+    "pretraining_data": "SSL pool: 150,000 unlabelled wafers (no labels used)",
+    "checkpoint_selection": "final epoch (fixed schedule, no label-based selection)",
+    "n_params_encoder": 1172928,
+    "n_params_total": 1371200
+  }
+}
